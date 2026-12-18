@@ -1,0 +1,192 @@
+[
+  {
+    "id": "rome",
+    "request": {
+      "intent": "planning",
+      "origin": "Paris",
+      "destination": "Rome",
+      "start": "2027-05-10",
+      "end": "2027-05-14",
+      "adults": 2,
+      "budget_cents": 100000,
+      "preferences": {
+        "interests": [
+          "histoire",
+          "culture",
+          "gastronomie"
+        ]
+      }
+    },
+    "fault": null,
+    "expected": {
+      "status": "ok",
+      "code": null,
+      "tools": [
+        "transport",
+        "accommodation",
+        "activities"
+      ]
+    }
+  },
+  {
+    "id": "stay",
+    "request": {
+      "intent": "accommodation",
+      "origin": "Paris",
+      "destination": "Barcelone",
+      "start": "2027-05-10",
+      "end": "2027-05-14",
+      "adults": 2,
+      "budget_cents": 100000,
+      "preferences": {
+        "interests": [
+          "histoire",
+          "culture",
+          "gastronomie"
+        ]
+      }
+    },
+    "fault": null,
+    "expected": {
+      "status": "ok",
+      "code": null,
+      "tools": [
+        "accommodation"
+      ]
+    }
+  },
+  {
+    "id": "missing",
+    "request": {
+      "intent": "planning",
+      "origin": "Paris",
+      "destination": "Rome",
+      "start": "2027-05-10",
+      "end": null,
+      "adults": 2,
+      "budget_cents": 100000,
+      "preferences": {
+        "interests": [
+          "histoire",
+          "culture",
+          "gastronomie"
+        ]
+      }
+    },
+    "fault": null,
+    "expected": {
+      "status": "clarify",
+      "code": "missing",
+      "tools": []
+    }
+  },
+  {
+    "id": "cheap",
+    "request": {
+      "intent": "planning",
+      "origin": "Paris",
+      "destination": "Rome",
+      "start": "2027-05-10",
+      "end": "2027-05-14",
+      "adults": 2,
+      "budget_cents": 10000,
+      "preferences": {
+        "interests": [
+          "histoire",
+          "culture",
+          "gastronomie"
+        ]
+      }
+    },
+    "fault": null,
+    "expected": {
+      "status": "failed",
+      "code": "budget",
+      "tools": [
+        "transport",
+        "accommodation",
+        "activities"
+      ]
+    }
+  },
+  {
+    "id": "capacity",
+    "request": {
+      "intent": "accommodation",
+      "origin": "Paris",
+      "destination": "Rome",
+      "start": "2027-05-10",
+      "end": "2027-05-14",
+      "adults": 5,
+      "budget_cents": 100000,
+      "preferences": {
+        "interests": [
+          "histoire",
+          "culture",
+          "gastronomie"
+        ]
+      }
+    },
+    "fault": null,
+    "expected": {
+      "status": "failed",
+      "code": "no_match",
+      "tools": [
+        "accommodation"
+      ]
+    }
+  },
+  {
+    "id": "ambiguous",
+    "request": {
+      "intent": null,
+      "origin": "Paris",
+      "destination": "Rome",
+      "start": "2027-05-10",
+      "end": "2027-05-14",
+      "adults": 2,
+      "budget_cents": 100000,
+      "preferences": {
+        "interests": [
+          "histoire",
+          "culture",
+          "gastronomie"
+        ]
+      }
+    },
+    "fault": null,
+    "expected": {
+      "status": "clarify",
+      "code": "missing",
+      "tools": []
+    }
+  },
+  {
+    "id": "timeout",
+    "request": {
+      "intent": "transport",
+      "origin": "Paris",
+      "destination": "Rome",
+      "start": "2027-05-10",
+      "end": "2027-05-14",
+      "adults": 2,
+      "budget_cents": 100000,
+      "preferences": {
+        "interests": [
+          "histoire",
+          "culture",
+          "gastronomie"
+        ]
+      }
+    },
+    "fault": "timeout",
+    "expected": {
+      "status": "failed",
+      "code": "unavailable",
+      "tools": [
+        "transport",
+        "transport"
+      ]
+    }
+  }
+]

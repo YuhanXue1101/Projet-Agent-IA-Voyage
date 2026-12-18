@@ -1,0 +1,8 @@
+{
+  "intent": "accommodation",
+  "destination": "Barcelone",
+  "start": "2027-05-10",
+  "end": "2027-05-14",
+  "adults": 2,
+  "budget_cents": 50000
+}
