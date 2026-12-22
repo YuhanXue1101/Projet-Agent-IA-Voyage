@@ -20,7 +20,32 @@ Validation dans `tests/test_transport.py` et `tests/test_workflow.py`. Une reche
 
 > Je suis P1 de TravelAgent. Lis AGENTS.md, TEAM_TASKS.md et les contrats. Lance les tests puis implémente une première route texte vers Request derrière une interface injectable, avec un faux modèle déterministe et des tests de clarification et de vol seul. Préserve run et SQLite. Prépare ensuite la baseline fixe avec les mêmes outils. Coordonne les dépendances LangGraph et Ollama, garde le mode offline par défaut. Explique les choix et les limites.
 
-## P2 · Outils et logement
+## P2 · Audit des sources, outils et logement
+
+### Première mission · 2 à 3 heures au début de J2
+
+Évaluer rapidement les six sources pour aider l’équipe à choisir lesquelles intégrer. Pendant cet audit, les autres membres avancent avec le catalogue simulé.
+
+| Source à examiner | Point à vérifier en priorité | Responsable de l’intégration |
+|---|---|---|
+| SerpApi Google Flights | Prix aller-retour, dates et nombre d’adultes | P1 |
+| SerpApi Google Hotels | Prix par nuit ou par séjour, capacité et disponibilité | P2 |
+| Inside Airbnb | Villes couvertes, date des relevés et colonnes exploitables | P2 |
+| OpenStreetMap / Overpass | Catégories et coordonnées des lieux | P3 |
+| Open-Meteo | Horizon des prévisions et distinction avec les historiques | P3 |
+| Wikivoyage | Extraits utiles au RAG, attribution et réutilisation | P3 |
+
+Pour chaque source, vérifier la couverture de Rome, Barcelone et Lisbonne, le coût, les quotas, la clé requise, le format, la qualité des données, la facilité d’accès en Python et les droits de stockage hors ligne et de redistribution. Si possible, effectuer un appel gratuit ou charger un petit extrait. Si un accès manque, documenter la limite et passer à la suite.
+
+**Livrables à produire par P2**
+
+- `docs/DATA_SOURCES.md` avec une ligne par source, le lien officiel, la date de vérification, les points testés ou seulement documentés, les inconnues et une recommandation motivée (retenir, reporter ou écarter).
+- `notebooks/data_exploration.ipynb` avec les essais reproductibles. Isoler les appels réseau dans des cellules à lancer explicitement et retirer les clés des sorties.
+- `data/samples/` pour les petits extraits anonymisés dont la redistribution est autorisée. Sinon, indiquer comment reproduire l’essai sans publier les données.
+
+P4 utilise les résultats normalisés pour le planning et l’affichage. P2 partage ses conclusions dès la fin du créneau puis reprend ses tâches techniques.
+
+### Deuxième mission · Outils et logement
 
 Possède `travelagent/tools.py`, `offline.py`, `skills/accommodation.py` et `evaluation/dev.json`. L’interface de départ associe fetch(Request) à un TypeAdapter. Injecter une fonction temporairement indisponible via replace. Laisser P1 et P3 développer leurs adaptateurs dans des fichiers séparés. Centraliser les cas annotés et vérifier leur indépendance.
 
@@ -28,7 +53,7 @@ Validation dans `tests/test_tools.py` et `tests/test_accommodation.py`. Tester c
 
 **Prompt à copier**
 
-> Je suis P2 de TravelAgent. Lis AGENTS.md, TEAM_TASKS.md et DATA_CONTRACTS.md. Teste le Runner actuel, puis ajoute un adaptateur de logement interchangeable avec le catalogue local et des tests de panne, de délai et de capacité. Préserve registry et les autres fournisseurs. Propose un validateur des annotations pour les quatre fichiers de test sans inventer de résultats. Exécute la suite et explique les garanties.
+> Je suis P2 de TravelAgent. Lis AGENTS.md, TEAM_TASKS.md et DATA_CONTRACTS.md. Commence par l’audit de 2 à 3 heures des six sources listées dans ma section. Produis docs/DATA_SOURCES.md et notebooks/data_exploration.ipynb. Distingue les essais réels des informations documentaires et signale les accès bloqués. Ne conserve dans data/samples/ que les extraits anonymisés et redistribuables. Laisse les intégrations de vols à P1 et celles des activités, de la météo et du RAG à P3. Ensuite, teste le Runner et ajoute un adaptateur de logement interchangeable avec le catalogue local et des tests de panne, de délai et de capacité. Préserve registry et le mode hors ligne. Propose un validateur des annotations pour les quatre fichiers de test. Exécute la suite et explique les garanties.
 
 ## P3 · Contexte et activités
 
@@ -55,7 +80,7 @@ Validation dans `tests/test_planning.py` et `tests/test_app.py`. Recalcul indép
 | Jour | Résultat partagé attendu |
 |---|---|
 | J1 | Installation locale par chacun, contrats v1, démo et tests de référence |
-| J2 | Quatre branches opérationnelles avec doubles, tests unitaires et cinq propositions de cas par personne |
+| J2 | P2 partage l’audit des six sources après 2 à 3 heures. En parallèle, chacun avance sur sa branche avec les doubles, les tests unitaires et cinq propositions de cas |
 | J3 | Fusion des compétences et première route sur texte. Vérifier trois parcours en équipe et figer les interfaces |
 | J4 | Finaliser limites, mémoire, reprise et baseline. Geler les cas de test. Reporter les API facultatives si nécessaire |
 | J5 | Comparatif à paramètres identiques, conservation des traces, revue des erreurs et des métriques |
