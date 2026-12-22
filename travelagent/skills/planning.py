@@ -16,7 +16,7 @@ def run(state: State, runner: Runner):
     if budget.total_cents > q.budget_cents:
         raise Failure(
             "budget",
-            f"Vol et logement coûtent au minimum {budget.total_cents / 100:.2f} € pour le groupe.",
+            f"Flights and accommodation cost at least {budget.total_cents / 100:.2f} € for the group.",
         )
     options = r.activities.options.copy()
     rainy = {w.day for w in r.activities.weather if w.rain}

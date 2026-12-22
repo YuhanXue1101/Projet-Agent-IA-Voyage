@@ -14,21 +14,21 @@ CITIES = {
         9000,
         125,
         "+02:00",
-        ("Forum", "Galerie romaine", "Atelier de pâtes", "Jardins", "Musée antique"),
+        ("Forum", "Roman gallery", "Pasta workshop", "Gardens", "Museum of antiquities"),
     ),
-    "Barcelone": (
+    "Barcelona": (
         9500,
         11000,
         105,
         "+02:00",
-        ("Quartier gothique", "Galerie catalane", "Marché couvert", "Plage", "Musée maritime"),
+        ("Gothic Quarter", "Catalan gallery", "Covered market", "Beach", "Maritime museum"),
     ),
-    "Lisbonne": (
+    "Lisbon": (
         15500,
         7800,
         150,
         "+01:00",
-        ("Alfama", "Musée du fado", "Atelier de pâtisserie", "Belvédère", "Musée des azulejos"),
+        ("Alfama", "Fado museum", "Pastry workshop", "Scenic viewpoint", "Tile museum"),
     ),
 }
 
@@ -66,18 +66,18 @@ def stays(q: Request) -> list[Stay]:
             capacity=size,
             nightly_cents=rate + extra,
         )
-        for name, size, extra in [("Studio", 2, 0), ("Appartement", 4, 4500), ("Suite", 2, 9000)]
+        for name, size, extra in [("Studio", 2, 0), ("Apartment", 4, 4500), ("Suite", 2, 9000)]
     ]
 
 
 def activities(q: Request) -> Activities:
     names = CITIES[q.destination][-1]
     details = [
-        ("histoire", False, 1600),
+        ("history", False, 1600),
         ("culture", True, 1200),
-        ("gastronomie", True, 3000),
+        ("gastronomy", True, 3000),
         ("nature", False, 0),
-        ("histoire", True, 1000),
+        ("history", True, 1000),
     ]
     options = [
         Activity(

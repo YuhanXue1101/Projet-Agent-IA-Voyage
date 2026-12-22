@@ -1,52 +1,52 @@
 # Architecture
 
-## Jour 1
+## Current offline workflow
 
 ```mermaid
 flowchart TD
-    UI[Streamlit ou CLI] --> H[harness.run]
-    H --> V[Request et champs manquants]
-    V -->|incomplet| C[Clarification]
-    V -->|complet| R[context.route]
+    UI[Streamlit or CLI] --> H[harness.run]
+    H --> V[Validate request and required fields]
+    V -->|missing| C[Clarification]
+    V -->|complete| R[context.route]
     R --> S[registry.SKILLS]
-    S --> T[Runner et registre des outils]
+    S --> T[Runner and tool registry]
     T --> F[offline.py]
-    F --> A[Validation Pydantic]
+    F --> A[Pydantic validation]
     A --> E[State.results]
-    E -->|voyage complet| P[Planning et budget]
-    P --> Z[État final et trace]
-    E -->|recherche ciblée| Z
+    E -->|full trip| P[Planning and budget]
+    P --> Z[Final state and trace]
+    E -->|targeted search| Z
     C --> Z
-    T -->|erreur définitive| Z
+    T -->|terminal failure| Z
     Z --> UI
     UI --> DB[(SQLite)]
 ```
 
-L’intention est sélectionnée explicitement. Les trois recherches sont indépendantes. Le planning consomme leurs résultats triés. Python suffit pour cette séquence courte. Le registre associe un nom à une fonction, ce qui permet de remplacer un module isolément. Pydantic vérifie les frontières, tandis que SQLite permet de relire une exécution sans serveur.
+Users select an explicit intent. Each search can run independently. Planning consumes the sorted results. A short Python sequence keeps control flow visible. A name-to-function registry lets contributors replace a single skill. Pydantic checks boundaries and SQLite provides local replay without a database server.
 
-`context.py` vérifie les champs et détermine la route. Le contexte transmis aujourd’hui est la demande structurée. Les recherches filtrent ville, dates applicables, capacité ou préférences. Le planning prend les offres les moins chères, puis choisit au plus une visite par jour, sans répétition, sous le plafond restant. Il privilégie les intérêts et réserve si possible des visites intérieures pour la pluie. Un jour peut rester libre. Cette heuristique ne garantit aucun optimum.
+`context.py` checks required fields and chooses the route. The current context is a structured request. Searches filter by city, applicable dates, capacity and preferences. Planning takes the cheapest eligible flight and stay, then selects at most one unique visit per day within the remaining budget. It prioritizes interests and tries to reserve indoor options for rainy days. Free days are valid. This greedy strategy cannot guarantee an optimal itinerary.
 
-Le Runner autorise les outils de la route et compte toutes les tentatives. Par défaut, six appels au total et une nouvelle tentative par outil sur TimeoutError ou ConnectionError. Les bornes configurables sont 1–50 et 0–5 respectivement. Une réponse invalide arrête le traitement. Aucun délai mural imposé aux fonctions locales. Les futurs clients réseau devront fixer leur propre délai. La CLI et Streamlit sauvegardent l’état terminal, y compris les échecs métier. Les entrées rejetées avant création d’état ne sont pas stockées.
+Runner checks permissions and counts all attempts. Defaults allow six total calls and one retry per tool for TimeoutError or ConnectionError. The configurable ranges are 1–50 calls and 0–5 retries. Invalid output stops execution. Local functions have no wall-clock deadline. Future network adapters must set their own timeouts. The CLI and Streamlit save terminal states including domain failures. Inputs rejected before state creation are never stored.
 
-## Cible de fin de semaine
+## Target architecture
 
 ```mermaid
 flowchart LR
-    U[Texte et corrections] --> G[LangGraph]
-    M[(État SQLite)] <--> G
-    G --> B[Contexte limité et documents sourcés]
+    U[Text and corrections] --> G[LangGraph]
+    M[(SQLite session state)] <--> G
+    G --> B[Scoped context and sourced documents]
     B --> L[Ollama]
-    L --> D[Décision structurée]
-    D --> V{Contrôles Python}
-    V -->|clarifier ou approuver| U
-    V -->|autorisé| S[Registres et compétences]
-    S --> T[Outils validés et bornés]
-    T --> F[Catalogue local ou adaptateurs]
-    F --> K[Contrôle des résultats et du budget]
-    K -->|correction bornée| G
-    K -->|fin| X[Réponse et trace]
+    L --> D[Structured decision]
+    D --> V{Python checks}
+    V -->|clarify or approve| U
+    V -->|allowed| S[Registries and skills]
+    S --> T[Validated and bounded tools]
+    T --> F[Local catalogue or adapters]
+    F --> K[Verify results and budget]
+    K -->|bounded correction| G
+    K -->|finish| X[Answer and trace]
 ```
 
-P1 remplacera la route par un graphe avec état par session, reprise après clarification et compteurs de tours. Ollama proposera une intention et des champs validés. P3 sélectionnera seulement les contraintes, résultats utiles et extraits sourcés. P2 isolera les accès externes derrière les mêmes contrats. P4 vérifiera le coût et demandera un accord explicite avant tout assouplissement d’une contrainte. Un refus conservera les contraintes initiales. Aucun paiement.
+P1 will implement session state, clarification recovery and turn limits in LangGraph. Ollama will propose an intent and fields for validation. P3 will select relevant constraints, results and sourced excerpts. P2 will enforce tool contracts across providers. P4 will verify costs and request approval before relaxing constraints. A refusal preserves the original constraints. Payments are out of scope.
 
-Le choix d’un modèle local respecte le sujet et limite les coûts. Fixer modèle, empreinte et paramètres après essai sur le matériel disponible. Conserver le mode déterministe pour le développement et prévoir un rejeu de véritables traces d’inférence pour la soutenance.
+Local inference limits costs. Record the model digest and parameters for both systems. Keep deterministic development runs separate from recorded inference traces for the final presentation.

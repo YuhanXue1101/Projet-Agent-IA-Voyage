@@ -1,9 +1,23 @@
 from datetime import date
 from typing import Annotated, Literal, Self
 
-from pydantic import AwareDatetime, BaseModel, ConfigDict, Field, model_validator
+from pydantic import AwareDatetime, BaseModel, BeforeValidator, ConfigDict, Field, model_validator
 
-City = Literal["Rome", "Barcelone", "Lisbonne"]
+
+# Normalize labels from earlier requests and SQLite snapshots on input only.
+def normalize_city(value: object) -> object:
+    if isinstance(value, str):
+        return {"Barcelone": "Barcelona", "Lisbonne": "Lisbon"}.get(value, value)
+    return value
+
+
+def normalize_interest(value: object) -> object:
+    if isinstance(value, str):
+        return {"histoire": "history", "gastronomie": "gastronomy"}.get(value, value)
+    return value
+
+
+City = Annotated[Literal["Rome", "Barcelona", "Lisbon"], BeforeValidator(normalize_city)]
 Intent = Literal["transport", "accommodation", "activities", "planning"]
 Money = Annotated[int, Field(strict=True, ge=0)]
 Count = Annotated[int, Field(strict=True, gt=0)]
@@ -15,7 +29,7 @@ class Model(BaseModel):
 
 
 class Preferences(Model):
-    interests: list[Name] = []
+    interests: list[Annotated[Name, BeforeValidator(normalize_interest)]] = []
     indoor_only: bool = False
 
 
@@ -32,7 +46,7 @@ class Request(Model):
     @model_validator(mode="after")
     def check_range(self) -> Self:
         if self.start and self.end and self.end <= self.start:
-            raise ValueError("Le retour doit suivre le départ.")
+            raise ValueError("Return date must be after departure.")
         return self
 
 
@@ -78,7 +92,7 @@ class Stay(Item):
 
 class Activity(Item):
     name: Name
-    category: Name
+    category: Annotated[Name, BeforeValidator(normalize_interest)]
     indoor: bool
     admission_cents: Money
 

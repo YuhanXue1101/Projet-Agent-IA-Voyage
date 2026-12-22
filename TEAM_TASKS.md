@@ -1,6 +1,6 @@
-# Travailler à quatre
+# Working as a team of four
 
-Garder `main` stable, avec des branches courtes `feat/p1-routing`, `feat/p2-tools`, `feat/p3-context` et `feat/p4-planning`. Une branche d’intégration permanente alourdirait cette semaine. Intégrer chaque jour par petite pull request relue par un autre membre après CI verte. Synchroniser main avant de créer sa branche.
+Keep `main` stable. Use short branches named `feat/p1-routing`, `feat/p2-tools`, `feat/p3-context` and `feat/p4-planning`. Merge small pull requests daily after peer review and passing CI. Update main before creating a new branch.
 
 ```sh
 git switch main
@@ -8,81 +8,81 @@ git pull --ff-only
 git switch -c feat/p1-routing
 ```
 
-Adapter le nom de branche. Coordonner les changements de contrats avant de modifier les consommateurs. P1 intègre les dépendances communes. Chaque membre crée ses tests dans un fichier distinct et fournit cinq scénarios annotés dans son propre fichier `evaluation/test/pN.json` selon [le protocole](PROJECT_SPEC.md). Chacun documente ses choix et l’usage de l’IA, analyse un échec et prépare sa partie du rapport, des diapositives et de la présentation.
+Substitute your branch name. Coordinate shared contracts before updating consumers. P1 integrates shared dependencies. Each member writes separate tests and contributes five English scenarios in `evaluation/test/pN.json` following the [protocol](PROJECT_SPEC.md). Everyone documents decisions and AI assistance, analyzes a failure and contributes to the report, slides and presentation.
 
-## P1 · Agent et transport
+## P1 · Agent and transport
 
-Possède `travelagent/harness.py`, `store.py`, `skills/transport.py`, les futurs modules LLM et `evaluation/baseline.py`. Utiliser les outils locaux et une réponse structurée simulée pour commencer. Conserver run, State et les traces. Se coordonner avec P3 pour le contexte et P2 pour les outils. Priorité au routage et à la baseline avant toute API de vol.
+Own `travelagent/harness.py`, `store.py`, `skills/transport.py` and the planned LLM and `evaluation/baseline.py` modules. Start with local tools and an injectable fake model. Preserve run, State and traces. Coordinate context with P3 and tools with P2. Prioritize routing and the baseline before live flight integrations.
 
-Validation dans `tests/test_transport.py` et `tests/test_workflow.py`. Une recherche de vol ne consulte aucun logement. Une reprise conserve le budget de la bonne session. Une décision interdite est rejetée. Fournir le diagramme du workflow et les paramètres du modèle.
+In `tests/test_transport.py` and `tests/test_workflow.py` verify that a flight search skips accommodation, resuming a session preserves the correct budget and forbidden decisions are rejected. Provide a workflow diagram and model settings.
 
-**Prompt à copier**
+**Starter prompt**
 
-> Je suis P1 de TravelAgent. Lis AGENTS.md, TEAM_TASKS.md et les contrats. Lance les tests puis implémente une première route texte vers Request derrière une interface injectable, avec un faux modèle déterministe et des tests de clarification et de vol seul. Préserve run et SQLite. Prépare ensuite la baseline fixe avec les mêmes outils. Coordonne les dépendances LangGraph et Ollama, garde le mode offline par défaut. Explique les choix et les limites.
+> I am P1 on TravelAgent. Read AGENTS.md, TEAM_TASKS.md and DATA_CONTRACTS.md. Run tests, then implement English text extraction into Request behind an injectable interface using a deterministic double. Test clarification and flight-only searches. Preserve run and SQLite. Prepare the fixed baseline using the same tools. Coordinate LangGraph and Ollama dependencies and keep offline mode as the default. Explain decisions and limitations.
 
-## P2 · Audit des sources, outils et logement
+## P2 · Source review, tools and accommodation
 
-### Première mission · 2 à 3 heures au début de J2
+### First task · Two to three hours at the start of day 2
 
-Évaluer rapidement les six sources pour aider l’équipe à choisir lesquelles intégrer. Pendant cet audit, les autres membres avancent avec le catalogue simulé.
+Review these six sources to help the team decide which ones to integrate. Everyone else can continue with the synthetic catalogue.
 
-| Source à examiner | Point à vérifier en priorité | Responsable de l’intégration |
+| Candidate source | Priority check | Integration owner |
 |---|---|---|
-| SerpApi Google Flights | Prix aller-retour, dates et nombre d’adultes | P1 |
-| SerpApi Google Hotels | Prix par nuit ou par séjour, capacité et disponibilité | P2 |
-| Inside Airbnb | Villes couvertes, date des relevés et colonnes exploitables | P2 |
-| OpenStreetMap / Overpass | Catégories et coordonnées des lieux | P3 |
-| Open-Meteo | Horizon des prévisions et distinction avec les historiques | P3 |
-| Wikivoyage | Extraits utiles au RAG, attribution et réutilisation | P3 |
+| SerpApi Google Flights | Round-trip prices, dates and adult count | P1 |
+| SerpApi Google Hotels | Nightly versus stay prices, capacity and availability | P2 |
+| Inside Airbnb | City coverage, collection dates and usable columns | P2 |
+| OpenStreetMap / Overpass | Place categories and coordinates | P3 |
+| Open-Meteo | Forecast horizon and historical data distinction | P3 |
+| Wikivoyage | Useful RAG excerpts, attribution and reuse | P3 |
 
-Pour chaque source, vérifier la couverture de Rome, Barcelone et Lisbonne, le coût, les quotas, la clé requise, le format, la qualité des données, la facilité d’accès en Python et les droits de stockage hors ligne et de redistribution. Si possible, effectuer un appel gratuit ou charger un petit extrait. Si un accès manque, documenter la limite et passer à la suite.
+Check Rome, Barcelona and Lisbon coverage, pricing, quotas, key requirements, format, quality, ease of Python access, offline storage and redistribution rights. Where possible make a free request or load a small sample. Record access limitations and move on if blocked.
 
-**Livrables à produire par P2**
+**P2 deliverables**
 
-- `docs/DATA_SOURCES.md` avec une ligne par source, le lien officiel, la date de vérification, les points testés ou seulement documentés, les inconnues et une recommandation motivée (retenir, reporter ou écarter).
-- `notebooks/data_exploration.ipynb` avec les essais reproductibles. Isoler les appels réseau dans des cellules à lancer explicitement et retirer les clés des sorties.
-- `data/samples/` pour les petits extraits anonymisés dont la redistribution est autorisée. Sinon, indiquer comment reproduire l’essai sans publier les données.
+- `docs/DATA_SOURCES.md` with one row per source, official link, review date, tested versus documented claims, unknowns and a reasoned recommendation to adopt, defer or reject.
+- `notebooks/data_exploration.ipynb` with reproducible checks. Isolate network calls in explicitly run cells and remove credentials from outputs.
+- `data/samples/` for small anonymized samples permitted for redistribution. Otherwise document how to reproduce the check without publishing the data.
 
-P4 utilise les résultats normalisés pour le planning et l’affichage. P2 partage ses conclusions dès la fin du créneau puis reprend ses tâches techniques.
+P4 consumes normalized results for planning and display. P2 shares findings at the end of the review and resumes technical work.
 
-### Deuxième mission · Outils et logement
+### Second task · Tools and accommodation
 
-Possède `travelagent/tools.py`, `offline.py`, `skills/accommodation.py` et `evaluation/dev.json`. L’interface de départ associe fetch(Request) à un TypeAdapter. Injecter une fonction temporairement indisponible via replace. Laisser P1 et P3 développer leurs adaptateurs dans des fichiers séparés. Centraliser les cas annotés et vérifier leur indépendance.
+Own `travelagent/tools.py`, `offline.py`, `skills/accommodation.py` and `evaluation/dev.json`. The interface pairs fetch(Request) with a TypeAdapter. Inject transient failures with replace. P1 and P3 develop adapters in separate files. Consolidate annotated cases and verify their independence.
 
-Validation dans `tests/test_tools.py` et `tests/test_accommodation.py`. Tester capacité, disponibilité, coût total du séjour, délai dépassé, sortie invalide, nombre de tentatives et trace. Préparer la description des sources, dates et limites.
+In `tests/test_tools.py` and `tests/test_accommodation.py` cover capacity, availability, full stay costs, timeouts, invalid output, attempt counts and traces. Document sources, dates and limitations.
 
-**Prompt à copier**
+**Starter prompt**
 
-> Je suis P2 de TravelAgent. Lis AGENTS.md, TEAM_TASKS.md et DATA_CONTRACTS.md. Commence par l’audit de 2 à 3 heures des six sources listées dans ma section. Produis docs/DATA_SOURCES.md et notebooks/data_exploration.ipynb. Distingue les essais réels des informations documentaires et signale les accès bloqués. Ne conserve dans data/samples/ que les extraits anonymisés et redistribuables. Laisse les intégrations de vols à P1 et celles des activités, de la météo et du RAG à P3. Ensuite, teste le Runner et ajoute un adaptateur de logement interchangeable avec le catalogue local et des tests de panne, de délai et de capacité. Préserve registry et le mode hors ligne. Propose un validateur des annotations pour les quatre fichiers de test. Exécute la suite et explique les garanties.
+> I am P2 on TravelAgent. Read AGENTS.md, TEAM_TASKS.md and DATA_CONTRACTS.md. Start with the two to three hour review of all six sources. Produce docs/DATA_SOURCES.md and notebooks/data_exploration.ipynb. Separate observed results from documentation and report blocked access. Keep only anonymized, redistributable extracts in data/samples/. Leave flight integration to P1 and activities, weather and RAG to P3. Then test Runner and add a swappable accommodation adapter with failure, timeout and capacity tests. Preserve registry and offline mode. Propose an annotation validator for the four test files. Run the suite and explain what the controls guarantee.
 
-## P3 · Contexte et activités
+## P3 · Context and activities
 
-Possède `travelagent/context.py`, `registry.py`, `skills/activities.py`, `evaluation/dev.ipynb` et le futur `evaluation/metrics.py`. Utiliser le catalogue météo et les traces de replay. Convenir du contexte minimal avec P1. Commencer par une recherche lexicale sur quelques documents locaux sourcés avant de décider si des embeddings sont utiles.
+Own `travelagent/context.py`, `registry.py`, `skills/activities.py`, `evaluation/dev.ipynb` and the planned `evaluation/metrics.py`. Use weather fixtures and replay traces. Agree on minimal context with P1. Start with lexical retrieval over a few sourced local documents before deciding whether embeddings help.
 
-Validation dans `tests/test_activities.py` et `tests/test_metrics.py`. Vérifier pluie, préférence intérieure, absence de météo, extraits sourcés et dénominateurs nuls. Livrer le notebook, les formules et l’analyse des erreurs.
+In `tests/test_activities.py` and `tests/test_metrics.py` check rain, indoor preferences, missing weather, sourced excerpts and zero denominators. Deliver the notebook, formulas and failure analysis.
 
-**Prompt à copier**
+**Starter prompt**
 
-> Je suis P3 de TravelAgent. Lis AGENTS.md, TEAM_TASKS.md et PROJECT_SPEC.md. Construis dans context.py une fonction pure qui sélectionne les contraintes et informations utiles pour une compétence, en préservant route et missing_fields. Teste la pertinence des activités et la météo absente avec les données locales. Prépare les métriques du notebook à partir de traces de développement, distingue-les du futur benchmark. Explique les choix et teste hors ligne.
+> I am P3 on TravelAgent. Read AGENTS.md, TEAM_TASKS.md and PROJECT_SPEC.md. Build a pure function in context.py to select relevant constraints and information for a skill. Preserve route and missing_fields. Test activity relevance and missing weather with local fixtures. Prepare notebook metrics using development traces and distinguish them from the future benchmark. Explain decisions and test offline.
 
-## P4 · Planning et interface
+## P4 · Planning and interface
 
-Possède `travelagent/skills/planning.py`, `app.py` et le futur `evaluation/charts.py`. Partir de `run(REFERENCE).results` et utiliser des copies locales pour simuler des offres incompatibles. Le plan consomme les trois résultats. Convenir avec P1 du statut d’approbation et avec P3 des colonnes des graphiques.
+Own `travelagent/skills/planning.py`, `app.py` and the planned `evaluation/charts.py`. Start from `run(REFERENCE).results` and copy data locally to simulate incompatible offers. Planning consumes all three search results. Agree on approval status with P1 and chart columns with P3.
 
-Validation dans `tests/test_planning.py` et `tests/test_app.py`. Recalcul indépendant, plafond exact, impossibilité, pluie, jours libres et traces lisibles. Livrer les graphiques avec effectifs, le parcours de démo et ses limites.
+In `tests/test_planning.py` and `tests/test_app.py` check independent cost calculations, exact ceilings, infeasibility, rain, free days and readable traces. Deliver charts with sample sizes, the demo walkthrough and its limitations.
 
-**Prompt à copier**
+**Starter prompt**
 
-> Je suis P4 de TravelAgent. Lis AGENTS.md, TEAM_TASKS.md et DATA_CONTRACTS.md. Ajoute un validateur Python indépendant du programme et du budget en centimes, avec tests de dépassement, d’incompatibilité et de pluie. Améliore ensuite app.py pour montrer les contraintes, les sources et les jours libres. Garde le scénario de Rome et les tests AppTest. Ne modifie pas les registres. Exécute les tests et explique les compromis.
+> I am P4 on TravelAgent. Read AGENTS.md, TEAM_TASKS.md and DATA_CONTRACTS.md. Add an independent Python validator for itineraries and integer-cent budgets. Test overspending, incompatible constraints and rain. Then improve app.py to show constraints, sources and free days in English. Preserve the Rome case and AppTest checks. Leave registries unchanged. Run the tests and explain trade-offs.
 
-## Calendrier
+## Schedule
 
-| Jour | Résultat partagé attendu |
+| Day | Shared outcome |
 |---|---|
-| J1 | Installation locale par chacun, contrats v1, démo et tests de référence |
-| J2 | P2 partage l’audit des six sources après 2 à 3 heures. En parallèle, chacun avance sur sa branche avec les doubles, les tests unitaires et cinq propositions de cas |
-| J3 | Fusion des compétences et première route sur texte. Vérifier trois parcours en équipe et figer les interfaces |
-| J4 | Finaliser limites, mémoire, reprise et baseline. Geler les cas de test. Reporter les API facultatives si nécessaire |
-| J5 | Comparatif à paramètres identiques, conservation des traces, revue des erreurs et des métriques |
-| J6 | Rapport, graphiques, diapositives, répétition chronométrée et vérification sur un autre ordinateur |
-| J7 | Corrections ciblées, nouveau contrôle de reproduction, vidéo, étiquette Git de livraison et dépôt des livrables |
+| 1 | Local setup for everyone, v1 contracts, demo and reference tests |
+| 2 | P2 shares the six-source review after two to three hours. Everyone develops on separate branches with doubles, unit tests and five proposed cases |
+| 3 | Integrate skills and the first text route. Check three journeys as a team and freeze interfaces |
+| 4 | Finalize limits, memory, recovery and baseline. Freeze held-out cases. Defer optional APIs if needed |
+| 5 | Run paired comparisons under equal settings, retain traces, review errors and metrics |
+| 6 | Write the report, prepare charts and slides, rehearse with a timer and verify on another computer |
+| 7 | Make targeted fixes, rerun reproduction checks, record the video, tag the release and submit |

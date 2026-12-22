@@ -1,12 +1,12 @@
 # TravelAgent
 
-Projet universitaire 1 · Domain-Specific Agent Harness · Équipe de quatre
+University project 1 · Domain-Specific Agent Harness · Team of four
 
-Une demande structurée entre dans un workflow Python qui sélectionne les compétences, limite les appels et conserve les étapes exécutées. Cette version du jour 1 fonctionne avec des données synthétiques. Aucune réservation, clé API ou inférence.
+TravelAgent routes a structured request to the relevant travel skills, limits tool calls and records the outcome. The offline demo uses synthetic data. It requires no API key or model and cannot make bookings.
 
-## Installation depuis un clone propre
+## Set up a fresh clone
 
-Depuis la racine, utiliser CPython 3.11 et une connexion uniquement pour installer les paquets. Sous Windows PowerShell, l’activation du venv est facultative.
+Use CPython 3.11 from the repository root. Installing packages requires internet access. On Windows PowerShell, you can run the virtual environment directly.
 
 ```powershell
 py -3.11 -m venv .venv
@@ -15,7 +15,7 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-Sous Linux ou macOS, créer et activer l’environnement avec `python3.11 -m venv .venv` puis `source .venv/bin/activate`. Sous Windows, pour les commandes abrégées ci-dessous, activer avec `.\.venv\Scripts\Activate.ps1` ou remplacer `python` par `.\.venv\Scripts\python.exe`.
+On Linux or macOS, run `python3.11 -m venv .venv` and `source .venv/bin/activate`. On Windows, use `.\.venv\Scripts\Activate.ps1` or replace `python` in the commands below with `.\.venv\Scripts\python.exe`.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -23,17 +23,17 @@ python -m travelagent
 python -m streamlit run app.py
 ```
 
-Ouvrir http://localhost:8501 et cliquer sur **Rechercher**. Arrêter le serveur avec Ctrl+C. La démo fonctionne ensuite sans Internet. Le navigateur communique avec le serveur local.
+Open http://localhost:8501 and click **Search**. Use Ctrl+C to stop the server. The browser only needs the local server for the demo.
 
-## Parcours à essayer
+## Try three requests
 
-- Rome, 10–14 mai 2027, deux adultes, 1 000 €. Vérifier 240 € de vols, 360 € de logement et 136 € d’activités, soit **736 €** pour le groupe. Repas et transports locaux exclus.
-- Passer à 100 € pour voir le minimum de 600 € avant activités. Choisir « À préciser » pour observer une clarification sans appel.
-- Choisir « Logement » puis Barcelone. La trace contient uniquement `tool.accommodation` comme outil.
+- Choose Rome, May 10–14, 2027, two adults and a €1,000 budget. Expect €240 for flights, €360 for accommodation and €136 for activities. The **€736 group total** excludes meals and local travel.
+- Lower the budget to €100 to see the €600 minimum before activities. Select **Not specified** as the destination to trigger a clarification without tool calls.
+- Choose **Accommodation** and Barcelona. The only tool in the trace should be `tool.accommodation`.
 
-Le catalogue couvre Paris et trois villes, avec un seul aller-retour daté par gamme. La météo couvre cinq dates. Les recherches d’activités hors période restent possibles sans météo. Les visites sont organisées par jour, sans vérification des horaires ni des trajets locaux.
+The catalogue covers flights from Paris to three cities on one date pair per fare class and five days of weather. Activity searches outside that window can return suggestions without forecasts. The planner assigns visits by day without verifying opening hours or travel times.
 
-## Contrôles et configuration
+## Checks and configuration
 
 ```sh
 python -m travelagent examples/stay.json
@@ -43,12 +43,12 @@ python -m ruff format --check .
 python -m evaluation.replay
 ```
 
-La CLI accepte un fichier JSON UTF-8. Codes de sortie 0 pour succès, 1 pour clarification ou échec métier, 2 pour entrée invalide. Le dernier script écrit une ligne JSON par cas de développement. Le notebook facultatif `evaluation/dev.ipynb` utilise le même code dans un noyau Python 3.11 équipé des dépendances du projet. Jupyter reste facultatif et séparé.
+The CLI accepts UTF-8 JSON. Exit codes are 0 for success, 1 for clarification or a domain failure and 2 for invalid input. Replay prints one JSON line per development case. The optional `evaluation/dev.ipynb` uses the same code in a Python 3.11 kernel with project dependencies. Install Jupyter separately if needed.
 
-Les valeurs de `.env.example` sont déjà les défauts. Définir les variables dans le shell, par exemple `$env:TRAVEL_MAX_CALLS="1"` sous PowerShell puis `Remove-Item Env:TRAVEL_MAX_CALLS` pour rétablir le défaut. Aucun chargement automatique de fichier .env. SQLite conserve les demandes et résultats en clair dans `travel.sqlite3`. Utiliser uniquement des exemples anonymes. Ne jamais versionner la base ni les secrets.
+`.env.example` lists defaults. Set shell variables directly, for example `$env:TRAVEL_MAX_CALLS="1"` in PowerShell. Restore the default with `Remove-Item Env:TRAVEL_MAX_CALLS`. The project does not automatically load .env files. SQLite stores requests and results as plain text in `travel.sqlite3`. Use anonymous examples and keep databases and credentials out of Git.
 
-`pyproject.toml` déclare les dépendances directes. `requirements.txt` fige l’environnement de démonstration et de test Python 3.11. Lors d’un changement, installer `python -m pip install ".[dev]"` dans un environnement neuf, régénérer les versions avec `python -m pip freeze --exclude travelagent`, vérifier le diff puis tester une installation propre. GitHub Actions contrôle le lint, les tests et la CLI sur Ubuntu.
+`pyproject.toml` lists direct dependencies. `requirements.txt` pins demo and test packages for Python 3.11. When updating dependencies, run `python -m pip install ".[dev]"` in a fresh environment, regenerate pins with `python -m pip freeze --exclude travelagent`, review the diff and verify a clean install. GitHub Actions checks lint, tests and the CLI on Ubuntu.
 
-## Repères
+## Project guides
 
-[Spécification et évaluation](PROJECT_SPEC.md) · [Architecture](ARCHITECTURE.md) · [Contrats](DATA_CONTRACTS.md) · [Équipe et prompts Codex](TEAM_TASKS.md) · [Instructions communes](AGENTS.md)
+[Specification and evaluation](PROJECT_SPEC.md) · [Architecture](ARCHITECTURE.md) · [Data contracts](DATA_CONTRACTS.md) · [Team tasks and Codex prompts](TEAM_TASKS.md) · [Contributor instructions](AGENTS.md)

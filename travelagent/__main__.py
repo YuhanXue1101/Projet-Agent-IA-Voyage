@@ -15,7 +15,7 @@ REFERENCE = {
     "end": "2027-05-14",
     "adults": 2,
     "budget_cents": 100000,
-    "preferences": {"interests": ["histoire", "culture", "gastronomie"]},
+    "preferences": {"interests": ["history", "culture", "gastronomy"]},
 }
 
 
@@ -27,9 +27,9 @@ def main():
         state = run(Request.model_validate_json(args.file.read_bytes()) if args.file else REFERENCE)
     except (ValidationError, OSError, ValueError) as error:
         parser.error(str(error))
-    print("Simulation locale | SQLite #", save(state))
+    print("Local simulation | SQLite #", save(state))
     if state.plan:
-        print(f"Total groupe : {state.plan.budget.total_cents / 100:.2f} EUR")
+        print(f"Group total {state.plan.budget.total_cents / 100:.2f} EUR")
     print(state.model_dump_json(indent=2))
     return int(state.status != "ok")
 

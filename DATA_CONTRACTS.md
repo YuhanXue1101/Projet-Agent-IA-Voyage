@@ -1,8 +1,8 @@
-# Contrats partagés · v1
+# Shared data contracts · v1
 
-La référence exécutable est `travelagent/models.py`. Générer les schémas avec `Request.model_json_schema()` ou `State.model_json_schema()`. Les champs inconnus sont refusés. Les champs optionnels absents ou `null` indiquent une inconnue. Zéro représente une valeur connue.
+The executable reference is `travelagent/models.py`. Generate schemas with `Request.model_json_schema()` or `State.model_json_schema()`. Unknown fields are rejected. Missing optional fields or `null` indicate unknown values. Zero is a known value.
 
-## Entrées
+## Requests
 
 ```json
 {
@@ -13,47 +13,48 @@ La référence exécutable est `travelagent/models.py`. Générer les schémas a
   "end": "2027-05-14",
   "adults": 2,
   "budget_cents": 100000,
-  "preferences": {"interests": ["histoire", "culture", "gastronomie"], "indoor_only": false}
+  "preferences": {"interests": ["history", "culture", "gastronomy"], "indoor_only": false}
 }
 ```
 
 ```json
-{"intent":"accommodation","destination":"Lisbonne","adults":2}
+{"intent":"accommodation","destination":"Lisbon","adults":2}
 ```
 
-Le second exemple conduit à une clarification sur `start` et `end`. Tous les champs de Request peuvent être omis. Les préférences valent par défaut une liste vide et `false`. L’intention manquante est demandée en premier.
+The second example asks for `start` and `end`. Request accepts partial input. Preferences default to an empty list and `false`. Missing intent triggers the first question.
 
-| Intention | Champs pour exécuter |
+| Intent | Required for execution |
 |---|---|
 | transport | destination, start, end, adults, origin |
 | accommodation, activities | destination, start, end, adults |
 | planning | destination, start, end, adults, origin, budget_cents |
 
-- Départ Paris. Valeurs exactes Rome, Barcelone, Lisbonne. Dates locales ISO AAAA-MM-JJ, retour strictement après départ. N nuits = fin − début, N+1 journées inclusives. Horodatages ISO 8601 avec décalage UTC obligatoire. Durées en minutes. Nombre d’adultes entier positif.
-- Tous les montants sont des entiers en centimes EUR, positifs ou nuls. Le plafond concerne le groupe et le périmètre demandé. Une recherche d’activités compare chaque option au plafond, sans les cumuler. Les centres d’intérêt sont des préférences souples en minuscules. `indoor_only` est impératif.
-- Un prix obligatoire inconnu exclut l’offre. Ne jamais le remplacer par 0. Une météo absente laisse les activités non filtrées par la pluie. Les dates de la demande ne garantissent aucune disponibilité réelle.
+- Origin is Paris. Use Rome, Barcelona or Lisbon. Local ISO dates use YYYY-MM-DD. Return must be after departure. N nights equal end minus start, giving N+1 inclusive days. ISO 8601 timestamps require a UTC offset. Durations use minutes. Adults must be a positive integer.
+- All prices are nonnegative integer euro cents. The ceiling covers the group and the requested scope. Activity searches check each option separately. Lowercase interests are soft preferences. `indoor_only` is mandatory when true.
+- Exclude offers missing a required price. Never substitute zero. Missing weather leaves activities unfiltered for rain. Requested dates do not guarantee availability.
+- For compatibility, input validation converts legacy French city and interest labels to their English equivalents in requests and nested results. This includes `Barcelone` → `Barcelona`, `Lisbonne` → `Lisbon`, `histoire` → `history` and `gastronomie` → `gastronomy`. Consumers should compare canonical English values. Existing SQLite rows remain untouched. Historical names and messages retain their original wording.
 
-## Réponses
+## Results
 
-| Objet | Convention |
+| Object | Convention |
 |---|---|
-| Source | kind parmi synthetic, historical, estimated, live. provider identifie la source. as_of date la capture ou la version fictive. Aucune actualisation automatique. |
-| Flight | city est la destination. outbound et inbound sont les départs locaux aller et retour. minutes_each_way est la durée par trajet. roundtrip_cents couvre un adulte aller-retour. |
-| Stay | start et end délimitent la disponibilité, départ le dernier jour. capacity en adultes. nightly_cents pour le logement entier. |
-| Activities | options contient des Activity avec category, indoor et admission_cents par adulte. weather contient des Weather par day avec rain et temperature_c en °C. |
-| Results | flights, stays et activities. null signifie résultat absent. Une liste vide signifie recherche sans correspondance. Les résultats partiels restent consultables après échec. |
-| Plan | flight, stay, days de type Day avec day et activity facultative, budget de type Budget. |
-| State | request, status, results, plan et issue facultatifs, trace ordonnée. running est transitoire, ok indique un résultat, clarify une précision, failed un échec. |
+| Source | kind is synthetic, historical, estimated or live. provider identifies the source. as_of dates the capture or fixture version. No automatic refresh. |
+| Flight | city is the destination. outbound and inbound are local departure timestamps for each leg. minutes_each_way is the duration per leg. roundtrip_cents covers one adult both ways. |
+| Stay | start and end bound availability with checkout on the final day. capacity counts adults. nightly_cents covers the entire property. |
+| Activities | options contains Activity objects with category, indoor and admission_cents per adult. weather contains Weather by day with rain and temperature_c in °C. |
+| Results | flights, stays and activities. null indicates no result yet. An empty list means no matches. Partial results remain available after a failure. |
+| Plan | flight, stay, days of type Day with day and optional activity, and a Budget object. |
+| State | request, status, results, optional plan and issue, ordered trace. running is transient. Terminal states are ok, clarify and failed. |
 
-`Budget.total_cents` est une propriété recalculée, non sérialisée. Additionner les trois postes de groupe dans le JSON. Transport = aller-retour × adultes. Logement = tarif × nuits. Activités = somme des entrées retenues × adultes.
+`Budget.total_cents` is computed and excluded from JSON. Add the three group amounts. Transport equals round-trip fare times adults. Accommodation equals nightly rate times nights. Activities equal the sum of selected admission prices times adults.
 
 ```json
 {"transport_cents":24000,"accommodation_cents":36000,"activities_cents":13600}
 ```
 
-## Interfaces
+## Public interfaces
 
-Depuis la racine, cet exemple injecte un fournisseur vide sans changer le registre global.
+From the repository root, inject an empty provider without changing the global registry.
 
 ```python
 from dataclasses import replace
@@ -72,8 +73,8 @@ assert state.issue.code == "no_match"
 assert load(save(state)) == state
 ```
 
-- `run(request, *, tools=None, limits=None) -> State` accepte un dictionnaire ou Request. Une entrée mal formée lève ValidationError. La couche appelante présente cette erreur avant toute recherche. Une demande incomplète valide renvoie Issue avec code missing et liste missing.
-- `SKILLS[name](state, runner)` modifie uniquement le résultat de sa compétence ou le plan. Le planning suppose les trois résultats disponibles et triés. Chaque recherche passe par `runner.call(name, state.request)`.
-- `Tool.fetch(Request)` reçoit une copie et retourne une liste de Flight, une liste de Stay ou Activities selon le nom. Le TypeAdapter accepte aussi les dictionnaires compatibles. Les erreurs temporaires lèvent TimeoutError ou ConnectionError. Les autres échecs de fournisseur sont terminaux.
-- `Issue.code` distingue denied, limit, unavailable, invalid_output, tool_error, no_match et budget. L’interface affiche message. Les événements skill.* signalent une sélection. Chaque tool.* porte un numéro attempt à partir de 1 et une issue ok, transient ou error. finish indique le code final ou ok. Compter les tentatives, y compris les échecs.
-- `store.save` renvoie un identifiant local entier. `store.load` recharge le State, sans relancer les outils. Les appels directs à run ne touchent pas au disque.
+- `run(request, *, tools=None, limits=None) -> State` accepts a dictionary or Request. Malformed input raises ValidationError before any search. Valid incomplete requests return Issue with code missing and a missing list.
+- `SKILLS[name](state, runner)` updates its own result or plan. Planning expects three populated search results with sorted offers. Searches use `runner.call(name, state.request)`.
+- `Tool.fetch(Request)` receives a copy and returns a list of Flight, a list of Stay or an Activities object. TypeAdapter also accepts matching dictionaries. TimeoutError and ConnectionError signal transient failures. Other provider failures are terminal.
+- `Issue.code` distinguishes denied, limit, unavailable, invalid_output, tool_error, no_match and budget. The UI displays message. Events prefixed skill. record selection. Each tool. event has an attempt starting at 1 and an outcome of ok, transient or error. finish records the final code or ok. Count every attempt, including failures.
+- `store.save` returns a local integer ID. `store.load` restores State without rerunning tools. Calling run directly does not write to disk.

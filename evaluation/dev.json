@@ -11,9 +11,9 @@
       "budget_cents": 100000,
       "preferences": {
         "interests": [
-          "histoire",
+          "history",
           "culture",
-          "gastronomie"
+          "gastronomy"
         ]
       }
     },
@@ -33,16 +33,16 @@
     "request": {
       "intent": "accommodation",
       "origin": "Paris",
-      "destination": "Barcelone",
+      "destination": "Barcelona",
       "start": "2027-05-10",
       "end": "2027-05-14",
       "adults": 2,
       "budget_cents": 100000,
       "preferences": {
         "interests": [
-          "histoire",
+          "history",
           "culture",
-          "gastronomie"
+          "gastronomy"
         ]
       }
     },
@@ -67,9 +67,9 @@
       "budget_cents": 100000,
       "preferences": {
         "interests": [
-          "histoire",
+          "history",
           "culture",
-          "gastronomie"
+          "gastronomy"
         ]
       }
     },
@@ -92,9 +92,9 @@
       "budget_cents": 10000,
       "preferences": {
         "interests": [
-          "histoire",
+          "history",
           "culture",
-          "gastronomie"
+          "gastronomy"
         ]
       }
     },
@@ -121,9 +121,9 @@
       "budget_cents": 100000,
       "preferences": {
         "interests": [
-          "histoire",
+          "history",
           "culture",
-          "gastronomie"
+          "gastronomy"
         ]
       }
     },
@@ -148,9 +148,9 @@
       "budget_cents": 100000,
       "preferences": {
         "interests": [
-          "histoire",
+          "history",
           "culture",
-          "gastronomie"
+          "gastronomy"
         ]
       }
     },
@@ -173,9 +173,9 @@
       "budget_cents": 100000,
       "preferences": {
         "interests": [
-          "histoire",
+          "history",
           "culture",
-          "gastronomie"
+          "gastronomy"
         ]
       }
     },

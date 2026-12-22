@@ -1,12 +1,12 @@
-# Instructions communes
+# Contributor instructions
 
-TravelAgent est un projet universitaire de quatre étudiants sur le contrôle des décisions d’un LLM dans le domaine du voyage. La priorité est une exécution explicable, reproductible et vérifiable en une semaine.
+TravelAgent is a one-week university project for four students. The goal is to make LLM decisions in travel planning explainable, reproducible and verifiable.
 
-Avant un changement majeur, lire [la spécification](PROJECT_SPEC.md), [l’architecture](ARCHITECTURE.md), [les contrats](DATA_CONTRACTS.md) et [la répartition](TEAM_TASKS.md). Consulter `git status -sb` et préserver les travaux en cours.
+Before major changes, read the [specification](PROJECT_SPEC.md), [architecture](ARCHITECTURE.md), [contracts](DATA_CONTRACTS.md) and [team assignments](TEAM_TASKS.md). Run `git status -sb` and preserve work in progress.
 
-- P1 possède le workflow, SQLite, le LLM, le transport et la baseline. P2 possède les outils, les données, le logement et les scénarios. P3 possède le registre des compétences, le contexte, les activités, le RAG et les métriques. P4 possède le planning, le budget, l’interface et les graphiques.
-- P2 commence par un audit de 2 à 3 heures des six sources de voyage décrites dans TEAM_TASKS.md. Consulter ses recommandations dans `docs/DATA_SOURCES.md` dès qu’elles sont disponibles. Chaque membre reste responsable des intégrations de son domaine et peut avancer avec les données simulées.
-- Modifier en priorité son module et ses propres tests. Proposer les changements de `models.py` dans une petite PR commune avec un exemple, les impacts sur SQLite et les consommateurs, des tests de compatibilité et la mise à jour des contrats. Préférer un champ optionnel à un renommage.
-- Identifiants et code en anglais, documentation et messages utilisateur en français. Calculs en centimes entiers. Conserver les sources, les valeurs inconnues et les statuts. Ne jamais inventer de prix ou de résultats d’évaluation.
-- UI → harness → compétences → outils validés → fournisseurs. Aucun accès réseau implicite. Conserver les doubles injectables et la démo sans clé. Borner les appels et tracer les échecs. Exclure secrets, données personnelles et bases locales.
-- Ajouter un test nominal et un échec pertinent par changement. Dans le venv, exécuter `python -m ruff check .`, `python -m ruff format --check .`, `python -m pytest -q` et `python -m travelagent`. Rejouer `python -m evaluation.replay` si le comportement change. Documenter les limites et toute commande nouvelle dans le README. Ne pas ajuster les scénarios de test final pour améliorer les scores.
+- P1 owns the workflow, SQLite, LLM, transport and baseline. P2 owns tools, data, accommodation and scenarios. P3 owns the skill registry, context, activities, RAG and metrics. P4 owns planning, budgets, UI and charts.
+- P2 starts with a two to three hour review of the six travel sources in TEAM_TASKS.md. Consult `docs/DATA_SOURCES.md` when available. Each member integrates their own sources and can work with synthetic data meanwhile.
+- Focus edits on your module and tests. Propose shared `models.py` changes in a small coordinated PR with an example, SQLite and consumer impacts, compatibility tests and updated contracts. Prefer optional additions over renames.
+- Use English for project code, documentation, prompts, UI, examples and evaluation data. Keep compatibility with earlier saved requests. Calculate in integer euro cents. Preserve provenance, unknown values and statuses. Never fabricate prices or evaluation results.
+- Follow UI → harness → skills → validated tools → providers. No implicit network calls. Keep injectable test doubles and the keyless offline demo. Bound calls and trace failures. Exclude secrets, personal data and local databases.
+- Add a success test and a relevant failure test for each behavior change. In the virtual environment run `python -m ruff check .`, `python -m ruff format --check .`, `python -m pytest -q` and `python -m travelagent`. Run `python -m evaluation.replay` after behavior changes. Document new commands and limitations in the README. Never tune held-out cases to improve scores.

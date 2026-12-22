@@ -51,11 +51,11 @@ class Runner:
     def call(self, name: str, request: Request):
         q = Request.model_validate(request.model_dump())
         if missing_fields(q) or name not in self.tools or q.intent not in ("planning", name):
-            raise Failure("denied", "Appel non autorisé ou incomplet.")
+            raise Failure("denied", "Tool call denied or incomplete.")
         tool = self.tools[name]
         for attempt in range(1, self.limits.retries + 2):
             if self.calls >= self.limits.max_calls:
-                raise Failure("limit", "Limite globale d’appels atteinte.")
+                raise Failure("limit", "Tool call limit reached.")
             self.calls += 1
             event = Event(step=f"tool.{name}", attempt=attempt, outcome="error")
             self.trace.append(event)
@@ -68,9 +68,9 @@ class Runner:
                 event.outcome = "transient"
                 if attempt > self.limits.retries:
                     raise Failure(
-                        "unavailable", "Source indisponible après les tentatives prévues."
+                        "unavailable", "Provider unavailable after the allowed attempts."
                     ) from None
             except ValidationError:
-                raise Failure("invalid_output", "Réponse fournisseur invalide.") from None
+                raise Failure("invalid_output", "Invalid provider response.") from None
             except Exception as exc:
-                raise Failure("tool_error", "Échec de la source.") from exc
+                raise Failure("tool_error", "Provider request failed.") from exc

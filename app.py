@@ -8,25 +8,25 @@ from travelagent.store import save
 
 st.set_page_config(page_title="TravelAgent", page_icon="🧭")
 st.title("TravelAgent")
-st.caption("Simulation hors ligne · Départ de Paris · Catalogue du 10 au 14 mai 2027")
+st.caption("Offline simulation · From Paris · Sample dates May 10–14, 2027")
 choices = {
-    "Voyage complet": "planning",
-    "Vol aller-retour": "transport",
-    "Logement": "accommodation",
-    "Activités": "activities",
+    "Full trip": "planning",
+    "Round-trip flight": "transport",
+    "Accommodation": "accommodation",
+    "Activities": "activities",
 }
 with st.form("trip"):
     left, right = st.columns(2)
-    intent = left.selectbox("Recherche", choices.keys())
-    city = right.selectbox("Destination", ["Rome", "Barcelone", "Lisbonne", "À préciser"])
-    start = left.date_input("Départ", date(2027, 5, 10))
-    end = right.date_input("Retour", date(2027, 5, 14))
-    adults = left.number_input("Adultes", 1, 20, 2)
-    euros = right.number_input("Budget du groupe (€)", 0, value=1000)
-    tags = ["histoire", "culture", "gastronomie", "nature"]
-    interests = st.multiselect("Centres d’intérêt", tags, default=tags[:3])
-    indoor = st.checkbox("Activités en intérieur uniquement")
-    submit = st.form_submit_button("Rechercher", type="primary")
+    intent = left.selectbox("Search", choices.keys())
+    city = right.selectbox("Destination", ["Rome", "Barcelona", "Lisbon", "Not specified"])
+    start = left.date_input("Departure", date(2027, 5, 10))
+    end = right.date_input("Return", date(2027, 5, 14))
+    adults = left.number_input("Adults", 1, 20, 2)
+    euros = right.number_input("Group budget (€)", 0, value=1000)
+    tags = ["history", "culture", "gastronomy", "nature"]
+    interests = st.multiselect("Interests", tags, default=tags[:3])
+    indoor = st.checkbox("Indoor activities only")
+    submit = st.form_submit_button("Search", type="primary")
 
 if submit:
     try:
@@ -34,7 +34,7 @@ if submit:
             {
                 "intent": choices[intent],
                 "origin": "Paris",
-                "destination": None if city == "À préciser" else city,
+                "destination": None if city == "Not specified" else city,
                 "start": start,
                 "end": end,
                 "adults": adults,
@@ -45,42 +45,40 @@ if submit:
     except (ValidationError, ValueError) as error:
         st.error(str(error))
         st.stop()
-    st.caption(f"Exécution locale n° {save(state)} · Toutes les données sont fictives.")
+    st.caption(f"Local run #{save(state)} · All data is synthetic.")
     if state.issue:
         st.warning(state.issue.message + " " + ", ".join(state.issue.missing))
     elif state.plan:
         plan = state.plan
         b = plan.budget
-        st.metric("Total du groupe", f"{b.total_cents / 100:.2f} €")
-        st.caption("Hors repas et déplacements locaux. Horaires de visite à confirmer.")
+        st.metric("Group total", f"{b.total_cents / 100:.2f} €")
+        st.caption("Excludes meals and local travel. Check opening hours before visiting.")
         st.table(
             [
-                {"Poste": label, "Groupe (€)": value / 100}
+                {"Item": label, "Group (€)": value / 100}
                 for label, value in [
-                    (f"Vol {plan.flight.name}", b.transport_cents),
+                    (f"Flight {plan.flight.name}", b.transport_cents),
                     (plan.stay.name, b.accommodation_cents),
-                    ("Activités", b.activities_cents),
+                    ("Activities", b.activities_cents),
                 ]
             ]
         )
         for day in plan.days:
             st.write(
-                day.day.strftime("%d/%m"),
+                day.day.strftime("%Y-%m-%d"),
                 " · ",
-                day.activity.name if day.activity else "Temps libre",
+                day.activity.name if day.activity else "Free time",
             )
     else:
         r = state.results
         for f in r.flights or []:
-            st.write(f"{f.name} · {f.roundtrip_cents * adults / 100:.2f} € pour le groupe")
+            st.write(f"{f.name} · {f.roundtrip_cents * adults / 100:.2f} € for the group")
         for s in r.stays or []:
-            st.write(
-                f"{s.name} · {s.nightly_cents * (end - start).days / 100:.2f} € pour le séjour"
-            )
+            st.write(f"{s.name} · {s.nightly_cents * (end - start).days / 100:.2f} € for the stay")
         if r.activities:
             for a in r.activities.options:
-                st.write(f"{a.name} · {a.admission_cents * adults / 100:.2f} € pour le groupe")
-    with st.expander("Trace d’exécution", expanded=True):
+                st.write(f"{a.name} · {a.admission_cents * adults / 100:.2f} € for the group")
+    with st.expander("Execution trace", expanded=True):
         st.table([e.model_dump() for e in state.trace])
-    with st.expander("Résultat JSON et sources"):
+    with st.expander("JSON results and sources"):
         st.json(state.model_dump(mode="json"))

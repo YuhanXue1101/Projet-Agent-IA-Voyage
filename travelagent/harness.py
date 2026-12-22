@@ -16,7 +16,7 @@ def run(
     if missing:
         state.status = "clarify"
         state.issue = Issue(
-            code="missing", message="Merci de préciser les champs manquants.", missing=missing
+            code="missing", message="Please provide the missing fields.", missing=missing
         )
     else:
         try:
@@ -33,9 +33,7 @@ def run(
                         and not r.activities.options
                     )
                 ):
-                    raise Failure(
-                        "no_match", f"Aucune offre compatible dans le catalogue ({name})."
-                    )
+                    raise Failure("no_match", f"No matching offers in the catalogue ({name}).")
             state.status = "ok"
         except Failure as error:
             state.status = "failed"

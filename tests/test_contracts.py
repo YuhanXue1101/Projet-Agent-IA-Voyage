@@ -34,7 +34,7 @@ def test_partial():
     assert len(state.trace) == 1
 
 
-@pytest.mark.parametrize("city", ["Rome", "Barcelone", "Lisbonne"])
+@pytest.mark.parametrize("city", ["Rome", "Barcelona", "Lisbon"])
 def test_catalogue(city):
     q = Request(**(REFERENCE | {"destination": city}))
     data = offline.activities(q)
@@ -55,3 +55,21 @@ def test_sqlite(tmp_path, monkeypatch):
     second = save(run({}))
     assert load(first) == run(REFERENCE)
     assert load(second).status == "clarify"
+
+
+@pytest.mark.parametrize("old, city", [("Barcelone", "Barcelona"), ("Lisbonne", "Lisbon")])
+def test_legacy_snapshot(old, city):
+    state = run(REFERENCE | {"destination": city})
+    legacy = (
+        state.model_dump_json()
+        .replace(city, old)
+        .replace("history", "histoire")
+        .replace("gastronomy", "gastronomie")
+    )
+    assert State.model_validate_json(legacy) == state
+    assert run(REFERENCE | {"destination": old}) == state
+
+
+def test_unknown_city_rejected():
+    with pytest.raises(ValidationError):
+        Request(destination="Unknown")
