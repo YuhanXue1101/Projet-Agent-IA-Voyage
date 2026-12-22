@@ -1,0 +1,156 @@
+[
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:40.311529Z"
+    },
+    "name": "VY 8005 / VY 8002",
+    "origin": "Paris",
+    "outbound": "2027-05-10T06:40:00+02:00",
+    "inbound": "2027-05-14T20:40:00+02:00",
+    "minutes_each_way": 115,
+    "roundtrip_cents": 10700
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:40.349540Z"
+    },
+    "name": "VY 8005 / VY 8026",
+    "origin": "Paris",
+    "outbound": "2027-05-10T06:40:00+02:00",
+    "inbound": "2027-05-14T17:35:00+02:00",
+    "minutes_each_way": 110,
+    "roundtrip_cents": 13800
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:40.349540Z"
+    },
+    "name": "VY 8005 / VY 8030",
+    "origin": "Paris",
+    "outbound": "2027-05-10T06:40:00+02:00",
+    "inbound": "2027-05-14T18:25:00+02:00",
+    "minutes_each_way": 115,
+    "roundtrip_cents": 13800
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:40.349540Z"
+    },
+    "name": "VY 8005 / VY 8008",
+    "origin": "Paris",
+    "outbound": "2027-05-10T06:40:00+02:00",
+    "inbound": "2027-05-14T11:05:00+02:00",
+    "minutes_each_way": 115,
+    "roundtrip_cents": 14500
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:40.349540Z"
+    },
+    "name": "VY 8005 / VY 8062",
+    "origin": "Paris",
+    "outbound": "2027-05-10T06:40:00+02:00",
+    "inbound": "2027-05-14T20:05:00+02:00",
+    "minutes_each_way": 115,
+    "roundtrip_cents": 14500
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:40.349540Z"
+    },
+    "name": "VY 8005 / VY 8000",
+    "origin": "Paris",
+    "outbound": "2027-05-10T06:40:00+02:00",
+    "inbound": "2027-05-14T06:50:00+02:00",
+    "minutes_each_way": 115,
+    "roundtrip_cents": 16100
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:40.350908Z"
+    },
+    "name": "VY 8005 / VY 8006",
+    "origin": "Paris",
+    "outbound": "2027-05-10T06:40:00+02:00",
+    "inbound": "2027-05-14T09:35:00+02:00",
+    "minutes_each_way": 115,
+    "roundtrip_cents": 16100
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:40.350908Z"
+    },
+    "name": "VY 8005 / VY 8014",
+    "origin": "Paris",
+    "outbound": "2027-05-10T06:40:00+02:00",
+    "inbound": "2027-05-14T13:05:00+02:00",
+    "minutes_each_way": 115,
+    "roundtrip_cents": 16100
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:40.350908Z"
+    },
+    "name": "VY 8005 / VY 8016",
+    "origin": "Paris",
+    "outbound": "2027-05-10T06:40:00+02:00",
+    "inbound": "2027-05-14T14:15:00+02:00",
+    "minutes_each_way": 115,
+    "roundtrip_cents": 18000
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:40.350908Z"
+    },
+    "name": "VY 8005 / VY 8004",
+    "origin": "Paris",
+    "outbound": "2027-05-10T06:40:00+02:00",
+    "inbound": "2027-05-14T08:00:00+02:00",
+    "minutes_each_way": 115,
+    "roundtrip_cents": 22100
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:40.350908Z"
+    },
+    "name": "VY 8005 / VY 8020",
+    "origin": "Paris",
+    "outbound": "2027-05-10T06:40:00+02:00",
+    "inbound": "2027-05-14T15:35:00+02:00",
+    "minutes_each_way": 110,
+    "roundtrip_cents": 22100
+  }
+]

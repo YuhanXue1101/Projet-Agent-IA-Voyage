@@ -1,5 +1,21 @@
 # TravelAgent
 
+## Team datasets
+
+Choose **Collected data ? Compare May prices** in Streamlit to compare 4, 7, 14 or 31 nights for two adults departing on any day in May. The team table is in [comparisons.csv](data/may2027/comparisons.csv). Rebuild it offline with `python -m travelagent.calendar_prices` after refreshing the calendars.
+For a detailed itinerary, choose **Collected data ? Explore detailed offers and activities** and May 10-14, 2027. **Simulation** stays selected by default.
+Both modes work offline. Read the [source review](docs/DATA_SOURCES.md)
+and [exploration notebook](notebooks/data_exploration.ipynb) before using the data.
+
+### Optional collection commands
+
+Run these commands from the repository root with the project environment active.
+No collection is required to use the included snapshots.
+
+- `python scripts/public_data.py wiki climate` replaces the English guide excerpts and historical May weather. Other selectors are `airbnb`, `weather` and `places`. Omitting selectors refreshes all public datasets.
+- `python -m travelagent.may` collects missing May calendar files with at most 27 searches per run. It uses a masked desktop prompt and checks both hourly and monthly allowances. Check every file for gaps after an interrupted run. Existing files are skipped, including partial ones.
+- `python -m travelagent.collect_offers --window` fills missing detailed quotes for May 10-14 with at most nine searches. Add `--hotels-only` for up to three hotel searches. Keep credentials private.
+
 University project 1 · Domain-Specific Agent Harness · Team of four
 
 TravelAgent routes a structured request to the relevant travel skills, limits tool calls and records the outcome. The offline demo uses synthetic data. It requires no API key or model and cannot make bookings.

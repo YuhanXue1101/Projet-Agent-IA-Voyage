@@ -1,0 +1,323 @@
+city,osm_id,name,category,latitude,longitude,fee,indoor,captured_at
+Lisbon,node/419313189,Miradouro de São Pedro de Alcântara,viewpoint,38.7154576,-9.1440371,,,2026-12-22T21:02:25+00:00
+Lisbon,node/970768059,Torre de São Lourenço,viewpoint,38.7145962,-9.1342613,,,2026-12-22T21:02:25+00:00
+Lisbon,node/1120633222,Pelourinho de Lisboa,attraction,38.7080357,-9.139196,,,2026-12-22T21:02:25+00:00
+Lisbon,node/1623055925,Museu Geológico,museum,38.7131073,-9.1497546,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/1668354051,Alto da Serafina,viewpoint,38.7333914,-9.1756878,,,2026-12-22T21:02:25+00:00
+Lisbon,node/1801653047,Miradouro do Castelo de São Jorge,viewpoint,38.7121155,-9.133735,,,2026-12-22T21:02:25+00:00
+Lisbon,node/1802199762,Casa da Achada,museum,38.7134343,-9.1352649,,,2026-12-22T21:02:25+00:00
+Lisbon,node/2503411074,Lisboa Story Center,museum,38.7077328,-9.1352861,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/2505381525,Miradouro do Mercado do Chão do Loureiro,viewpoint,38.7120969,-9.1352429,,,2026-12-22T21:02:25+00:00
+Lisbon,node/3037180563,Verso Branco,gallery,38.7089731,-9.149822,,,2026-12-22T21:02:25+00:00
+Lisbon,node/3128158245,Museu da Marioneta,museum,38.7080039,-9.1557935,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/4340743360,Museu do Campo Pequeno,museum,38.7424034,-9.1452303,no,,2026-12-22T21:02:25+00:00
+Lisbon,node/4361897289,Núcleo Arqueológico da Rua dos Correeiros,museum,38.7099747,-9.1370415,no,,2026-12-22T21:02:25+00:00
+Lisbon,node/4368486914,Lisbon Gallery,gallery,38.7309565,-9.1408853,,,2026-12-22T21:02:25+00:00
+Lisbon,node/4411481569,Geomonumento da Rua da Judiaria,attraction,38.710297,-9.129522,,,2026-12-22T21:02:25+00:00
+Lisbon,node/4416333692,Aqueduto das Águas Livres,viewpoint,38.7293161,-9.1697424,,,2026-12-22T21:02:25+00:00
+Lisbon,node/4419041593,Museu do Aljube - Resistência e Liberdade,museum,38.7101798,-9.1325527,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/4419064452,Casa de Pasto Estrela da Sé,attraction,38.7099463,-9.1342384,,,2026-12-22T21:02:25+00:00
+Lisbon,node/4574536622,Galeria Santa Maria Maior,gallery,38.7114023,-9.1357672,,,2026-12-22T21:02:25+00:00
+Lisbon,node/4688777792,Museu Arpad Szenes - Vieira da Silva,museum,38.7222374,-9.1557697,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/4693994869,Museu João de Deus,museum,38.7158484,-9.1582997,no,,2026-12-22T21:02:25+00:00
+Lisbon,node/4771391278,Miradouro do Torel,viewpoint,38.7187379,-9.1414103,,,2026-12-22T21:02:25+00:00
+Lisbon,node/4771408880,Miradouro do Carmo,viewpoint,38.712165,-9.1397278,,,2026-12-22T21:02:25+00:00
+Lisbon,node/4771414433,Miradouro da Academia das Belas Artes,viewpoint,38.7088933,-9.1398053,,,2026-12-22T21:02:25+00:00
+Lisbon,node/4785254923,Hospital de Bonecas,museum,38.7141997,-9.1378357,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/4804718021,Museu do Dinheiro,museum,38.7086234,-9.1387855,no,,2026-12-22T21:02:25+00:00
+Lisbon,node/4822780021,Museu Maçónico Português,museum,38.7131925,-9.1447229,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/4853563821,Museu da Sociedade de Geografia de Lisboa,museum,38.7166264,-9.1407551,no,,2026-12-22T21:02:25+00:00
+Lisbon,node/4864514661,atelier Re.al,gallery,38.7103382,-9.1504609,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5068486965,Museu Arqueológico do Carmo,museum,38.712006,-9.1405862,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/5068486966,Museu Nacional do Desporto,museum,38.7155622,-9.142174,no,,2026-12-22T21:02:25+00:00
+Lisbon,node/5068486973,Museu de São Vicente de Fora,museum,38.7148171,-9.1278805,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/5073093222,Museu da Guarda Nacional Republicana,museum,38.7122726,-9.1407119,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/5088757633,Casa Fernando Pessoa,museum,38.7166716,-9.1625191,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/5089643622,Museu da Farmácia Lisboa,museum,38.7100683,-9.1472474,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/5089643625,Museu Maynense,museum,38.713179,-9.1495621,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/5089643629,Museu das Comunicações,museum,38.7078251,-9.1503654,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/5090471903,Museu de Lisboa - Torreão Poente,museum,38.7067592,-9.1373654,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/5090471910,Museu Medeiros e Almeida,museum,38.7216803,-9.149145,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/5090471916,Museu da Liga dos Combatentes (Núcleo da Sede Social),museum,38.7127206,-9.1473634,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/5446794763,Miradouro da Basílica da Estrela,viewpoint,38.7130656,-9.1605847,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/5446794764,Miradouro do Monte Agudo,viewpoint,38.7261283,-9.1315193,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5446794765,Miradouro das Portas do Sol,viewpoint,38.7123462,-9.1303665,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5446794767,Miradouro da Penha de França,viewpoint,38.730889,-9.1316486,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5446794769,Miradouro do Castelo de São Jorge,viewpoint,38.712991,-9.13421,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/5446794770,Miradouro de Santa Luzia,viewpoint,38.7117382,-9.1301295,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5446794771,Miradouro de Santo Estêvão,viewpoint,38.7120039,-9.1278742,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5446794774,Miradouro da Rocha de Conde de Óbidos,viewpoint,38.7041787,-9.1627272,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5470684964,Figueira-da-Austrália,attraction,38.7166789,-9.1489086,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5470684967,Figueira-da-Austrália,attraction,38.7167451,-9.1489728,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5470684968,Tamareira-do-Senegal,attraction,38.7096708,-9.143356,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5470684972,Ginkgo,attraction,38.7307784,-9.1274594,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5470684974,Bela-sombra,attraction,38.7258829,-9.1293729,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5470684978,Tipuana,attraction,38.7068987,-9.1545595,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5470684983,Tipuana,attraction,38.7135465,-9.1534415,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5470684988,Árvore de fogo,attraction,38.7044382,-9.1626189,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5470684989,Tipuana,attraction,38.7045774,-9.1625551,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5470684996,Bela-sombra,attraction,38.7246347,-9.1342652,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5508832572,Miradouro de Nossa Senhora da Porciúncula,viewpoint,38.7186476,-9.119578,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5508844245,Miradouro do Jardim Botto Machado,viewpoint,38.7159027,-9.1235971,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5604097814,Bica dos Olhos,attraction,38.7087262,-9.1480792,,,2026-12-22T21:02:25+00:00
+Lisbon,node/5760208371,Galeria de Arte Beltrão Coelho,gallery,38.7422228,-9.1279639,,,2026-12-22T21:02:25+00:00
+Lisbon,node/6580282086,Torre da Igreja,attraction,38.7136482,-9.1320309,,,2026-12-22T21:02:25+00:00
+Lisbon,node/6581447185,Flowerwall,attraction,38.7100633,-9.1339301,,,2026-12-22T21:02:25+00:00
+Lisbon,node/8198603979,Árvore-da-Borracha-Australiana,attraction,38.7369222,-9.1074278,,,2026-12-22T21:02:25+00:00
+Lisbon,node/8233947261,Capela dos Mirandas,attraction,38.7127353,-9.1355442,,,2026-12-22T21:02:25+00:00
+Lisbon,node/8311143316,Galeria Quadrum,gallery,38.7513138,-9.1438115,,,2026-12-22T21:02:25+00:00
+Lisbon,node/8662310165,Artview,gallery,38.7338252,-9.1488918,,,2026-12-22T21:02:25+00:00
+Lisbon,node/8662657380,Henry,gallery,38.7382315,-9.1443368,no,,2026-12-22T21:02:25+00:00
+Lisbon,node/8694797481,Catelier,gallery,38.7336418,-9.1490645,,,2026-12-22T21:02:25+00:00
+Lisbon,node/8809108805,Centro Tejo,museum,38.7067091,-9.1337386,,,2026-12-22T21:02:25+00:00
+Lisbon,node/8809917449,Centro Interpretativo da História do Bacalhau,museum,38.7073187,-9.1351701,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/8929386183,Miradouro do Largo das Necessidades,viewpoint,38.7064881,-9.171781,,,2026-12-22T21:02:25+00:00
+Lisbon,node/9467182967,Museu do Lactário,museum,38.7120822,-9.1249719,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/9652264909,Museu da Casa de Goa,museum,38.7064324,-9.17229,no,,2026-12-22T21:02:25+00:00
+Lisbon,node/9689364253,NowHere,gallery,38.7108247,-9.1516099,,,2026-12-22T21:02:25+00:00
+Lisbon,node/9729293300,colorida art Gallery,gallery,38.7296527,-9.1631223,,,2026-12-22T21:02:25+00:00
+Lisbon,node/9729578705,MOVART,gallery,38.7224418,-9.1549651,,,2026-12-22T21:02:25+00:00
+Lisbon,node/9737954996,Galeria 36,gallery,38.720784,-9.1541552,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/9742121037,For.ever Art Gallery,gallery,38.7315428,-9.1517934,,,2026-12-22T21:02:25+00:00
+Lisbon,node/9742149655,Remarkable Treasures Art Gallery,gallery,38.7275353,-9.1560251,,,2026-12-22T21:02:25+00:00
+Lisbon,node/9749140958,Museu da Água,museum,38.7214023,-9.1558038,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/9802143812,Aqueduto das Águas Livres,viewpoint,38.7292923,-9.1697824,,,2026-12-22T21:02:25+00:00
+Lisbon,node/10137428117,Street art - Draw & Ergo Bandits,attraction,38.7184505,-9.1554711,,,2026-12-22T21:02:25+00:00
+Lisbon,node/10180371699,Galeria Resistência,gallery,38.7385784,-9.1545691,,,2026-12-22T21:02:25+00:00
+Lisbon,node/10969652605,Galeria Madragoa,gallery,38.7124551,-9.1606112,,,2026-12-22T21:02:25+00:00
+Lisbon,node/10969665305,Sokyo Lisbon,gallery,38.7157155,-9.1544991,,,2026-12-22T21:02:25+00:00
+Lisbon,node/10971497106,Galeria Foco,gallery,38.7226921,-9.1365234,,,2026-12-22T21:02:25+00:00
+Lisbon,node/11047643391,Museu Nacional de Arte Contemporânea (MNAC),museum,38.709654,-9.1411048,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/11256938140,WC/BD,gallery,38.7253883,-9.1482477,varies,,2026-12-22T21:02:25+00:00
+Lisbon,node/11265825736,Miradouro de Santa Catarina,viewpoint,38.7094502,-9.1477237,,,2026-12-22T21:02:25+00:00
+Lisbon,node/11576971746,Miradouro Sophia de Mello Breyner Andresen,viewpoint,38.716523,-9.131543,,,2026-12-22T21:02:25+00:00
+Lisbon,node/11875228222,DUPLEX AIR,gallery,38.7218662,-9.1307992,,,2026-12-22T21:02:25+00:00
+Lisbon,node/11879994555,Óriq,gallery,38.7201021,-9.1653235,,,2026-12-22T21:02:25+00:00
+Lisbon,node/11883763755,Diferença-Comunicação Visual,gallery,38.7210499,-9.1541665,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/11884174697,Galeria Ourique's Villa,gallery,38.7197786,-9.1687612,,,2026-12-22T21:02:25+00:00
+Lisbon,node/11884275346,Galeria Miguel Nabinho,gallery,38.7187618,-9.1673858,,,2026-12-22T21:02:25+00:00
+Lisbon,node/11893383440,Mata 33,gallery,38.7074464,-9.1584333,,,2026-12-22T21:02:25+00:00
+Lisbon,node/11894244546,Ange Monooyeur Gallery,gallery,38.7108539,-9.1348774,,,2026-12-22T21:02:25+00:00
+Lisbon,node/11894470346,Associação de Gravura Água Forte,gallery,38.7146764,-9.1555307,,,2026-12-22T21:02:25+00:00
+Lisbon,node/11913213790,Galeria IMAGO LISBOA,gallery,38.7183482,-9.122934,,,2026-12-22T21:02:25+00:00
+Lisbon,node/12034930436,Arquivo Histórico Parlamentar,museum,38.713011,-9.1535106,no,,2026-12-22T21:02:25+00:00
+Lisbon,node/12085680381,Miradouro das Olaias,viewpoint,38.7429314,-9.1240521,,,2026-12-22T21:02:25+00:00
+Lisbon,node/12311665215,Atelier dos Mestres,gallery,38.7266818,-9.1655592,no,,2026-12-22T21:02:25+00:00
+Lisbon,node/12314218719,Art For You,gallery,38.7338801,-9.1553269,,,2026-12-22T21:02:25+00:00
+Lisbon,node/12320529161,Salto,gallery,38.7293793,-9.1083261,,,2026-12-22T21:02:25+00:00
+Lisbon,node/12323438485,Galerias Municipais - Galeria da Boavista,gallery,38.7087667,-9.1483912,,,2026-12-22T21:02:25+00:00
+Lisbon,node/12329523709,Calçada Cem - Galeria de Arte,gallery,38.7129648,-9.1581784,,,2026-12-22T21:02:25+00:00
+Lisbon,node/12331527750,kubik gallery,gallery,38.7294349,-9.1087432,,,2026-12-22T21:02:25+00:00
+Lisbon,node/12354212136,Centro de Arte Moderna Gulbenkian (CAM),museum,38.7358139,-9.1536957,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/12626764827,Portal dos Antigos Paços de São Cristóvão,attraction,38.7122913,-9.1357868,,,2026-12-22T21:02:25+00:00
+Lisbon,node/12840276580,Miradouro do Elevador de Santa Justa,viewpoint,38.7121295,-9.1393217,,,2026-12-22T21:02:25+00:00
+Lisbon,node/12926040967,Museu de Lisboa - Casa dos Bicos,museum,38.7090789,-9.1327094,no,,2026-12-22T21:02:25+00:00
+Lisbon,node/12990758888,Made In Situ,gallery,38.7171812,-9.1464232,,,2026-12-22T21:02:25+00:00
+Lisbon,node/12990758930,África Remota,gallery,38.7172358,-9.1465111,,,2026-12-22T21:02:25+00:00
+Lisbon,node/13022670726,Relógio de Sol de 1586,attraction,38.7220715,-9.1425766,,,2026-12-22T21:02:25+00:00
+Lisbon,node/13096661171,Casa Ásia – Coleção Francisco Capelo,museum,38.7131753,-9.14376,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/13174527080,Museu de São Roque,museum,38.7134426,-9.1431141,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/13271987478,Chaminé da Antiga Fábrica de Cerâmica Lusitânia,attraction,38.7415728,-9.1420995,,,2026-12-22T21:02:25+00:00
+Lisbon,node/13310904583,Mini-foresta do Areeiro,attraction,38.7417339,-9.1368847,,,2026-12-22T21:02:25+00:00
+Lisbon,node/13344390301,Arco Triunfal das Amoreiras,attraction,38.7221889,-9.1571474,,,2026-12-22T21:02:25+00:00
+Lisbon,node/13357457101,Curva atelier,gallery,38.7227784,-9.1300751,,,2026-12-22T21:02:25+00:00
+Lisbon,node/13814557114,Miradouro do Arco da Rua Augusta,viewpoint,38.7084138,-9.1367257,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/13950436040,Aqueduto das Águas Livres,museum,38.7265653,-9.1663029,yes,,2026-12-22T21:02:25+00:00
+Lisbon,node/13975233499,Oficina Marques,gallery,38.712546,-9.145846,,,2026-12-22T21:02:25+00:00
+Lisbon,node/13975246842,Museu Maçónico Português,museum,38.7133633,-9.1445989,,,2026-12-22T21:02:25+00:00
+Lisbon,node/14148645771,Museu Bansky,museum,38.7316386,-9.1475897,,,2026-12-22T21:02:25+00:00
+Lisbon,node/14162293258,Atelier nos Astros,gallery,38.7344117,-9.1278195,,,2026-12-22T21:02:25+00:00
+Lisbon,node/14243536001,Miradouro da Senhora do Monte,viewpoint,38.7190781,-9.1329112,,,2026-12-22T21:02:25+00:00
+Lisbon,node/14272312070,Museu de Artes Decorativas Portuguesas,museum,38.7120729,-9.1304407,,,2026-12-22T21:02:25+00:00
+Lisbon,node/14276904256,Tomás Branquinho da Fonseca,gallery,38.7152057,-9.1540773,,,2026-12-22T21:02:25+00:00
+Lisbon,node/14321667401,Poço das Tartarugas,park,38.7148582,-9.1602061,,,2026-12-22T21:02:25+00:00
+Lisbon,node/14365700610,Casa Ásia - Coleção Francisco Capelo,museum,38.7132315,-9.1435325,,,2026-12-22T21:02:25+00:00
+Lisbon,node/14365700611,3D Fun Art Museum Lisbka,museum,38.7235773,-9.1502489,,,2026-12-22T21:02:25+00:00
+Lisbon,node/14497604301,Cultivate,gallery,38.7215441,-9.1314842,,,2026-12-22T21:02:25+00:00
+Lisbon,way/9253917,Panteão Nacional,attraction,38.714978,-9.1246825,,,2026-12-22T21:02:25+00:00
+Lisbon,way/23697561,Jardim da Estrela,park,38.7146327,-9.1590513,,,2026-12-22T21:02:25+00:00
+Lisbon,way/27258672,Jardim Alfredo Keil,park,38.7178615,-9.1452853,,,2026-12-22T21:02:25+00:00
+Lisbon,way/27283581,Jardim Fialho de Almeida,park,38.7150458,-9.1515988,,,2026-12-22T21:02:25+00:00
+Lisbon,way/39221574,Jardim do Torel,park,38.7192452,-9.141545,,,2026-12-22T21:02:25+00:00
+Lisbon,way/40444538,Jardim Sá da Bandeira,park,38.7070682,-9.1467323,no,,2026-12-22T21:02:25+00:00
+Lisbon,way/40705509,Jardim de São Pedro de Alcântara,park,38.715097,-9.1442824,,,2026-12-22T21:02:25+00:00
+Lisbon,way/40705510,Jardim Botânico de Lisboa,park,38.7185132,-9.1488937,yes,,2026-12-22T21:02:25+00:00
+Lisbon,way/41683195,Arco do Triunfo da Rua Augusta,attraction,38.7084385,-9.1368174,,,2026-12-22T21:02:25+00:00
+Lisbon,way/45759632,Jardim Cesário Verde,park,38.7326164,-9.1407509,,,2026-12-22T21:02:25+00:00
+Lisbon,way/45759634,Jardim Constantino,park,38.7310055,-9.1372934,,,2026-12-22T21:02:25+00:00
+Lisbon,way/51976449,Largo Agostinho da Silva,park,38.7155604,-9.1517352,,,2026-12-22T21:02:25+00:00
+Lisbon,way/59530135,Jardim Elisa Baptista de Sousa Pedroso,park,38.7139234,-9.1555342,,,2026-12-22T21:02:25+00:00
+Lisbon,way/59530136,Praça da Constituição de 1976,park,38.7136977,-9.1536216,,,2026-12-22T21:02:25+00:00
+Lisbon,way/87894485,Parque da Mata de Madre de Deus,park,38.7326527,-9.1157256,,,2026-12-22T21:02:25+00:00
+Lisbon,way/95408856,Reservatório da Mãe d'Água das Amoreiras,museum,38.7212656,-9.1556871,yes,,2026-12-22T21:02:25+00:00
+Lisbon,way/96188746,Palácio Foz,museum,38.7157899,-9.142561,,,2026-12-22T21:02:25+00:00
+Lisbon,way/96301719,Igreja do Convento de Santa Maria do Carmo,attraction,38.7121864,-9.1402612,,,2026-12-22T21:02:25+00:00
+Lisbon,way/96319696,Igreja de Santo António de Lisboa,attraction,38.7099745,-9.1336632,,,2026-12-22T21:02:25+00:00
+Lisbon,way/96321716,Museu Nacional de Arte Contemporânea - Museu do Chiado,museum,38.7088705,-9.1411074,,,2026-12-22T21:02:25+00:00
+Lisbon,way/96322156,Igreja de Nossa Senhora da Encarnação,attraction,38.710172,-9.1428638,,,2026-12-22T21:02:25+00:00
+Lisbon,way/96322171,Museu de Lisboa - Santo António,museum,38.7102017,-9.1338989,yes,,2026-12-22T21:02:25+00:00
+Lisbon,way/96359439,Basílica da Estrela,attraction,38.7131744,-9.1605532,,,2026-12-22T21:02:25+00:00
+Lisbon,way/96359440,Igreja de Santa Catarina,attraction,38.711444,-9.1483169,,,2026-12-22T21:02:25+00:00
+Lisbon,way/96359446,Igreja do Loreto,attraction,38.7108623,-9.1427593,,,2026-12-22T21:02:25+00:00
+Lisbon,way/96497160,Museu Militar de Lisboa,museum,38.7130549,-9.1242905,,,2026-12-22T21:02:25+00:00
+Lisbon,way/96749135,Jardim Augusto Monjardino,park,38.7323626,-9.1465873,,,2026-12-22T21:02:25+00:00
+Lisbon,way/96758903,Igreja de São Brás e de Santa Luzia,attraction,38.7118789,-9.1303102,,,2026-12-22T21:02:25+00:00
+Lisbon,way/97708551,Museu Miguel Bombarda,museum,38.7255214,-9.1420993,no,,2026-12-22T21:02:25+00:00
+Lisbon,way/97717705,Jardim Maria de Lourdes Pintasilgo,park,38.7231757,-9.1419823,,,2026-12-22T21:02:25+00:00
+Lisbon,way/97761845,Sociedade Nacional de Belas Artes,museum,38.7210698,-9.1494671,,,2026-12-22T21:02:25+00:00
+Lisbon,way/98171308,Jardim das Amoreiras (Jardim Marcelino Mesquita),park,38.7220864,-9.1562403,,,2026-12-22T21:02:25+00:00
+Lisbon,way/98709799,Museu do Oriente,museum,38.7029013,-9.1705631,yes,,2026-12-22T21:02:25+00:00
+Lisbon,way/99628834,Jardim do Arco do Cego,park,38.7358909,-9.142355,,,2026-12-22T21:02:25+00:00
+Lisbon,way/115238861,Elevador de Santa Justa,attraction,38.7121169,-9.1393753,,,2026-12-22T21:02:25+00:00
+Lisbon,way/132322334,Urban Beach,attraction,38.7037613,-9.1553986,,,2026-12-22T21:02:25+00:00
+Lisbon,way/139191178,Praça Francisco de Morais,park,38.746071,-9.1440382,,,2026-12-22T21:02:25+00:00
+Lisbon,way/142897799,Jardim da Praça Pasteur,park,38.7407547,-9.1356087,,,2026-12-22T21:02:25+00:00
+Lisbon,way/151747288,Jardim Henrique Lopes de Mendonça,park,38.7300407,-9.1441403,,,2026-12-22T21:02:25+00:00
+Lisbon,way/151889301,Jardim da Praça de Londres,park,38.7406503,-9.1372557,,,2026-12-22T21:02:25+00:00
+Lisbon,way/154370573,Jardim Ruy Jervis d'Athouguia,park,38.7462847,-9.1359549,,,2026-12-22T21:02:25+00:00
+Lisbon,way/159992191,Jardim de Santos,park,38.7071509,-9.1546033,,,2026-12-22T21:02:25+00:00
+Lisbon,way/160122832,Jardim do Príncipe Real,park,38.7162912,-9.1486543,,,2026-12-22T21:02:25+00:00
+Lisbon,way/160122854,Reservatório da Patriarcal,museum,38.7161756,-9.1487206,yes,,2026-12-22T21:02:25+00:00
+Lisbon,way/168984058,Núcleo Museológico do Castelo de São Jorge,museum,38.7131071,-9.1339868,,,2026-12-22T21:02:25+00:00
+Lisbon,way/175173974,Jardim Gulbenkian,park,38.7368305,-9.1541314,,,2026-12-22T21:02:25+00:00
+Lisbon,way/175493421,Jardim Fernando Pessa,park,38.7434159,-9.137151,,,2026-12-22T21:02:25+00:00
+Lisbon,way/176231538,Estação Elevatória a Vapor dos Barbadinhos,attraction,38.7198748,-9.1199548,yes,,2026-12-22T21:02:25+00:00
+Lisbon,way/178227720,Casa-Museu Amália Rodrigues,museum,38.7154002,-9.1546042,yes,,2026-12-22T21:02:25+00:00
+Lisbon,way/183757186,Jardim da Amnistia Internacional,park,38.7361316,-9.1646698,,,2026-12-22T21:02:25+00:00
+Lisbon,way/188143627,Museu Calouste Gulbenkian - Centro de Arte Moderna,museum,38.7359407,-9.1536701,,,2026-12-22T21:02:25+00:00
+Lisbon,way/189781497,Cais das Colunas,attraction,38.706613,-9.1361658,,,2026-12-22T21:02:25+00:00
+Lisbon,way/190596806,Largo Igreja,park,38.7266939,-9.168479,,,2026-12-22T21:02:25+00:00
+Lisbon,way/214710732,Parque Urbano do Casal Vistoso,park,38.7431747,-9.1269201,,,2026-12-22T21:02:25+00:00
+Lisbon,way/218489980,Jardim Igrejas Caeiro,park,38.7449144,-9.1362731,,,2026-12-22T21:02:25+00:00
+Lisbon,way/221550399,Jardim Roque Gameiro,park,38.7056985,-9.1435562,,,2026-12-22T21:02:25+00:00
+Lisbon,way/227230545,Jardim Gomes de Amorim - Casa da Moeda,park,38.7378228,-9.143078,,,2026-12-22T21:02:25+00:00
+Lisbon,way/229299093,Parque do Calhau,park,38.7372484,-9.1752967,,,2026-12-22T21:02:25+00:00
+Lisbon,way/237926937,Museu da Água,museum,38.7200828,-9.1196637,,,2026-12-22T21:02:25+00:00
+Lisbon,way/238298507,Jardim da Cerca da Graça,park,38.7173567,-9.1320273,,,2026-12-22T21:02:25+00:00
+Lisbon,way/238361669,Jardim da Praça João do Rio,park,38.7396015,-9.1341801,,,2026-12-22T21:02:25+00:00
+Lisbon,way/240249729,Largo Coronel Mata Pereira,park,38.7306152,-9.113168,,,2026-12-22T21:02:25+00:00
+Lisbon,way/240278321,Largo Coronel Vasconcelos Dias,park,38.732544,-9.1125183,,,2026-12-22T21:02:25+00:00
+Lisbon,way/240301864,Jardim da Rocha do Conde de Óbidos,park,38.7043594,-9.1627728,,,2026-12-22T21:02:25+00:00
+Lisbon,way/241997731,Fonte Monumental da Alameda,attraction,38.737305,-9.1303086,,,2026-12-22T21:02:25+00:00
+Lisbon,way/242731077,Associação Nacional das Farmácias,museum,38.7101459,-9.147317,,,2026-12-22T21:02:25+00:00
+Lisbon,way/245368084,Jardim da Alameda Dom Afonso Henriques,park,38.7371318,-9.132823,,,2026-12-22T21:02:25+00:00
+Lisbon,way/271704595,Casa do Parlamento – Centro Interpretativo,museum,38.7123684,-9.1526241,no,,2026-12-22T21:02:25+00:00
+Lisbon,way/272545758,Atelier-Museu Júlio Pomar,museum,38.7112843,-9.1504492,yes,,2026-12-22T21:02:25+00:00
+Lisbon,way/307659634,Jardim das Francesinhas,park,38.7115329,-9.154655,,,2026-12-22T21:02:25+00:00
+Lisbon,way/318742039,Jardim Amália Rodrigues,park,38.731269,-9.1553515,,,2026-12-22T21:02:25+00:00
+Lisbon,way/384965722,Praça Paiva Couceiro,park,38.731098,-9.1274103,,,2026-12-22T21:02:25+00:00
+Lisbon,way/390024977,Convento de Santo Elói,attraction,38.7158161,-9.1614792,,,2026-12-22T21:02:25+00:00
+Lisbon,way/399254378,Jardim da Praça Paiva Couceiro,park,38.7311186,-9.1273834,,,2026-12-22T21:02:25+00:00
+Lisbon,way/410602088,Praça Andrade Caminha,park,38.7479146,-9.1440277,,,2026-12-22T21:02:25+00:00
+Lisbon,way/412107418,Jardim da Burra,park,38.713054,-9.1600511,,,2026-12-22T21:02:25+00:00
+Lisbon,way/419363532,Chafariz de Entrecampos,attraction,38.7451782,-9.145873,,,2026-12-22T21:02:25+00:00
+Lisbon,way/443569509,Geomonumento da Rua Sampaio Bruno,attraction,38.7162642,-9.169626,,,2026-12-22T21:02:25+00:00
+Lisbon,way/443590735,Geomonumento do Forte de Santa Apolónia,attraction,38.7239038,-9.1166615,,,2026-12-22T21:02:25+00:00
+Lisbon,way/444445751,Chafariz do Intendente,attraction,38.7199194,-9.1357527,,,2026-12-22T21:02:25+00:00
+Lisbon,way/454490420,Arte Graça,gallery,38.7209285,-9.1300114,no,,2026-12-22T21:02:25+00:00
+Lisbon,way/469378483,Chafariz d'El Rei,attraction,38.709717,-9.129475,,,2026-12-22T21:02:25+00:00
+Lisbon,way/470061382,Jardim Praça de Entrecampos,park,38.7469887,-9.1530799,,,2026-12-22T21:02:25+00:00
+Lisbon,way/476772485,Chafariz da Mãe d'Água,attraction,38.7169778,-9.1470396,,,2026-12-22T21:02:25+00:00
+Lisbon,way/519185733,Jardim do Palácio Ventura Terra,park,38.7330154,-9.1567619,,,2026-12-22T21:02:25+00:00
+Lisbon,way/526129020,Miradouro Nossa Senhora do Monte,viewpoint,38.7191545,-9.1327698,,,2026-12-22T21:02:25+00:00
+Lisbon,way/565894105,Miradouro das Portas do Sol,viewpoint,38.7119522,-9.1300487,,,2026-12-22T21:02:25+00:00
+Lisbon,way/573667052,Miradouro dos Barros,viewpoint,38.7181248,-9.1313612,,,2026-12-22T21:02:25+00:00
+Lisbon,way/581275270,Jardim do Edifício Egas Moniz,park,38.7467406,-9.1613529,,,2026-12-22T21:02:25+00:00
+Lisbon,way/585927960,Chafariz da Praça da Armada,attraction,38.7052516,-9.1704371,,,2026-12-22T21:02:25+00:00
+Lisbon,way/585931185,Chafariz das Necessidades,attraction,38.7065276,-9.1716152,,,2026-12-22T21:02:25+00:00
+Lisbon,way/585937134,Chafariz das Terras,attraction,38.7087533,-9.1659114,,,2026-12-22T21:02:25+00:00
+Lisbon,way/585939130,Chafariz da Esperança,attraction,38.7089145,-9.1535398,,,2026-12-22T21:02:25+00:00
+Lisbon,way/585939895,Chafariz de São Paulo,attraction,38.7077389,-9.1447812,,,2026-12-22T21:02:25+00:00
+Lisbon,way/585944652,Chafariz de São Pedro de Alcântara,attraction,38.7152464,-9.1443949,,,2026-12-22T21:02:25+00:00
+Lisbon,way/585948203,Chafariz da Praça das Flores,attraction,38.7156227,-9.1515999,,,2026-12-22T21:02:25+00:00
+Lisbon,way/585949891,Chafariz da Rua do Arco a São Mamede,attraction,38.7171034,-9.1543364,,,2026-12-22T21:02:25+00:00
+Lisbon,way/585950347,Chafariz do Largo do Rato,attraction,38.7199351,-9.1540671,,,2026-12-22T21:02:25+00:00
+Lisbon,way/585951905,Chafariz do Alto do Carvalhão,attraction,38.7241338,-9.165429,,,2026-12-22T21:02:25+00:00
+Lisbon,way/585959159,Chafariz do Largo do Mastro,attraction,38.7213846,-9.1388399,,,2026-12-22T21:02:25+00:00
+Lisbon,way/585960151,Chafariz de São Sebastião da Pedreira,attraction,38.731087,-9.1504718,,,2026-12-22T21:02:25+00:00
+Lisbon,way/586583187,Chafariz da Fonte Santa,attraction,38.7124764,-9.168291,,,2026-12-22T21:02:25+00:00
+Lisbon,way/586624968,Chafariz da Penha de França,attraction,38.7302208,-9.1309232,,,2026-12-22T21:02:25+00:00
+Lisbon,way/587244712,Chafariz das Escadinhas de São Miguel,attraction,38.7110004,-9.1295724,,,2026-12-22T21:02:25+00:00
+Lisbon,way/587246374,Chafariz da Travessa do Patrocínio,attraction,38.7138808,-9.1641073,,,2026-12-22T21:02:25+00:00
+Lisbon,way/587246875,Chafariz de Andaluz,attraction,38.7274088,-9.1477996,,,2026-12-22T21:02:25+00:00
+Lisbon,way/587247100,Chafariz de Campolide,attraction,38.7302212,-9.1624246,,,2026-12-22T21:02:25+00:00
+Lisbon,way/587257636,Chafariz do Alto do Pina,attraction,38.734329,-9.1280306,,,2026-12-22T21:02:25+00:00
+Lisbon,way/587638846,Chafariz do Caldas,attraction,38.7112311,-9.1341066,,,2026-12-22T21:02:25+00:00
+Lisbon,way/587657828,Chafariz do Jardim Júlio de Castilho,attraction,38.7117798,-9.1303456,,,2026-12-22T21:02:25+00:00
+Lisbon,way/587662709,Chafariz do Miradouro de Santa Luzia,attraction,38.7114838,-9.1304489,,,2026-12-22T21:02:25+00:00
+Lisbon,way/587667181,Fonte do Neptuno,attraction,38.7316617,-9.1408696,,,2026-12-22T21:02:25+00:00
+Lisbon,way/587885174,Lago O Despertar,attraction,38.7152396,-9.1604023,,,2026-12-22T21:02:25+00:00
+Lisbon,way/603233028,Geomonumento do Parque da Bela Vista,attraction,38.7507049,-9.1282378,,,2026-12-22T21:02:25+00:00
+Lisbon,way/603263364,Geomonumento da Avenida Calouste Gulbenkian,attraction,38.7285347,-9.1693594,,,2026-12-22T21:02:25+00:00
+Lisbon,way/603264994,Geomonumento do Parque da Pedra,attraction,38.7309524,-9.1767077,,,2026-12-22T21:02:25+00:00
+Lisbon,way/603270345,Geomonumento da Avenida Duarte Pacheco,attraction,38.7223187,-9.1698273,,,2026-12-22T21:02:25+00:00
+Lisbon,way/608149630,Chafariz da Meia-laranja,attraction,38.7161886,-9.1727385,,,2026-12-22T21:02:25+00:00
+Lisbon,way/645255432,Miradouro do Bairro do Alvito,viewpoint,38.7135886,-9.1795633,,,2026-12-22T21:02:25+00:00
+Lisbon,way/663319284,Chafariz do Largo do Carmo,attraction,38.7119243,-9.1408356,,,2026-12-22T21:02:25+00:00
+Lisbon,way/663320495,Chafariz das Janelas Verdes,attraction,38.7054448,-9.1614058,,,2026-12-22T21:02:25+00:00
+Lisbon,way/663323529,Chafariz da Rua de O Século,attraction,38.7132079,-9.147246,,,2026-12-22T21:02:25+00:00
+Lisbon,way/663940088,Espelho de Água,attraction,38.7317911,-9.1545422,,,2026-12-22T21:02:25+00:00
+Lisbon,way/670914966,Taça-bebedoura,attraction,38.7206442,-9.1349291,,,2026-12-22T21:02:25+00:00
+Lisbon,way/677181958,Praça do Comércio,attraction,38.7076117,-9.1365457,,,2026-12-22T21:02:25+00:00
+Lisbon,way/690768766,Carpintarias de São Lázaro,gallery,38.7184199,-9.1362722,yes,,2026-12-22T21:02:25+00:00
+Lisbon,way/722288303,Jardim Maria José Moura,park,38.7411912,-9.1435907,,,2026-12-22T21:02:25+00:00
+Lisbon,way/727424336,Miradouro Amoreiras 360º Panoramic View,viewpoint,38.7236835,-9.1613867,,,2026-12-22T21:02:25+00:00
+Lisbon,way/798315376,Senhorio dos Lagares d'El-Rei,park,38.747571,-9.1348268,,,2026-12-22T21:02:25+00:00
+Lisbon,way/802184789,Jardim da Bela Flor,park,38.7229945,-9.1693287,,,2026-12-22T21:02:25+00:00
+Lisbon,way/804548953,Jardim Campo de Ourique,park,38.7229191,-9.1650165,,,2026-12-22T21:02:25+00:00
+Lisbon,way/865838586,Parque Gonçalo Ribeiro Telles,park,38.7374868,-9.1603053,,,2026-12-22T21:02:25+00:00
+Lisbon,way/918814543,Jardim José Medeiros Ferreira,park,38.7345752,-9.1616017,,,2026-12-22T21:02:25+00:00
+Lisbon,way/952743915,Jardim Caixa,park,38.7417627,-9.141921,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1002615056,Núcleo Museológico da Manutenção Militar - EGEAC,museum,38.7310873,-9.1066448,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1101604733,Museu do Fado,museum,38.7110374,-9.1277093,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1117440659,Jardim Antonio Tabucchi,park,38.7140415,-9.1508893,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1189777056,Jardim do Caracol da Penha,park,38.7292583,-9.1329217,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1189883179,Jardim dos Cavaleiros,park,38.7401806,-9.1421696,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1191439447,Jardim da Parada,park,38.7179006,-9.1652225,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1194682709,Miradouro do Parque Eduardo VII,viewpoint,38.7303156,-9.1544322,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1215898835,Parque Urbano do Vale da Montanha,park,38.7437376,-9.123694,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1258451610,Parque Urbano Mar e Vila,park,38.7399908,-9.1090668,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1278866578,Jardim Camilo Castelo Branco,park,38.725445,-9.1482696,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1299150359,Jardim Interior do Palácio de São Bento,park,38.7127453,-9.1546014,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1312852445,Parque Infantil da Rua Gualdim Pais,park,38.7306873,-9.1166469,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1317749306,Praça Dom Pedro IV,attraction,38.7137701,-9.1393407,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1321540227,Casa-Museu Doutor Anastácio Gonçalves,museum,38.7325502,-9.1463127,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1370313951,Jardim Poente,park,38.7111357,-9.1649181,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1378960265,Elevador do Lavra,attraction,38.7182422,-9.1409949,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1378960266,Elevador do Lavra,attraction,38.7182345,-9.1409811,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1378977865,Elevador da Bica,attraction,38.7097785,-9.1462442,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1378977866,Elevador da Bica,attraction,38.7097753,-9.1462323,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1378985154,Elevador da Bica,attraction,38.7086839,-9.1467294,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1378985155,Elevador da Bica,attraction,38.708687,-9.1467394,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1382432568,Castelo de São Jorge,attraction,38.713928,-9.1334948,yes,,2026-12-22T21:02:25+00:00
+Lisbon,way/1413022125,Cinemateca Portuguesa - Museu do Cinema,attraction,38.7207424,-9.1485951,no,,2026-12-22T21:02:25+00:00
+Lisbon,way/1450837674,Miradouro do Recolhimento,viewpoint,38.7127954,-9.1316708,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1451054092,Museu Nacional do Azulejo,museum,38.7247634,-9.1139528,yes,,2026-12-22T21:02:25+00:00
+Lisbon,way/1526753330,Jardins Românticos,park,38.7254127,-9.1409882,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1526770816,Jardins Secretos,park,38.7254078,-9.1412048,,,2026-12-22T21:02:25+00:00
+Lisbon,way/1528977288,Pinhal,park,38.7250782,-9.1408927,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/1396217,MUDE - Museu do Design,museum,38.7091403,-9.1366529,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/1396247,Museu Nacional de História Natural e da Ciência,museum,38.7180448,-9.1506352,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/3310877,Igreja de São Vicente de Fora,attraction,38.7147274,-9.1274775,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/7117482,Parque da Bela Vista,park,38.7490428,-9.1252732,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/8065262,Jardim do Alto de Santa Catarina,park,38.7095355,-9.1476803,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/8416305,Parque Urbano da Bela Flôr,park,38.7242615,-9.1712688,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/8416473,Geomonumento da Av. Infante Santo,attraction,38.7071333,-9.1674855,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/8872281,Praça de Touros do Campo Pequeno,attraction,38.7425782,-9.1452114,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/9060636,Miradouro de Santa Clara,viewpoint,38.714978,-9.1246825,yes,,2026-12-22T21:02:25+00:00
+Lisbon,relation/9238046,Campo dos Mártires da Pátria,park,38.7216781,-9.1398834,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/11699003,Museu de Lisboa - Teatro Romano,museum,38.7105167,-9.1323876,yes,,2026-12-22T21:02:25+00:00
+Lisbon,relation/12462286,Parque Ventura Terra (Corredor Verde de Monsanto),park,38.7331285,-9.1579227,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/12867787,Jardim Botto Machado,park,38.7159466,-9.1241701,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/12867788,Jardim Irmã Lúcia,park,38.7403842,-9.1380754,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/12867796,Jardim Mário Soares,park,38.753884,-9.1520316,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/12988843,Tapada das Necessidades,park,38.7090649,-9.1693713,no,,2026-12-22T21:02:25+00:00
+Lisbon,relation/13137361,Parque Eduardo VII,park,38.7282982,-9.1531368,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/13998964,Jardim Olavo Bilac,park,38.7065283,-9.1713646,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/14004613,Miradouro da Fonte Luminosa,viewpoint,38.737305,-9.1301686,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/14015767,Miradouro da Casa de Goa,viewpoint,38.7063965,-9.1725802,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/16068545,Núcleo Museológico do Cemitério dos Prazeres,museum,38.7136701,-9.1711848,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/17036063,Museu Calouste Gulbenkian,museum,38.7378097,-9.1535052,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/19112367,Miradouro Sophia de Mello Breyner Andresen,viewpoint,38.7163743,-9.1314599,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/19425594,Jardim António Feijó,park,38.7244889,-9.1345359,,,2026-12-22T21:02:25+00:00
+Lisbon,relation/22231079,Museu Nacional de Arte Antiga,museum,38.7047889,-9.1614403,,,2026-12-22T21:02:25+00:00

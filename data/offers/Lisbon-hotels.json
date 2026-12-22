@@ -1,0 +1,262 @@
+[
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.046078Z"
+    },
+    "name": "Classic apartment with a view of the Tagus River, in the historic heart of Lisbon",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 12325
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.046078Z"
+    },
+    "name": "Apartment 'LxFactory Terrace Lisbon Loft' with Terrace & Wi-Fi",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 7275
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.046078Z"
+    },
+    "name": "Lisbon Lodge 2 - Double Room",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 5750
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.046078Z"
+    },
+    "name": "Bairro Alto Rooftop With Balcony AND View",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 10425
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.046078Z"
+    },
+    "name": "Luxury Cozy Suite São José Lisbon City - Deluxe Double Room with Balcony",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 6950
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.046078Z"
+    },
+    "name": "Brown's | Avenue Hotel",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 23900
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.047072Z"
+    },
+    "name": "Secret Patio Lisbon",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 6750
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.047072Z"
+    },
+    "name": "Next Level Premium Hotels Lisbon",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 10300
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.047072Z"
+    },
+    "name": "Inspira Liberdade Boutique Hotel",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 16125
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.047072Z"
+    },
+    "name": "Lisbon Garden Guest House",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 7300
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.047072Z"
+    },
+    "name": "Le Premier Lisbon Suites",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 10975
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.047072Z"
+    },
+    "name": "Lisbon City Apartments & Suites by City Hotels",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 7525
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.047072Z"
+    },
+    "name": "Holiday Inn Express Lisbon - Alfragide by IHG",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 8475
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.047072Z"
+    },
+    "name": "República Bed & Breakfast",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 9625
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.047072Z"
+    },
+    "name": "Pensão Praça da Figueira",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 6475
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.048071Z"
+    },
+    "name": "HF Fénix Lisboa",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 12025
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.048071Z"
+    },
+    "name": "MS Aparthotel",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 9925
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.048071Z"
+    },
+    "name": "Lisbon Wine House - Rooms & Suites",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 9775
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.048071Z"
+    },
+    "name": "We Hate F Tourists - Hostel",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 7200
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:13.048071Z"
+    },
+    "name": "INN-CHIADO RESTAURADORES PRIME SUITES",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 8425
+  }
+]

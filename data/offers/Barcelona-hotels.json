@@ -1,0 +1,262 @@
+[
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.563802Z"
+    },
+    "name": "Spacious double room with balcony",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 9100
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565301Z"
+    },
+    "name": "Hotel Cantón Barcelona",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 12950
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565301Z"
+    },
+    "name": "Generator Barcelona",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 8800
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565301Z"
+    },
+    "name": "Hotel SB | Plaça Europa",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 16200
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565301Z"
+    },
+    "name": "Casa Gràcia",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 10850
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565301Z"
+    },
+    "name": "Hotel Best Front Maritim Barcelona",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 14325
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565822Z"
+    },
+    "name": "Hotel SB Diagonal Zero Barcelona",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 15875
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565822Z"
+    },
+    "name": "Barcelona Chic Studio",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 9775
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565822Z"
+    },
+    "name": "Rooms Gran Via",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 9850
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565822Z"
+    },
+    "name": "The Central House Barcelona Gracia",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 8700
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565822Z"
+    },
+    "name": "ibis Styles Barcelona Sant Joan Despi",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 11850
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565822Z"
+    },
+    "name": "ibis Barcelona Plaza Glòries 22",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 17975
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565822Z"
+    },
+    "name": "easyHotel Barcelona Fira",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 14350
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565822Z"
+    },
+    "name": "Rooms Nuevo Paris",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 9000
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565822Z"
+    },
+    "name": "Hotel Monegal",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 14700
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565822Z"
+    },
+    "name": "Eurohotel Diagonal Port",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 15050
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565822Z"
+    },
+    "name": "Double Room Rambla",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 9100
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565822Z"
+    },
+    "name": "La Casa Gran Bed & Breakfast",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 16175
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565822Z"
+    },
+    "name": "Hotel Sagrada Família",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 16225
+  },
+  {
+    "city": "Barcelona",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.565822Z"
+    },
+    "name": "Leonardo Boutique Hotel Barcelona Sagrada Familia",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 16250
+  }
+]

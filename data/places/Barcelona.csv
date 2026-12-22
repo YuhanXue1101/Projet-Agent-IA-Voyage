@@ -1,0 +1,390 @@
+city,osm_id,name,category,latitude,longitude,fee,indoor,captured_at
+Barcelona,node/671914513,Pastelería Escribá Rambla De Les Flors,attraction,41.3815258,2.1726713,,,2026-12-22T21:02:04+00:00
+Barcelona,node/673264230,Museu de la Música,museum,41.3988917,2.1855755,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/898852798,Mirador de Miramar,viewpoint,41.3705411,2.1723701,,,2026-12-22T21:02:04+00:00
+Barcelona,node/1072728133,Sala Güell,museum,41.3844934,2.1744806,,,2026-12-22T21:02:04+00:00
+Barcelona,node/1371719212,Park Güell,viewpoint,41.4139288,2.1525588,,,2026-12-22T21:02:04+00:00
+Barcelona,node/1643199193,Museu d'Història de Barcelona,museum,41.383921,2.1776778,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/1654108403,Museu de la Moto,museum,41.3833403,2.17453,,,2026-12-22T21:02:04+00:00
+Barcelona,node/1962723905,Museu Tàpies,museum,41.3916216,2.1636636,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/2136227451,Museu de la Marihuana,museum,41.3808075,2.180124,,,2026-12-22T21:02:04+00:00
+Barcelona,node/2342555037,Turó del Carmel,viewpoint,41.4184156,2.1532658,,,2026-12-22T21:02:04+00:00
+Barcelona,node/2342562211,El Turó de la Rovira,viewpoint,41.4193469,2.1617443,,,2026-12-22T21:02:04+00:00
+Barcelona,node/2456223233,Temple d'August,museum,41.3833749,2.1772306,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/2509826686,Mirador de l'Alcalde,viewpoint,41.3666771,2.1694605,,,2026-12-22T21:02:04+00:00
+Barcelona,node/3326863254,Roca Barcelona Gallery,museum,41.3865788,2.1289757,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/3545789430,Rellotge dels Llums,attraction,41.3754483,2.158477,,,2026-12-22T21:02:04+00:00
+Barcelona,node/3647299861,Museu Europeu d'Art Modern,museum,41.3850115,2.1804656,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/3797211477,Refugi 307,museum,41.3714368,2.1666274,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/3881133261,MUHBA Oliva Artés,museum,41.4083519,2.2015252,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/4147619822,Escales de Forestier,attraction,41.3706564,2.1732114,,,2026-12-22T21:02:04+00:00
+Barcelona,node/4316268495,Museu del Perfum,museum,41.3913658,2.1653221,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/4418178414,Porta de Sant Iu,attraction,41.3840784,2.1768144,,,2026-12-22T21:02:04+00:00
+Barcelona,node/4553142274,Museu de la Sagrada Família,museum,41.4031293,2.1742612,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/4607840040,Gaudí Experiència,museum,41.4119765,2.1541901,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/4675120818,Refugi Antiaeri de la Plaça del Diamant,attraction,41.4040737,2.1560573,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/4691937190,Cubic,attraction,41.3783414,2.1681808,,,2026-12-22T21:02:04+00:00
+Barcelona,node/4724329201,Museu Eròtic de Barcelona,museum,41.382243,2.1725665,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/4724895518,Museu i Centre d'Estudis de l'Esport Doctor Melcior Colet,museum,41.393093,2.1481907,,,2026-12-22T21:02:04+00:00
+Barcelona,node/4729417858,Espai Bolart 1-2. Fundació Vila Casas,gallery,41.3908835,2.1752251,,,2026-12-22T21:02:04+00:00
+Barcelona,node/4790341321,Pòrtic de la Bugadera,attraction,41.413893,2.1521992,,,2026-12-22T21:02:04+00:00
+Barcelona,node/4790345921,Casa Larrard,attraction,41.413648,2.1520705,,,2026-12-22T21:02:04+00:00
+Barcelona,node/4908831207,Rosa dels Vents,attraction,41.3814588,2.1846465,,,2026-12-22T21:02:04+00:00
+Barcelona,node/5009538421,Museu de les Il·lusions,museum,41.3828465,2.1698409,,,2026-12-22T21:02:04+00:00
+Barcelona,node/5065076921,Casa Sayrach,attraction,41.3946333,2.1530982,,,2026-12-22T21:02:04+00:00
+Barcelona,node/5107211322,Galería Victor Saavedra,gallery,41.3925882,2.1557853,,,2026-12-22T21:02:04+00:00
+Barcelona,node/5126584569,Torre de l'esglesia,viewpoint,41.3828678,2.1781857,,,2026-12-22T21:02:04+00:00
+Barcelona,node/5198083737,Laboratori de Natura,museum,41.3881207,2.1836707,,,2026-12-22T21:02:04+00:00
+Barcelona,node/5532252621,Galería Maxó,attraction,41.3888034,2.180624,,,2026-12-22T21:02:04+00:00
+Barcelona,node/5558687722,Jardín de los gatos,attraction,41.3808292,2.170673,,,2026-12-22T21:02:04+00:00
+Barcelona,node/5658716024,Carpa comú,attraction,41.3891155,2.1876853,,,2026-12-22T21:02:04+00:00
+Barcelona,node/5659223224,Goril·la de les planes occidental,attraction,41.3867216,2.191494,,,2026-12-22T21:02:04+00:00
+Barcelona,node/5659252421,Ximpanzé,attraction,41.3866795,2.1915731,,,2026-12-22T21:02:04+00:00
+Barcelona,node/5661441924,Museu de Cultures del Món,museum,41.3847951,2.1810008,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/5916976377,Casa Antònia Serra i Mas,attraction,41.3949873,2.1915835,,,2026-12-22T21:02:04+00:00
+Barcelona,node/6052986863,Galeria La Lesia,gallery,41.383083,2.1771427,,,2026-12-22T21:02:04+00:00
+Barcelona,node/6055403376,MUHBA Domus de Sant Honorat,museum,41.3826234,2.1760031,,,2026-12-22T21:02:04+00:00
+Barcelona,node/6055453723,MUHBA El Call,museum,41.3825661,2.1753677,,,2026-12-22T21:02:04+00:00
+Barcelona,node/6064401162,MUHBA Domus Avinyó,museum,41.3811467,2.1768433,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/6246531685,Seu científica del Museu de Ciències Naturals de Barcelona,museum,41.388119,2.183445,,,2026-12-22T21:02:04+00:00
+Barcelona,node/6311605257,Mirador del Llobregat,viewpoint,41.3670187,2.1437515,,,2026-12-22T21:02:04+00:00
+Barcelona,node/6357834157,Museu Egipci,museum,41.3936228,2.1647396,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/6430323047,Bcn art/fussion,gallery,41.382628,2.1732303,,,2026-12-22T21:02:04+00:00
+Barcelona,node/6474849686,Viaductes,attraction,41.4152262,2.1538787,,,2026-12-22T21:02:04+00:00
+Barcelona,node/6491575785,La Casa Comalat,attraction,41.3972183,2.1606404,,,2026-12-22T21:02:04+00:00
+Barcelona,node/6635680892,L'Obrador del Buc,attraction,41.4067333,2.1657326,,,2026-12-22T21:02:04+00:00
+Barcelona,node/6702778185,Carré D'Artistes,gallery,41.382674,2.1730264,,,2026-12-22T21:02:04+00:00
+Barcelona,node/6742154244,Museu d'Història de Catalunya,museum,41.3808167,2.1858688,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/6982850087,Arxiu Fotogràfic de Barcelona,museum,41.3869124,2.1817909,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/6996950716,Fotocolectania,gallery,41.3876113,2.1826998,,,2026-12-22T21:02:04+00:00
+Barcelona,node/7003408120,Big Fun Museum,museum,41.3817824,2.1732989,,,2026-12-22T21:02:04+00:00
+Barcelona,node/7066756385,Mirador de l'antic teatre del parc d'atraccions,viewpoint,41.3680627,2.1666885,,,2026-12-22T21:02:04+00:00
+Barcelona,node/7066793587,Façana de l'antic polvorí,attraction,41.368995,2.1681144,,,2026-12-22T21:02:04+00:00
+Barcelona,node/7523391883,EcoMuseu Urbà Gitano de Barcelona,museum,41.3791633,2.1664828,,,2026-12-22T21:02:04+00:00
+Barcelona,node/7603117271,Mirador del Passeig del Trencaones,viewpoint,41.3635772,2.1874957,,,2026-12-22T21:02:04+00:00
+Barcelona,node/7966536066,Mirador de Consol Casals i Genover,viewpoint,41.4120769,2.1509383,,,2026-12-22T21:02:04+00:00
+Barcelona,node/8025340253,Fundació Enric Miralles,museum,41.3782466,2.1773177,,,2026-12-22T21:02:04+00:00
+Barcelona,node/8230798837,Galeria Bernat,gallery,41.3961749,2.154247,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/8241060179,Galeria Joan Prats,gallery,41.3893988,2.1627196,,,2026-12-22T21:02:04+00:00
+Barcelona,node/8390209227,Antic Car Club de Catalunya,museum,41.3983547,2.1415291,,,2026-12-22T21:02:04+00:00
+Barcelona,node/8418728872,Rubén Torres,gallery,41.3893799,2.163235,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/8418741967,Galeria d'Art Jordi Pascual,gallery,41.389444,2.1633135,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/8418749528,Fernando Pinós,gallery,41.389709,2.1636715,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/8418768672,Dolors Junyent,gallery,41.3913128,2.1640706,,,2026-12-22T21:02:04+00:00
+Barcelona,node/8527773919,Casa de les columnes trencades,attraction,41.3824211,2.1791209,,,2026-12-22T21:02:04+00:00
+Barcelona,node/8727703331,Galería Carmen Sallent,gallery,41.3963201,2.1530746,,,2026-12-22T21:02:04+00:00
+Barcelona,node/8731194994,Museu de les Arts Escèniques,museum,41.3717797,2.1576206,,,2026-12-22T21:02:04+00:00
+Barcelona,node/8852437960,Yellowkorner,gallery,41.3947877,2.153608,,,2026-12-22T21:02:04+00:00
+Barcelona,node/9714435350,Mirador Torre Glòries,viewpoint,41.4035199,2.1895186,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/9817200217,Moco museum,museum,41.3847271,2.1815639,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/9864584405,Mirador Vela,viewpoint,41.3692271,2.191118,,,2026-12-22T21:02:04+00:00
+Barcelona,node/9962081954,El Diluvio Universal,gallery,41.4029838,2.1571136,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/9981292717,Anfiteatre anatòmic segle XVIII,attraction,41.3815793,2.1694487,,,2026-12-22T21:02:04+00:00
+Barcelona,node/10136123870,Say Something Art Gallery,gallery,41.3774426,2.1783856,,,2026-12-22T21:02:04+00:00
+Barcelona,node/10308588169,Lab Art Studio,gallery,41.3879728,2.1619569,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/10650731591,Base Elements,gallery,41.38048,2.1786039,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/10681884421,Mirador del Poble Sec,viewpoint,41.3718474,2.1719026,,,2026-12-22T21:02:04+00:00
+Barcelona,node/10734295430,Galeria d’Art Grup Escolà,gallery,41.3924103,2.167806,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/10834024584,Wim Wenders,gallery,41.3834371,2.1745393,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/10834404716,Mirador Maria Aurèlia Capmany,viewpoint,41.3816809,2.1776791,,,2026-12-22T21:02:04+00:00
+Barcelona,node/10852652997,La Virreina Centre de la Imatge,gallery,41.3824667,2.1716482,,,2026-12-22T21:02:04+00:00
+Barcelona,node/11165404605,This is Med Barcelona,attraction,41.3751748,2.1787819,,,2026-12-22T21:02:04+00:00
+Barcelona,node/11311336069,Paradox Museum,museum,41.3892982,2.1726876,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/11329029362,Mirador de la Rambla del Trencaones,viewpoint,41.3644301,2.185809,,,2026-12-22T21:02:04+00:00
+Barcelona,node/11377328269,Museu Banksy,museum,41.3890544,2.176194,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/11734805060,àngels barcelona,gallery,41.3825267,2.1692171,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/11751661506,Beta,gallery,41.4013506,2.1631733,,,2026-12-22T21:02:04+00:00
+Barcelona,node/11763642669,Museu Terra,museum,41.4019067,2.1967916,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/11935325269,Museu Alien,museum,41.4191976,2.1824636,,,2026-12-22T21:02:04+00:00
+Barcelona,node/11978457506,Art Nou Mil·leni,gallery,41.3877739,2.1610834,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/12031410962,red03,gallery,41.3854748,2.1809913,,,2026-12-22T21:02:04+00:00
+Barcelona,node/12064695482,Palau Martorell,museum,41.3793157,2.1790363,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/12155870101,Mirador del Palau Nacional,viewpoint,41.3690206,2.153187,,,2026-12-22T21:02:04+00:00
+Barcelona,node/12222183023,Galeria Maxó,gallery,41.388842,2.1806548,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/12231726501,HotSpot Creative Space,gallery,41.4031429,2.1981912,,,2026-12-22T21:02:04+00:00
+Barcelona,node/12419933158,Bernat Simó - Isabel López,gallery,41.3909613,2.1580039,,,2026-12-22T21:02:04+00:00
+Barcelona,node/12419933163,Montagut Gallery,gallery,41.3903243,2.1588166,,,2026-12-22T21:02:04+00:00
+Barcelona,node/12600769804,Mayoral,gallery,41.389519,2.163834,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/12690581750,Galeria A. Cortina,gallery,41.3910979,2.1614249,,,2026-12-22T21:02:04+00:00
+Barcelona,node/12690772249,Museu del Rock,museum,41.3833787,2.1727051,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/12862191601,Museu Alien de Ciència Ficció de Barcelona,museum,41.4188896,2.1818788,,,2026-12-22T21:02:04+00:00
+Barcelona,node/13153305758,Marifé Marcó,gallery,41.3817251,2.1498651,,,2026-12-22T21:02:04+00:00
+Barcelona,node/13173673839,J. Bagot,gallery,41.3895751,2.1634823,,,2026-12-22T21:02:04+00:00
+Barcelona,node/13173673840,Galleria Joan Gaspar,gallery,41.3894452,2.163716,,,2026-12-22T21:02:04+00:00
+Barcelona,node/13956459472,LOAD,gallery,41.3979168,2.1982431,,,2026-12-22T21:02:04+00:00
+Barcelona,node/13977557087,Museu Diocesà de Barcelona,museum,41.3846132,2.1761191,,,2026-12-22T21:02:04+00:00
+Barcelona,node/14008238703,Museu del Café,museum,41.3857873,2.1767193,,,2026-12-22T21:02:04+00:00
+Barcelona,node/14022328893,El Born,museum,41.385712,2.1836373,no,,2026-12-22T21:02:04+00:00
+Barcelona,node/14073493476,Museu Taurí de Barcelona,museum,41.4000682,2.1813627,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/14075577293,Museu Nacional d'Art de Catalunya,museum,41.3686024,2.1534616,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/14080861534,Museu Marítim de Barcelona,museum,41.3755003,2.1764271,yes,,2026-12-22T21:02:04+00:00
+Barcelona,node/14348982098,Seawell,gallery,41.4053888,2.2002699,,,2026-12-22T21:02:04+00:00
+Barcelona,node/14354358773,MTN Gallery Barcelona,gallery,41.3893773,2.1812306,,,2026-12-22T21:02:04+00:00
+Barcelona,node/14481446801,No desfibrilador,attraction,41.4055267,2.1771813,,,2026-12-22T21:02:04+00:00
+Barcelona,node/14483085701,Punt Verd Mòbil,attraction,41.3864028,2.1781508,,,2026-12-22T21:02:04+00:00
+Barcelona,node/14499418349,Galería Senda,gallery,41.3889965,2.1760943,,,2026-12-22T21:02:04+00:00
+Barcelona,node/14499418351,Sorondo,gallery,41.3889783,2.1760755,,,2026-12-22T21:02:04+00:00
+Barcelona,way/10068992,Plaça del Nord,park,41.4069833,2.1554962,,,2026-12-22T21:02:04+00:00
+Barcelona,way/10426929,Gran Teatre del Liceu,attraction,41.3801319,2.1734126,,,2026-12-22T21:02:04+00:00
+Barcelona,way/18593605,Parc de l'Espanya Industrial,park,41.3777479,2.1407947,,,2026-12-22T21:02:04+00:00
+Barcelona,way/23431084,Plaça de la Sagrada Família,park,41.4026619,2.1731663,,,2026-12-22T21:02:04+00:00
+Barcelona,way/33570473,Centre Martorell d'Exposicions,museum,41.3871315,2.1843652,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/34874535,Jardins d'Enric Sagnier,park,41.4018009,2.1441535,,,2026-12-22T21:02:04+00:00
+Barcelona,way/35168232,Parc del Turó del Putxet,park,41.4089008,2.1429153,,,2026-12-22T21:02:04+00:00
+Barcelona,way/35710383,Parc de les Aigües,park,41.4131178,2.1649786,,,2026-12-22T21:02:04+00:00
+Barcelona,way/35710614,Parc del Guinardó,park,41.4204924,2.1646635,,,2026-12-22T21:02:04+00:00
+Barcelona,way/35816134,Font Màgica de Montjuïc,attraction,41.3711573,2.151738,,,2026-12-22T21:02:04+00:00
+Barcelona,way/36305535,Parc de Joan Miró,park,41.377955,2.1483545,,,2026-12-22T21:02:04+00:00
+Barcelona,way/36930946,Museu d'Art Contemporani de Barcelona,museum,41.3831017,2.1667458,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/38235882,Plaça del Duc de Medinaceli,park,41.3783134,2.1790138,,,2026-12-22T21:02:04+00:00
+Barcelona,way/38655102,Via Sepulcral Romana,attraction,41.3842513,2.1721725,,,2026-12-22T21:02:04+00:00
+Barcelona,way/40547571,Poble Espanyol de Barcelona,museum,41.3686484,2.1485021,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/42526553,Plaça de Sants,park,41.3758785,2.135216,,,2026-12-22T21:02:04+00:00
+Barcelona,way/43037128,Plaça de Sants,park,41.3756118,2.1358966,,,2026-12-22T21:02:04+00:00
+Barcelona,way/45191464,Jardins de Joaquim Domingo i Sanchez,park,41.3786159,2.1381469,,,2026-12-22T21:02:04+00:00
+Barcelona,way/45820448,Parc de Carles I,park,41.3902198,2.1935146,,,2026-12-22T21:02:04+00:00
+Barcelona,way/46714527,Jardins del Clot de la Mel,park,41.4119736,2.1947017,,,2026-12-22T21:02:04+00:00
+Barcelona,way/47492428,Parc del Mirador del Migdia,park,41.3599782,2.1557402,,,2026-12-22T21:02:04+00:00
+Barcelona,way/48707406,Plaça d'Espronceda,park,41.4102644,2.1976727,,,2026-12-22T21:02:04+00:00
+Barcelona,way/48836030,Plaça del Doctor Serrat,park,41.411518,2.1864048,,,2026-12-22T21:02:04+00:00
+Barcelona,way/48875226,Jardins de Gandhi,park,41.4041042,2.2073671,,,2026-12-22T21:02:04+00:00
+Barcelona,way/48877536,Jardí de Xavier Benguerel,park,41.403849,2.1996566,,,2026-12-22T21:02:04+00:00
+Barcelona,way/48878009,Parc de Nova Icària,park,41.3914894,2.2017312,,,2026-12-22T21:02:04+00:00
+Barcelona,way/51260215,Basílica de Santa Maria del Mar,attraction,41.3838035,2.1820034,,,2026-12-22T21:02:04+00:00
+Barcelona,way/52513962,Parc del Carmel,park,41.4185049,2.1554407,,,2026-12-22T21:02:04+00:00
+Barcelona,way/53161808,Jardins Clotilde Cerdà,park,41.4002101,2.1785505,,,2026-12-22T21:02:04+00:00
+Barcelona,way/54866174,Jardins del Baix Guinardó,park,41.4096721,2.1687956,,,2026-12-22T21:02:04+00:00
+Barcelona,way/55065741,Jardins de Joan Vinyolí,park,41.393104,2.1286105,,,2026-12-22T21:02:04+00:00
+Barcelona,way/66713401,Parc Güell,attraction,41.4142034,2.1516022,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/67917935,Pavelló Mies van der Rohe,attraction,41.3705518,2.1499635,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/68897756,Jardins d'Ada Byron,park,41.4046997,2.1950443,,,2026-12-22T21:02:04+00:00
+Barcelona,way/69421895,Plaça de la Creu Roja,park,41.407244,2.1938401,,,2026-12-22T21:02:04+00:00
+Barcelona,way/74060619,Parc de la Barceloneta,park,41.3828146,2.1925362,,,2026-12-22T21:02:04+00:00
+Barcelona,way/74068869,Antic Gasòmetre,attraction,41.3831419,2.1929742,,,2026-12-22T21:02:04+00:00
+Barcelona,way/74074067,Plaça de l'Ictíneo,park,41.3790846,2.1833452,,,2026-12-22T21:02:04+00:00
+Barcelona,way/74398645,Plaça de Pablo Neruda,park,41.402023,2.179018,,,2026-12-22T21:02:04+00:00
+Barcelona,way/74398647,Plaça de Pablo Neruda,park,41.4013707,2.1775259,,,2026-12-22T21:02:04+00:00
+Barcelona,way/76172498,Parc del Mirador del Poble Sec,park,41.3707804,2.1705651,,,2026-12-22T21:02:04+00:00
+Barcelona,way/86332207,Jardins de Maria Baldó,park,41.4130758,2.1456777,,,2026-12-22T21:02:04+00:00
+Barcelona,way/86939217,Jardí dels Arabescos,park,41.4120626,2.1433102,,,2026-12-22T21:02:04+00:00
+Barcelona,way/100612532,Plaça de la Farga,park,41.3723919,2.1386639,,,2026-12-22T21:02:04+00:00
+Barcelona,way/106409536,Jardins de Mercè Rodoreda,park,41.4110404,2.144195,,,2026-12-22T21:02:04+00:00
+Barcelona,way/106488477,Jardins de Vil·la Florida,park,41.4055784,2.1356855,,,2026-12-22T21:02:04+00:00
+Barcelona,way/118709755,Museu Etnològic,museum,41.3687654,2.1563254,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/123257333,Plaça de Joan Llongueras,park,41.3926912,2.1409147,,,2026-12-22T21:02:04+00:00
+Barcelona,way/123257334,Plaça de Wagner,park,41.3924194,2.1399842,,,2026-12-22T21:02:04+00:00
+Barcelona,way/123277214,Jardins de Piscines i Esports,park,41.393321,2.1371182,,,2026-12-22T21:02:04+00:00
+Barcelona,way/123728216,Jardins de Clara Campoamor,park,41.3879219,2.1296424,,,2026-12-22T21:02:04+00:00
+Barcelona,way/126451774,Monument a Colom,attraction,41.3758015,2.1777736,,,2026-12-22T21:02:04+00:00
+Barcelona,way/126832508,Font de la Plaça d'Espanya,attraction,41.3750433,2.1491623,,,2026-12-22T21:02:04+00:00
+Barcelona,way/126856515,Casa Museu Gaudí,museum,41.4144236,2.1535697,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/132513667,Escoles de la Sagrada Família,attraction,41.4029956,2.1741991,,,2026-12-22T21:02:04+00:00
+Barcelona,way/132514125,Casa Vicens,attraction,41.4034992,2.1506266,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/132550116,cotxeres,gallery,41.3953094,2.1588817,,,2026-12-22T21:02:04+00:00
+Barcelona,way/136416922,Jardins de Can Castelló,park,41.3989445,2.1400293,,,2026-12-22T21:02:04+00:00
+Barcelona,way/138213575,Plaça de Ferran Casablancas,park,41.4014842,2.1333514,,,2026-12-22T21:02:04+00:00
+Barcelona,way/142601307,Jardí de les Tres Torres,park,41.3987787,2.1341203,,,2026-12-22T21:02:04+00:00
+Barcelona,way/154377686,Fundació Mapfre,gallery,41.3881042,2.1978029,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/156576575,Plaça del Sòl de Baix,park,41.382082,2.1296471,,,2026-12-22T21:02:04+00:00
+Barcelona,way/159500803,Pati d'Escola Justo Domínguez,park,41.4052283,2.1679169,,,2026-12-22T21:02:04+00:00
+Barcelona,way/163393541,Torre de Comunicacions de Montjuïc,attraction,41.3642794,2.1506071,,,2026-12-22T21:02:04+00:00
+Barcelona,way/166565579,Palau Güell,attraction,41.3788127,2.1742337,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/166566543,Museu de Cera,museum,41.3774169,2.1772784,,,2026-12-22T21:02:04+00:00
+Barcelona,way/167056918,Museu de la Xocolata,museum,41.3871081,2.1817252,,,2026-12-22T21:02:04+00:00
+Barcelona,way/170084894,Jardins de Ca n'Altimira,park,41.4041255,2.1320699,,,2026-12-22T21:02:04+00:00
+Barcelona,way/170205896,Jardins de Winston Churchill,park,41.397532,2.1324238,,,2026-12-22T21:02:04+00:00
+Barcelona,way/175803262,Parc del Port Olímpic,park,41.3891934,2.1981873,,,2026-12-22T21:02:04+00:00
+Barcelona,way/175817393,Plaça de les Pedreres de Can Baró,park,41.4165596,2.1643289,,,2026-12-22T21:02:04+00:00
+Barcelona,way/176252452,Jardins de Sofia Barat,park,41.3950963,2.1720363,,,2026-12-22T21:02:04+00:00
+Barcelona,way/176252468,Jardins de Laura Albéniz,park,41.3964965,2.1629954,,,2026-12-22T21:02:04+00:00
+Barcelona,way/176252470,Jardins del Rector Oliveras,park,41.3950564,2.1675436,,,2026-12-22T21:02:04+00:00
+Barcelona,way/177879259,Jardins d'Hiroshima,park,41.4142453,2.1662114,,,2026-12-22T21:02:04+00:00
+Barcelona,way/183087983,Jardins de Josep Trueta,park,41.4041346,2.2052821,,,2026-12-22T21:02:04+00:00
+Barcelona,way/188938001,Museu Picasso,museum,41.385097,2.1812358,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/192944873,Can Framis,museum,41.4031548,2.1949764,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/198437132,Parc de Carles I,park,41.3892923,2.1933866,,,2026-12-22T21:02:04+00:00
+Barcelona,way/198464708,Jardins de Margarida Comas,park,41.3922671,2.1913921,,,2026-12-22T21:02:04+00:00
+Barcelona,way/208437132,Jardins de Ca l'Aranyó,park,41.4034194,2.1926034,,,2026-12-22T21:02:04+00:00
+Barcelona,way/214435557,Museu Olímpic i de l'Esport Joan Antoni Samaranch,museum,41.3660266,2.1577122,,,2026-12-22T21:02:04+00:00
+Barcelona,way/216980034,Pati de les Dones,attraction,41.3836542,2.1665935,,,2026-12-22T21:02:04+00:00
+Barcelona,way/216980035,Pati Manning,attraction,41.3841597,2.1662726,,,2026-12-22T21:02:04+00:00
+Barcelona,way/217141713,Espai Bombers - Parc de la Prevenció de Barcelona,museum,41.3736511,2.1544199,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/217164633,Jardins del Carlit,park,41.3973426,2.175187,,,2026-12-22T21:02:04+00:00
+Barcelona,way/217166115,Parc de L'Auditori,park,41.3987834,2.1852759,,,2026-12-22T21:02:04+00:00
+Barcelona,way/217364743,Ajuntament de Valderrobres,attraction,41.3688432,2.1475161,,,2026-12-22T21:02:04+00:00
+Barcelona,way/217460151,Museu Fran Daurel,museum,41.3685464,2.1482846,,,2026-12-22T21:02:04+00:00
+Barcelona,way/217475661,CaixaForum Barcelona,museum,41.3714827,2.1493553,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/217477246,Parc de la Font Florida,park,41.367126,2.1410797,,,2026-12-22T21:02:04+00:00
+Barcelona,way/220144948,Jardins de Mercè Plantada,park,41.3948169,2.1949922,,,2026-12-22T21:02:04+00:00
+Barcelona,way/220144993,Espacio 88. The White Wall,gallery,41.3970018,2.191454,,,2026-12-22T21:02:04+00:00
+Barcelona,way/220165220,Parc lineal Garcia Fària,park,41.4000744,2.2107502,,,2026-12-22T21:02:04+00:00
+Barcelona,way/220244119,Jardins de Can Miralletes,park,41.4139352,2.1789602,,,2026-12-22T21:02:04+00:00
+Barcelona,way/223410411,Jardins Leonor Serrano,park,41.4110402,2.193337,,,2026-12-22T21:02:04+00:00
+Barcelona,way/231675093,Parc de les Cascades,park,41.3863871,2.1944763,,,2026-12-22T21:02:04+00:00
+Barcelona,way/231675095,Parc de les Cascades,park,41.3872708,2.1955403,,,2026-12-22T21:02:04+00:00
+Barcelona,way/233386775,Jardí dels Arabescos,park,41.4119118,2.1440284,,,2026-12-22T21:02:04+00:00
+Barcelona,way/233386776,Jardí dels Arabescos,park,41.4115746,2.1443759,,,2026-12-22T21:02:04+00:00
+Barcelona,way/234883800,Plaça d'Islàndia,park,41.4169841,2.1885017,,,2026-12-22T21:02:04+00:00
+Barcelona,way/239562129,Jardins Teresa de Calcuta,park,41.4053407,2.2012431,,,2026-12-22T21:02:04+00:00
+Barcelona,way/239562132,Jardins Teresa de Calcuta,park,41.406186,2.2023535,,,2026-12-22T21:02:04+00:00
+Barcelona,way/241724095,Jardins de Montserrat,park,41.3855034,2.1458395,,,2026-12-22T21:02:04+00:00
+Barcelona,way/244296155,Torre de les aigües de l'antiga fàbrica de Catalana de Gas,attraction,41.3837944,2.1925748,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249401782,Jardins d'Olga Sacharoff,park,41.3911933,2.1334535,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249401783,Jardins de Blanca Selva i Henry,park,41.3916998,2.1314602,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249401784,Jardins de Can Batllori,park,41.390677,2.1324903,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249401785,Jardins de Can Bruixa,park,41.3836874,2.1306401,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249401787,Jardins de Joaquim Ruyra,park,41.3896465,2.1392057,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249401788,Jardins de Maria Àngels Anglada i d'Abadal,park,41.3914539,2.1345922,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249401789,Jardins de Sant Joan de Déu,park,41.3892517,2.1358163,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249401791,Jardins del Doctor Castelló,park,41.3920028,2.1354739,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249401792,Jardins del Doctor Samuel Hahnemann,park,41.3919866,2.1373464,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249401793,Jardí de Margarita Wirsing i Bordas,park,41.3914256,2.1360183,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249401804,Jardins d'Emma de Barcelona,park,41.3823089,2.1549888,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249401806,Jardins de Joan Altisent,park,41.3875999,2.1419898,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249401807,Jardins de Marcos Redondo,park,41.3905003,2.1449177,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249402274,Plaça d'Enriqueta Gallinat,park,41.3851157,2.1535898,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249404907,Editorial Montaner i Simón,attraction,41.3916851,2.1636108,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249406375,Plaça de Margarita Rivière Martí,park,41.3882888,2.1322717,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249407351,Casa de la Generalitat,attraction,41.3789486,2.1636528,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249407534,Plaça de la Volta Ciclista a Catalunya,park,41.3809858,2.1408901,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249408843,Plaça del Gall,park,41.3859667,2.1564515,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249408844,Parc de les Corts,park,41.3862434,2.1367249,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249408845,Jardins de Can Cuiàs,park,41.3851466,2.1355498,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249408846,Jardins de Magalí,park,41.3850459,2.1340081,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249408847,Plaça Goya,park,41.3837773,2.1635194,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249408850,Plaça del Centre,park,41.3817578,2.1359994,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249408851,Plaça del Centre,park,41.3821199,2.1357592,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249408852,Plaça del Doctor Letamendi,park,41.3891534,2.1606324,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249408853,Plaça del Doctor Letamendi,park,41.3889765,2.1608165,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249408857,Plaça del Doctor Ignasi Barraquer,park,41.3904436,2.1417139,,,2026-12-22T21:02:04+00:00
+Barcelona,way/249408859,Turó Parc,park,41.3947792,2.1406544,,,2026-12-22T21:02:04+00:00
+Barcelona,way/260088793,Plaça del Nen de la Rutlla,park,41.4188241,2.1716437,,,2026-12-22T21:02:04+00:00
+Barcelona,way/260307187,Jardins de Beatriu de Provença (Myrurgia),park,41.4017051,2.1718699,,,2026-12-22T21:02:04+00:00
+Barcelona,way/260307884,Jardins d'Antoni Puigvert,park,41.4043783,2.1688699,,,2026-12-22T21:02:04+00:00
+Barcelona,way/261370744,Plaça de Cal Muns,park,41.3708693,2.1388557,,,2026-12-22T21:02:04+00:00
+Barcelona,way/262218050,Plaça de l'Ex-Cavadora,park,41.3742383,2.1345662,,,2026-12-22T21:02:04+00:00
+Barcelona,way/266633090,Casa Museu Núria Pla,museum,41.4159394,2.1704835,,,2026-12-22T21:02:04+00:00
+Barcelona,way/276208165,Plaça de Ventura Gassol,park,41.4069362,2.1476499,,,2026-12-22T21:02:04+00:00
+Barcelona,way/296621279,Jardins de Moragas,park,41.3985567,2.1454294,,,2026-12-22T21:02:04+00:00
+Barcelona,way/296835349,Jardins del Mestre Balcells,park,41.4078525,2.1540191,,,2026-12-22T21:02:04+00:00
+Barcelona,way/297192680,Jardins del Carrer Trinxant,park,41.4178539,2.1808258,,,2026-12-22T21:02:04+00:00
+Barcelona,way/303157157,Jardins de Mercè Vilaret,park,41.3821147,2.1623548,,,2026-12-22T21:02:04+00:00
+Barcelona,way/306009350,Jardins dels Tres Tombs,park,41.3760783,2.1608547,,,2026-12-22T21:02:04+00:00
+Barcelona,way/320966459,Jardins de Martí Luter,park,41.4090877,2.1366954,,,2026-12-22T21:02:04+00:00
+Barcelona,way/355665487,Plaça d'Eguilaz,park,41.3940919,2.1317891,,,2026-12-22T21:02:04+00:00
+Barcelona,way/377216661,Palau de la Música Catalana,attraction,41.3875838,2.1752198,,,2026-12-22T21:02:04+00:00
+Barcelona,way/385187741,Casa Bruno Cuadros,attraction,41.3814474,2.1733176,,,2026-12-22T21:02:04+00:00
+Barcelona,way/388121951,Plaça de la Mainada,park,41.4196259,2.1836598,,,2026-12-22T21:02:04+00:00
+Barcelona,way/414253832,zona ajardinada privada,park,41.4084584,2.1954066,,,2026-12-22T21:02:04+00:00
+Barcelona,way/425373672,Parc del Clot,park,41.4071886,2.1901637,,,2026-12-22T21:02:04+00:00
+Barcelona,way/427629827,Jardins Irene Polo,park,41.4058807,2.1937688,,,2026-12-22T21:02:04+00:00
+Barcelona,way/429479575,Jardins de Tecla Sala,park,41.4067605,2.1971717,,,2026-12-22T21:02:04+00:00
+Barcelona,way/430442527,Plaça de Dolors Piera,park,41.4018651,2.1947915,,,2026-12-22T21:02:04+00:00
+Barcelona,way/430442533,Plaça d'Isabel Vila,park,41.4015691,2.1952592,,,2026-12-22T21:02:04+00:00
+Barcelona,way/431052929,Plaça de Josep M. Huertas Claveria,park,41.4036954,2.2005665,,,2026-12-22T21:02:04+00:00
+Barcelona,way/431135518,Jardins de Manuel Torrente,park,41.406243,2.1570485,,,2026-12-22T21:02:04+00:00
+Barcelona,way/438371202,Jardins de la Rambla de Sants,park,41.3723344,2.1325787,,,2026-12-22T21:02:04+00:00
+Barcelona,way/454488169,Museu Frederic Marès,museum,41.3843847,2.1767744,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/474809597,Parc de Monterols,park,41.4022912,2.1406732,no,,2026-12-22T21:02:04+00:00
+Barcelona,way/474866762,Jardí Ferran Soldevila,park,41.3868591,2.1632972,,,2026-12-22T21:02:04+00:00
+Barcelona,way/475084683,Parc del Maresme,park,41.4003386,2.2101524,,,2026-12-22T21:02:04+00:00
+Barcelona,way/491375644,Placeta Vilarasau,park,41.4064228,2.1982198,,,2026-12-22T21:02:04+00:00
+Barcelona,way/510232523,Plaça de Lolita Torrentó i Prim,park,41.4136425,2.1860915,,,2026-12-22T21:02:04+00:00
+Barcelona,way/532555454,Jardins de Cèsar Martinell,park,41.3838192,2.1595661,,,2026-12-22T21:02:04+00:00
+Barcelona,way/532555468,Jardines de Sebastià Gasch,park,41.3787853,2.1528214,,,2026-12-22T21:02:04+00:00
+Barcelona,way/541071062,Plaça Reial,attraction,41.3800897,2.175274,,,2026-12-22T21:02:04+00:00
+Barcelona,way/546186548,Placeta del Comerç,park,41.3898875,2.1811062,,,2026-12-22T21:02:04+00:00
+Barcelona,way/549925916,Claustre de l'església de la Concepció,attraction,41.3946139,2.1673347,,,2026-12-22T21:02:04+00:00
+Barcelona,way/550950814,Sant Medir,park,41.3698584,2.1377581,,,2026-12-22T21:02:04+00:00
+Barcelona,way/550961052,Jardí Tenor Masini,park,41.3782301,2.1312907,,,2026-12-22T21:02:04+00:00
+Barcelona,way/551441658,Parc Jardí Vertical,park,41.3852204,2.1418745,,,2026-12-22T21:02:04+00:00
+Barcelona,way/552469338,Jardins Maria Mercè Marçal,park,41.3865041,2.1494574,,,2026-12-22T21:02:04+00:00
+Barcelona,way/552867226,Plaça de la Font d'en Fargas,park,41.4216462,2.1648758,,,2026-12-22T21:02:04+00:00
+Barcelona,way/555417500,Parc Passeig Maritim Bogatell,park,41.395729,2.2078048,,,2026-12-22T21:02:04+00:00
+Barcelona,way/555982531,Jardins de Maria Soteras Maurí,park,41.4179718,2.1873787,,,2026-12-22T21:02:04+00:00
+Barcelona,way/556705481,Jardins de Can Ferrer,park,41.3993436,2.1489612,,,2026-12-22T21:02:04+00:00
+Barcelona,way/559246964,Jardins de Màlaga,park,41.3826737,2.1410246,,,2026-12-22T21:02:04+00:00
+Barcelona,way/559895811,Ágora de Juan Andrés Benítez,park,41.3783215,2.1677539,,,2026-12-22T21:02:04+00:00
+Barcelona,way/577208920,Parc de les Glòries,park,41.4039498,2.1860352,,,2026-12-22T21:02:04+00:00
+Barcelona,way/577790393,Plaça de Ramona Fossas i Puig,park,41.4178304,2.1765081,,,2026-12-22T21:02:04+00:00
+Barcelona,way/618016925,Jardins de Maria Manonellas,park,41.3768968,2.1595724,,,2026-12-22T21:02:04+00:00
+Barcelona,way/625295824,Parròquia Basílica de Santa Maria del Pi,attraction,41.3820422,2.1739172,,,2026-12-22T21:02:04+00:00
+Barcelona,way/630749316,Plaça del Carril,park,41.3976299,2.1292852,,,2026-12-22T21:02:04+00:00
+Barcelona,way/633896445,Plaça de Ferran Reyes,park,41.4180926,2.1860964,,,2026-12-22T21:02:04+00:00
+Barcelona,way/643140494,Pont del Bisbe,attraction,41.3832759,2.1764431,,,2026-12-22T21:02:04+00:00
+Barcelona,way/643162805,Capella de Santa Àgata,attraction,41.3842662,2.1775003,,,2026-12-22T21:02:04+00:00
+Barcelona,way/646004637,Palau del Baró de Quadras,attraction,41.396656,2.1614,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/650713999,Plaça de Maria Mullerat,park,41.4177438,2.1505123,,,2026-12-22T21:02:04+00:00
+Barcelona,way/653644201,Jardins de Creu Casas,park,41.3937811,2.1939959,,,2026-12-22T21:02:04+00:00
+Barcelona,way/667865847,Gran Clariana,park,41.4041033,2.1857941,,,2026-12-22T21:02:04+00:00
+Barcelona,way/672895475,Casa del Guarda,museum,41.4135617,2.1532045,yes,,2026-12-22T21:02:04+00:00
+Barcelona,way/677456321,Jardins dels Encants Nous,park,41.4058361,2.182799,,,2026-12-22T21:02:04+00:00
+Barcelona,way/678009186,Jardins de la Sedeta,park,41.4054993,2.1675541,,,2026-12-22T21:02:04+00:00
+Barcelona,way/679019119,Casa Mulleras,attraction,41.3912083,2.1651134,,,2026-12-22T21:02:04+00:00
+Barcelona,way/679019157,Casa Lleó Morera,attraction,41.3911173,2.1652276,,,2026-12-22T21:02:04+00:00
+Barcelona,way/680072829,Plaça de Martí Llauradó,park,41.3946471,2.1311077,,,2026-12-22T21:02:04+00:00
+Barcelona,way/695610751,Jardins de Constaça de Aragó,park,41.3991279,2.1730947,,,2026-12-22T21:02:04+00:00
+Barcelona,way/734851609,Jardins de Montserrat Figueras,park,41.3907782,2.1505827,,,2026-12-22T21:02:04+00:00
+Barcelona,way/740840872,Jardins de Marià Manent,park,41.4102882,2.1407728,,,2026-12-22T21:02:04+00:00
+Barcelona,way/748647089,Plaça de Rosa Galobardes i Alsina,park,41.419246,2.1792412,,,2026-12-22T21:02:04+00:00
+Barcelona,way/751344304,Plaça de Josep Pons i Mogas,park,41.3687444,2.1396059,,,2026-12-22T21:02:04+00:00
+Barcelona,way/753132630,Plaça Joan Corrades Bosch,park,41.3730717,2.144343,,,2026-12-22T21:02:04+00:00
+Barcelona,way/802177323,Placeta del Punt Verd de Vallcaca,park,41.4102314,2.1467818,,,2026-12-22T21:02:04+00:00
+Barcelona,way/804642145,Interior d'illa de la Plaça de Gabriela Mistral,park,41.4096938,2.1937029,,,2026-12-22T21:02:04+00:00
+Barcelona,way/865041098,Jardins d'Alícia de Larrocha,park,41.3955067,2.1962603,,,2026-12-22T21:02:04+00:00
+Barcelona,way/866934360,Jardins infantils Plaça del Mercat,park,41.4195335,2.1786678,,,2026-12-22T21:02:04+00:00
+Barcelona,way/871919203,Plaça de les Pedreres de Can Baró,park,41.4164361,2.1649156,,,2026-12-22T21:02:04+00:00
+Barcelona,way/902831837,Jardins de Frederica Montseny,park,41.4184925,2.1751859,,,2026-12-22T21:02:04+00:00
+Barcelona,way/919871460,Plaça de Sant Joan de les Abadesses,park,41.4182681,2.166497,,,2026-12-22T21:02:04+00:00
+Barcelona,way/1056835780,Jardí de l'alzina,park,41.4056857,2.1583676,,,2026-12-22T21:02:04+00:00
+Barcelona,way/1090686113,Espai Talia,park,41.3753064,2.1649815,,,2026-12-22T21:02:04+00:00
+Barcelona,way/1091176334,Drassanes Reials de Barcelona,attraction,41.3753128,2.1758566,,,2026-12-22T21:02:04+00:00
+Barcelona,way/1105706048,Parc de Josep Maria Folch i Torres,park,41.3767174,2.1654309,,,2026-12-22T21:02:04+00:00
+Barcelona,way/1148514721,Mirador de Joan Sales,viewpoint,41.4163449,2.1528578,,,2026-12-22T21:02:04+00:00
+Barcelona,way/1150452896,Placeta de les filadores,park,41.3878703,2.149744,,,2026-12-22T21:02:04+00:00
+Barcelona,way/1286890059,Jardins de Canals-Junyer,park,41.4128814,2.1444194,,,2026-12-22T21:02:04+00:00
+Barcelona,way/1290114031,Parc de la Primavera,park,41.371082,2.1674119,,,2026-12-22T21:02:04+00:00
+Barcelona,way/1340124967,Mirador de Freddie Mercury i Montserrat Caballé,viewpoint,41.4021958,2.185284,,,2026-12-22T21:02:04+00:00
+Barcelona,way/1350016121,Àgora Berta Càceres,park,41.4028305,2.186293,,,2026-12-22T21:02:04+00:00
+Barcelona,way/1442545491,Jardins de la Torre del Fang,park,41.4160072,2.1916608,,,2026-12-22T21:02:04+00:00
+Barcelona,way/1540829844,Jardins de Beatriu de Pinós-Milany,park,41.3889983,2.1506979,,,2026-12-22T21:02:04+00:00
+Barcelona,way/1541217540,Jardins de Zurich,park,41.3985977,2.1411628,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/271463,Parc de la Ciutadella,park,41.3882578,2.1863786,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/1165307,Parc de Montjuïc,park,41.3637242,2.1570795,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/1732345,Plaça de Catalunya,attraction,41.3868743,2.1699402,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/2873443,Parròquia Major de Santa Anna,attraction,41.3858696,2.1714865,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/2873579,Centre de Cultura Contemporània de Barcelona,museum,41.3837153,2.1665783,yes,,2026-12-22T21:02:04+00:00
+Barcelona,relation/3298476,Catedral de la Santa Creu i Santa Eulàlia,attraction,41.3839273,2.1763464,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/3338150,Palau del Lloctinent,attraction,41.3840373,2.1771789,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/3347844,Fundació Joan Miró,museum,41.3686501,2.1598485,yes,,2026-12-22T21:02:04+00:00
+Barcelona,relation/6056831,Disseny Hub Barcelona (DHUB),museum,41.4025659,2.1880105,yes,,2026-12-22T21:02:04+00:00
+Barcelona,relation/6288735,Mercat de Sant Josep - La Boqueria,attraction,41.3817347,2.1715777,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/7233021,Jardins de Joana Tomàs,park,41.4122952,2.1882817,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/7319522,Plaça de Montserrat Garriga,park,41.4148721,2.1958879,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/7359686,Jardins de la Torre de les Aigües,park,41.3933567,2.1696972,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/7363113,Plaça de Carme Simó,park,41.3828747,2.1793749,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/7363116,Saló del Tinell,museum,41.3843126,2.1771148,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/7422813,Hospital de la Santa Creu i Sant Pau,attraction,41.413977,2.1742203,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/7422814,Sant Pau Recinte Modernista,museum,41.4126927,2.1743347,yes,,2026-12-22T21:02:04+00:00
+Barcelona,relation/7708297,Plaça de Gaudí,park,41.4044564,2.1755696,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/8268990,Jardins d'Elisava,park,41.4021689,2.1884512,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/8677226,Plaça de la Infància,park,41.4135697,2.1970593,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/8911400,Cases dels Canonges,attraction,41.3834124,2.176633,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/8916284,Parc del Centre del Poblenou,park,41.4079123,2.2013182,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/9194723,Basílica de la Sagrada Família,attraction,41.4035047,2.1742801,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/9365707,Mirador del Llobregat,park,41.3670212,2.1443255,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/9589229,Museu d'Arqueologia de Catalunya,museum,41.3697709,2.1576593,yes,,2026-12-22T21:02:04+00:00
+Barcelona,relation/12077275,Jardins de les Treballadores de Numax,park,41.4035197,2.1719076,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/17271255,Jardí de la Fundació Julio Muñoz Ramonet,park,41.3964934,2.1473226,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/17604331,Parc del Poblenou,park,41.3972522,2.208062,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/18708616,Plaça del Rei,attraction,41.3841291,2.1774066,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/19658818,Castell de Montjuïc,attraction,41.3627047,2.1647847,yes,,2026-12-22T21:02:04+00:00
+Barcelona,relation/19871840,Jardins del Camp de Sarrià,park,41.393381,2.1329999,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/20109926,Jardins de Manuel Ibáñez Escofet,park,41.4096325,2.2045542,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/20147738,Jardins d'Elisard Sala,park,41.3823666,2.1388147,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/20589176,Jardins de Can Mantega,park,41.3789929,2.132713,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/21457259,Parc de la Colònia Castells,park,41.3871554,2.1397421,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/21513507,Parc de l'Estació del Nord,park,41.3944388,2.1845712,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/22752955,la Rambla,attraction,41.3808033,2.1737947,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/23112766,Parc de Carles I,park,41.3875602,2.1934404,,,2026-12-22T21:02:04+00:00
+Barcelona,relation/23122566,Parc del Poblenou,park,41.395026,2.2046509,,,2026-12-22T21:02:04+00:00

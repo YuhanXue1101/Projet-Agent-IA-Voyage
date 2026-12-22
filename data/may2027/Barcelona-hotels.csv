@@ -1,0 +1,230 @@
+city,hotel,night,adults,eur_cents,taxes_confirmed,captured_at
+Barcelona,The Central House Barcelona Gracia,2027-05-02,2,8000,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-03,2,10300,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-04,2,6300,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-05,2,6100,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-06,2,10500,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-07,2,7400,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-09,2,9600,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-10,2,5700,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-11,2,10400,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-12,2,6400,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-13,2,21100,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-14,2,7500,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-16,2,11200,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-17,2,9000,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-18,2,9400,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-19,2,9000,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-20,2,9600,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-21,2,14200,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-23,2,9900,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-24,2,9800,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-25,2,9300,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-26,2,9200,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-27,2,9900,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-28,2,6700,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-30,2,10000,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-05-31,2,11800,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-01,2,11500,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-02,2,9800,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-03,2,23700,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-04,2,27600,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-06,2,9500,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-07,2,10400,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-08,2,10400,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-09,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-10,2,10900,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-11,2,12600,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-13,2,8700,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-14,2,9300,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-15,2,10300,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-16,2,9800,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-17,2,18200,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-18,2,20400,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-20,2,17800,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-21,2,10300,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-22,2,10000,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-23,2,11300,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-24,2,14200,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-25,2,34900,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-27,2,13200,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-28,2,10700,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-29,2,10400,False,2026-12-22T21:24:49+00:00
+Barcelona,The Central House Barcelona Gracia,2027-06-30,2,9500,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-01,2,14100,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-02,2,10800,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-03,2,10100,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-04,2,10100,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-05,2,10100,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-06,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-07,2,12000,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-08,2,13100,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-09,2,9200,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-10,2,9600,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-11,2,9800,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-12,2,29700,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-13,2,29500,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-14,2,43900,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-15,2,44800,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-16,2,9400,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-17,2,10100,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-18,2,10000,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-19,2,9600,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-20,2,9800,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-21,2,12400,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-22,2,14500,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-23,2,9400,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-24,2,9600,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-25,2,9500,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-26,2,9700,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-27,2,9500,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-28,2,12600,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-29,2,12900,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-30,2,9900,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-05-31,2,9700,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-01,2,11700,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-02,2,15900,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-03,2,16600,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-04,2,20200,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-05,2,20200,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-06,2,13300,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-07,2,9400,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-08,2,10000,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-09,2,9700,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-10,2,9400,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-11,2,12400,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-12,2,12700,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-13,2,9200,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-14,2,9500,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-15,2,10100,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-16,2,10100,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-17,2,10100,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-18,2,13500,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-19,2,15300,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-20,2,9500,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-21,2,10100,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-22,2,10200,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-23,2,11100,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-24,2,25900,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-25,2,12900,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-26,2,14500,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-27,2,11100,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-28,2,10000,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-29,2,10200,False,2026-12-22T21:24:49+00:00
+Barcelona,Generator Barcelona,2027-06-30,2,9400,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-01,2,14300,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-02,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-03,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-04,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-05,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-06,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-07,2,13400,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-08,2,13400,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-09,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-10,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-11,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-12,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-13,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-16,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-17,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-18,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-19,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-20,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-21,2,13400,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-22,2,13400,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-23,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-24,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-25,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-26,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-27,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-28,2,13400,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-29,2,13400,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-30,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-05-31,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-01,2,14300,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-02,2,14300,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-03,2,17900,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-04,2,17900,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-05,2,17900,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-06,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-07,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-08,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-09,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-10,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-11,2,14300,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-12,2,14300,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-13,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-14,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-15,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-16,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-17,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-18,2,14300,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-19,2,14300,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-20,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-21,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-22,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-23,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-24,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-25,2,14300,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-26,2,14300,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-27,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-28,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-29,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Rooms Nuevo Paris,2027-06-30,2,12500,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-01,2,13600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-02,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-03,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-04,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-05,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-06,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-07,2,12600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-08,2,12600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-09,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-10,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-11,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-12,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-13,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-14,2,13600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-16,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-17,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-18,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-19,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-20,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-21,2,12600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-22,2,12600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-23,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-24,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-25,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-26,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-27,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-28,2,12600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-29,2,12600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-30,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-05-31,2,10600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-01,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-02,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-03,2,16700,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-04,2,15200,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-05,2,15200,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-06,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-07,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-08,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-09,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-10,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-11,2,13600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-12,2,13600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-13,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-14,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-15,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-16,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-17,2,15600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-18,2,15600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-19,2,15600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-20,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-21,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-22,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-23,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-24,2,12000,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-28,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-29,2,11600,False,2026-12-22T21:24:49+00:00
+Barcelona,Spacious double room with balcony,2027-06-30,2,11600,False,2026-12-22T21:24:49+00:00

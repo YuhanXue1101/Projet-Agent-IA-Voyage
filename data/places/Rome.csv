@@ -1,0 +1,430 @@
+city,osm_id,name,category,latitude,longitude,fee,indoor,captured_at
+Rome,node/253874144,Quattro Fontane,attraction,41.9019689,12.4907414,,,2026-12-22T21:01:43+00:00
+Rome,node/259064789,Catacombe di Priscilla,attraction,41.9297262,12.5087652,,,2026-12-22T21:01:43+00:00
+Rome,node/259576441,Fontana dei Libri,attraction,41.8984045,12.4742016,,,2026-12-22T21:01:43+00:00
+Rome,node/259699754,Cannone di Mezzogiorno,attraction,41.8914458,12.4615365,,,2026-12-22T21:01:43+00:00
+Rome,node/364860899,Forum Romanum view,viewpoint,41.8924641,12.4836359,,,2026-12-22T21:01:43+00:00
+Rome,node/365475871,Colle Palatino,attraction,41.8893064,12.4871093,,,2026-12-22T21:01:43+00:00
+Rome,node/393180368,Belvedere Romolo E Remo,viewpoint,41.8856975,12.484964,,,2026-12-22T21:01:43+00:00
+Rome,node/602095458,Museo Storico dei Bersaglieri,museum,41.909267,12.5010785,no,,2026-12-22T21:01:43+00:00
+Rome,node/649529694,Balconata del Pincio,viewpoint,41.9110905,12.4779346,,,2026-12-22T21:01:43+00:00
+Rome,node/653947448,Giardino degli Aranci,viewpoint,41.8854258,12.4799081,,,2026-12-22T21:01:43+00:00
+Rome,node/656532697,Galleria Spada,museum,41.8938866,12.4722011,yes,,2026-12-22T21:01:43+00:00
+Rome,node/656829698,Museo di Roma,museum,41.8972775,12.4727772,yes,,2026-12-22T21:01:43+00:00
+Rome,node/677476578,Museo Nazionale Romano,museum,41.9011978,12.4728382,yes,,2026-12-22T21:01:43+00:00
+Rome,node/706793341,Palazzo Doria Pamphilj,museum,41.8978235,12.4815609,yes,,2026-12-22T21:01:43+00:00
+Rome,node/1001130475,Terrazza del Gianicolo,viewpoint,41.8914773,12.4613885,,,2026-12-22T21:01:43+00:00
+Rome,node/1303845491,Museo Pietro Canonica,museum,41.9151245,12.4862373,no,,2026-12-22T21:01:43+00:00
+Rome,node/1305038875,Terrazza Viale del Belvedere,viewpoint,41.9095677,12.4800568,,,2026-12-22T21:01:43+00:00
+Rome,node/1305071783,Idrocronometro,attraction,41.9117513,12.4807242,,,2026-12-22T21:01:43+00:00
+Rome,node/1387899682,Sacrario delle Bandiere delle Forze Armate,museum,41.8949213,12.4835868,no,,2026-12-22T21:01:43+00:00
+Rome,node/1440405490,Galleria Borghese,museum,41.9141133,12.4921053,yes,,2026-12-22T21:01:43+00:00
+Rome,node/1553116334,F.A.D. room,gallery,41.8932906,12.4773895,,,2026-12-22T21:01:43+00:00
+Rome,node/1649776329,Galleria Colonna,gallery,41.8974483,12.484845,,,2026-12-22T21:01:43+00:00
+Rome,node/1662303156,Museo Universale,museum,41.8987436,12.4865874,yes,,2026-12-22T21:01:43+00:00
+Rome,node/1674754682,Chiostro del Bramante,museum,41.9000215,12.4715028,yes,,2026-12-22T21:01:43+00:00
+Rome,node/1806035237,Explora,museum,41.9150955,12.4746661,yes,,2026-12-22T21:01:43+00:00
+Rome,node/1880658326,Belvedere Niccolò Scatoli,viewpoint,41.8889963,12.4645015,,,2026-12-22T21:01:43+00:00
+Rome,node/1938346422,Museo napoleonico di Roma,museum,41.901781,12.4720387,no,,2026-12-22T21:01:43+00:00
+Rome,node/1987788474,Torre del Tabularium,viewpoint,41.8907204,12.4864967,,,2026-12-22T21:01:43+00:00
+Rome,node/2122709063,Galleria Nazionale d'Arte Antica,museum,41.9033252,12.4898746,yes,,2026-12-22T21:01:43+00:00
+Rome,node/2184077390,Case romane del Celio,museum,41.886408,12.491875,yes,,2026-12-22T21:01:43+00:00
+Rome,node/2244843070,Casa di Goethe,museum,41.9090468,12.4771678,yes,,2026-12-22T21:01:43+00:00
+Rome,node/2296913458,Stadio di Domiziano,museum,41.9002046,12.4725609,yes,,2026-12-22T21:01:43+00:00
+Rome,node/2408805739,Museo Storico della Liberazione,museum,41.8887174,12.5063522,no,,2026-12-22T21:01:43+00:00
+Rome,node/2688549543,Cedro 1,park,41.8804854,12.4810749,,,2026-12-22T21:01:43+00:00
+Rome,node/2688549545,Cedro 2,park,41.8805143,12.4811278,,,2026-12-22T21:01:43+00:00
+Rome,node/2688549554,Magnolia,park,41.8804514,12.4810232,,,2026-12-22T21:01:43+00:00
+Rome,node/3310964447,Museo Hendrik Christian Andersen,museum,41.9141287,12.4727214,yes,,2026-12-22T21:01:43+00:00
+Rome,node/3456447054,Museo Boncompagni Ludovisi per le arti decorative,museum,41.9086748,12.4951494,yes,,2026-12-22T21:01:43+00:00
+Rome,node/3509729600,Bunker di Mussolini,attraction,41.9136677,12.5124146,yes,,2026-12-22T21:01:43+00:00
+Rome,node/3512305861,San Pietro dal Buco della serratura,attraction,41.882927,12.47841,,,2026-12-22T21:01:43+00:00
+Rome,node/3612947728,San Giovanni,museum,41.8853194,12.5099333,no,,2026-12-22T21:01:43+00:00
+Rome,node/3741688499,Mueso delle Forze Alleate Roma,museum,41.9194781,12.5143032,,,2026-12-22T21:01:43+00:00
+Rome,node/3761580107,Giacomo Guidi Arte Contemporanea,museum,41.8985849,12.4675164,no,,2026-12-22T21:01:43+00:00
+Rome,node/4250958790,Mercato di Monti,attraction,41.8947131,12.4927629,,,2026-12-22T21:01:43+00:00
+Rome,node/4258490090,Museo Criminologico,museum,41.8976775,12.4666323,yes,,2026-12-22T21:01:43+00:00
+Rome,node/4292016589,Real Academia de España,museum,41.8889045,12.4666124,no,,2026-12-22T21:01:43+00:00
+Rome,node/4376017562,Museo Nazionale del Palazzo di Venezia,museum,41.8963664,12.4815341,yes,,2026-12-22T21:01:43+00:00
+Rome,node/4423928191,Museo Nazionale degli Strumenti Musicali,museum,41.8883494,12.5169785,yes,,2026-12-22T21:01:43+00:00
+Rome,node/4450594029,Miracle Water,attraction,41.90157,12.4814682,,yes,2026-12-22T21:01:43+00:00
+Rome,node/4464465299,Camere di Sant’Ignazio al Collegio del Gesù,attraction,41.8954968,12.4794988,,,2026-12-22T21:01:43+00:00
+Rome,node/4470099910,Museo Ebraico di Roma,museum,41.8919593,12.4779863,yes,,2026-12-22T21:01:43+00:00
+Rome,node/4473463243,Mostra Leonardo da Vinci,museum,41.8965492,12.4713343,yes,,2026-12-22T21:01:43+00:00
+Rome,node/4616142689,Palazzo Cipolla,museum,41.8995494,12.4809031,no,,2026-12-22T21:01:43+00:00
+Rome,node/4617103889,Fox Gallery,museum,41.8960582,12.4787295,no,,2026-12-22T21:01:43+00:00
+Rome,node/4711620949,Museo Parigino,museum,41.9025331,12.481927,,,2026-12-22T21:01:43+00:00
+Rome,node/4724510884,Bunker di Mussolini,attraction,41.9149559,12.5117834,yes,,2026-12-22T21:01:43+00:00
+Rome,node/4729693089,Museo Da Vinci,museum,41.9112778,12.4762696,yes,,2026-12-22T21:01:43+00:00
+Rome,node/4754734734,Cloaca Máxima,attraction,41.8888344,12.4802374,,,2026-12-22T21:01:43+00:00
+Rome,node/4798279227,Domus Romane di Palazzo Valentini,museum,41.8961,12.4841,€ 12,,2026-12-22T21:01:43+00:00
+Rome,node/4798313727,Isola Tiberina,viewpoint,41.8896365,12.4792342,,,2026-12-22T21:01:43+00:00
+Rome,node/4829505522,Belvedere Dei Salvati,viewpoint,41.8966054,12.4616232,,,2026-12-22T21:01:43+00:00
+Rome,node/4858500722,Passeggiata del gianicolo,viewpoint,41.8966665,12.4616204,,,2026-12-22T21:01:43+00:00
+Rome,node/4891858022,Accademia di Francia a Roma,gallery,41.9082722,12.4827202,yes,,2026-12-22T21:01:43+00:00
+Rome,node/4978038129,Punto panoramico di Ponte Umberto I,viewpoint,41.9023537,12.4714087,,,2026-12-22T21:01:43+00:00
+Rome,node/5044706567,"Casa Museo di Luigi Pirandello, archivio e biblioteca",museum,41.9163001,12.5143588,no,,2026-12-22T21:01:43+00:00
+Rome,node/5070171858,Galleria nazionale d'arte antica di palazzo Corsini,museum,41.8932889,12.4666902,yes,,2026-12-22T21:01:43+00:00
+Rome,node/5107467923,Domus Severiana,attraction,41.8866926,12.4872999,,,2026-12-22T21:01:43+00:00
+Rome,node/5236700644,dolceVita Gallery,gallery,41.8985671,12.4916751,,,2026-12-22T21:01:43+00:00
+Rome,node/5340598393,Esposizione permanente Fausto delle Chiaie,museum,41.9057281,12.4756711,no,,2026-12-22T21:01:43+00:00
+Rome,node/5383085694,Busto di Alessandro Magno,attraction,41.9095191,12.4897797,,,2026-12-22T21:01:43+00:00
+Rome,node/5383183092,Prima Scvola di Arte Edvcatrice,attraction,41.9107576,12.4945376,,,2026-12-22T21:01:43+00:00
+Rome,node/5383183093,"Buco con palla di cannone, battaglia del 1870.",attraction,41.9108699,12.4946301,,,2026-12-22T21:01:43+00:00
+Rome,node/5383183094,Font Ludovisi,attraction,41.9104635,12.4919168,,,2026-12-22T21:01:43+00:00
+Rome,node/5383230110,Sepolcro di Cornelia,attraction,41.9107931,12.496594,,,2026-12-22T21:01:43+00:00
+Rome,node/5383710021,Fontana del Bottino,attraction,41.9069014,12.4828103,,,2026-12-22T21:01:43+00:00
+Rome,node/5446426922,Piazza del Quirinale,viewpoint,41.8993818,12.4862714,,,2026-12-22T21:01:43+00:00
+Rome,node/5645495127,Museo della Memoria Giocosa,museum,41.885196,12.5335882,no,,2026-12-22T21:01:43+00:00
+Rome,node/5645513337,Museo di Patologia del libro,museum,41.8972316,12.491651,no,,2026-12-22T21:01:43+00:00
+Rome,node/5826726788,Gladiator Museum,museum,41.8989305,12.4735024,yes,,2026-12-22T21:01:43+00:00
+Rome,node/5860781285,La testa di San Valentino,attraction,41.8880726,12.4816509,,,2026-12-22T21:01:43+00:00
+Rome,node/5863168289,Gruppo Storico Romano,museum,41.8697023,12.4989706,,,2026-12-22T21:01:43+00:00
+Rome,node/5973826056,Palazzo Merulana - Fondazione Elena e Claudio Cerasi,museum,41.8898859,12.5033302,yes,,2026-12-22T21:01:43+00:00
+Rome,node/5978649686,Colosseo,viewpoint,41.8910113,12.4943495,,,2026-12-22T21:01:43+00:00
+Rome,node/6475574631,Circo Maximo Experience,attraction,41.8843462,12.4885973,,,2026-12-22T21:01:43+00:00
+Rome,node/6484135186,palazzo Capponi Antonelli,attraction,41.8962295,12.4690562,,,2026-12-22T21:01:43+00:00
+Rome,node/6497896682,Museo della Repubblica Romana e della memoria garibaldina,museum,41.8883948,12.4614944,no,,2026-12-22T21:01:43+00:00
+Rome,node/6497917970,Galleria d'Arte Moderna,museum,41.903874,12.4858033,,,2026-12-22T21:01:43+00:00
+Rome,node/6499298187,Museo di Storia della Medicina,museum,41.9048633,12.5141157,no,,2026-12-22T21:01:43+00:00
+Rome,node/6499338101,Museo di Chimica Primo Levi,museum,41.9023349,12.5138592,no,,2026-12-22T21:01:43+00:00
+Rome,node/6499816579,Museo Nazionale di Castel Sant’Angelo,museum,41.90308,12.4661811,yes,,2026-12-22T21:01:43+00:00
+Rome,node/6500631681,Museo Erbario,museum,41.9027658,12.5169621,no,,2026-12-22T21:01:43+00:00
+Rome,node/6500741290,Museo di Fisica,museum,41.901647,12.5157519,no,,2026-12-22T21:01:43+00:00
+Rome,node/6563065029,Museo dei Frati Cappuccini e Cripta Ossario,museum,41.9047906,12.4885852,yes,,2026-12-22T21:01:43+00:00
+Rome,node/6802315285,Lorcan O'Neill Gallery,gallery,41.8935364,12.4730019,,,2026-12-22T21:01:43+00:00
+Rome,node/6863923285,Muzeo nazionale delle paste alimentari,museum,41.9184727,12.4728583,,,2026-12-22T21:01:43+00:00
+Rome,node/7012887885,Accademia di San Luca,museum,41.9016166,12.4836806,no,,2026-12-22T21:01:43+00:00
+Rome,node/7114360986,Museo Leonardo da Vinci,museum,41.9021023,12.4615757,yes,,2026-12-22T21:01:43+00:00
+Rome,node/8127208820,Villa Strohl Fern,park,41.9144584,12.4782755,,,2026-12-22T21:01:43+00:00
+Rome,node/8554558031,Museo Ninfeo di Piazza Vittorio (Horti Lamiani),museum,41.8933609,12.5055419,yes,,2026-12-22T21:01:43+00:00
+Rome,node/8626139091,Fontana della Botte,attraction,41.8886452,12.4710262,,no,2026-12-22T21:01:43+00:00
+Rome,node/8695734985,Scatola Archeologica,museum,41.8808258,12.4836327,yes,,2026-12-22T21:01:43+00:00
+Rome,node/9051635779,Antonio Gramsci,attraction,41.8753382,12.4777525,,,2026-12-22T21:01:43+00:00
+Rome,node/9329571853,Musja,gallery,41.8951559,12.4742642,,,2026-12-22T21:01:43+00:00
+Rome,node/9362375698,Percy Bysshe Shelley,attraction,41.8759809,12.4798899,,,2026-12-22T21:01:43+00:00
+Rome,node/9362375703,John Keats,attraction,41.877061,12.480411,,,2026-12-22T21:01:43+00:00
+Rome,node/9366038161,Museo Storico dei Vigili del Fuoco,museum,41.8781554,12.4792431,no,,2026-12-22T21:01:43+00:00
+Rome,node/9563207249,Museo della Cucina e Biblioteca,museum,41.8875648,12.4846241,no,,2026-12-22T21:01:43+00:00
+Rome,node/9676942017,Arco dei Banchi,attraction,41.9004363,12.46618,,,2026-12-22T21:01:43+00:00
+Rome,node/9738039522,Vespa Museum,museum,41.8934971,12.489145,no,,2026-12-22T21:01:43+00:00
+Rome,node/9826250159,Museo dell'Arte Salvata,museum,41.9037865,12.4959856,yes,,2026-12-22T21:01:43+00:00
+Rome,node/9878457664,Museo Vite di IMI,museum,41.8890365,12.5014609,no,,2026-12-22T21:01:43+00:00
+Rome,node/10074889581,Museo di scultura antica Giovanni Barracco,museum,41.8967967,12.4725923,no,,2026-12-22T21:01:43+00:00
+Rome,node/10082731670,Terrazza Caffarelli,viewpoint,41.8925647,12.481502,,,2026-12-22T21:01:43+00:00
+Rome,node/10082765531,Sala Del Carroccio,attraction,41.8932118,12.4836845,,,2026-12-22T21:01:43+00:00
+Rome,node/10128006356,ALEFBET - the hebrew letters art gallery,gallery,41.893352,12.4773192,,,2026-12-22T21:01:43+00:00
+Rome,node/10162305305,Bosco di viale Aurelio Saffi,viewpoint,41.882079,12.4661091,,,2026-12-22T21:01:43+00:00
+Rome,node/10178773155,Museo delle illusioni,museum,41.896228,12.49974,yes,,2026-12-22T21:01:43+00:00
+Rome,node/10215257717,Palazzo Bonaparte,museum,41.8968863,12.4818585,yes,,2026-12-22T21:01:43+00:00
+Rome,node/10288559994,WeGil,gallery,41.8846619,12.4720736,,,2026-12-22T21:01:43+00:00
+Rome,node/10567217338,Richard Saltoun,gallery,41.9085647,12.4796626,,,2026-12-22T21:01:43+00:00
+Rome,node/10778420069,Terrazza Caffarelli,viewpoint,41.8923338,12.4822424,,,2026-12-22T21:01:43+00:00
+Rome,node/10921413962,GAMM - Museo del Videogioco,museum,41.9019657,12.4969308,yes,,2026-12-22T21:01:43+00:00
+Rome,node/11033864774,Roberto Di Costanzo,gallery,41.8981,12.4665156,,,2026-12-22T21:01:43+00:00
+Rome,node/11204178544,Museo Storico Liberiano,museum,41.8977009,12.4988421,,,2026-12-22T21:01:43+00:00
+Rome,node/11204178550,Museo del Tesoro Lateranense,museum,41.8859923,12.5049438,yes,,2026-12-22T21:01:43+00:00
+Rome,node/11206128006,Museo-Atelier Canova-Tadolini,museum,41.907765,12.47957,,,2026-12-22T21:01:43+00:00
+Rome,node/11208757794,Hans von Marées,attraction,41.8758121,12.4783324,,,2026-12-22T21:01:43+00:00
+Rome,node/11233802634,Spazio Treccani Arte,gallery,41.8946455,12.4775492,,,2026-12-22T21:01:43+00:00
+Rome,node/11234142608,Museo Civico di Zoologia,museum,41.9194205,12.488288,yes,,2026-12-22T21:01:43+00:00
+Rome,node/11267550356,Locomotiva FS 740.436,attraction,41.897858,12.5397918,,,2026-12-22T21:01:43+00:00
+Rome,node/11359857923,Ninfeo della Pioggia,attraction,41.8905969,12.4874046,,,2026-12-22T21:01:43+00:00
+Rome,node/11509026537,Museo della Forma Urbis,museum,41.8866685,12.4908611,yes,,2026-12-22T21:01:43+00:00
+Rome,node/11559152851,MAM - Media Art Museum,museum,41.9111934,12.4951356,,,2026-12-22T21:01:43+00:00
+Rome,node/12009401566,Gagosian,gallery,41.9033963,12.4856484,,,2026-12-22T21:01:43+00:00
+Rome,node/12011747454,Veneziani Arte Srl,gallery,41.9050191,12.4851194,,,2026-12-22T21:01:43+00:00
+Rome,node/12020531704,FUTURISM & CO Art Gallery,gallery,41.9059817,12.4810382,,,2026-12-22T21:01:43+00:00
+Rome,node/12052719807,Stadio di Domiziano,museum,41.8999893,12.4726756,,,2026-12-22T21:01:43+00:00
+Rome,node/12376449856,Museo del Corso,museum,41.8998394,12.4815471,no,,2026-12-22T21:01:43+00:00
+Rome,node/12484449287,Aula Gotica,attraction,41.8884013,12.4985606,,,2026-12-22T21:01:43+00:00
+Rome,node/12504263090,Stanze di Santa Brigida,museum,41.8953222,12.4708739,,,2026-12-22T21:01:43+00:00
+Rome,node/12598119015,Galleria Vittoria,gallery,41.9092422,12.4787826,,,2026-12-22T21:01:43+00:00
+Rome,node/12598119016,Monogramma,gallery,41.9091749,12.478858,,,2026-12-22T21:01:43+00:00
+Rome,node/12707172364,Museo Nazionale Romano di Palazzo Massimo,museum,41.9014398,12.4984539,yes,,2026-12-22T21:01:43+00:00
+Rome,node/12874938906,Exibart,gallery,41.8839173,12.5339707,,,2026-12-22T21:01:43+00:00
+Rome,node/13028360534,ACEA Heritage,museum,41.8749809,12.4836883,,,2026-12-22T21:01:43+00:00
+Rome,node/13094031501,Stadio Palatino,viewpoint,41.8882176,12.4882615,,,2026-12-22T21:01:43+00:00
+Rome,node/13116299992,Casa dei Cesaroni,attraction,41.8849555,12.5307993,,,2026-12-22T21:01:43+00:00
+Rome,node/13147707370,Museo della Scuola Romana,museum,41.9148361,12.5112865,yes,,2026-12-22T21:01:43+00:00
+Rome,node/13256178943,Museo Missionario di Propaganda Fide,museum,41.9041682,12.4833858,,,2026-12-22T21:01:43+00:00
+Rome,node/13256187380,Presepio monumemtale napoletano del '700,museum,41.8922983,12.4873775,no,,2026-12-22T21:01:43+00:00
+Rome,node/13264779030,Museo delle Mura,museum,41.8735333,12.5016481,no,,2026-12-22T21:01:43+00:00
+Rome,node/13296452566,Museo della Basilica,museum,41.8879923,12.5158833,,,2026-12-22T21:01:43+00:00
+Rome,node/13397444401,Mancini - Vicollo Della Campana,gallery,41.9024612,12.4746943,,,2026-12-22T21:01:43+00:00
+Rome,node/13397449001,Mancini - Vicollo Della Campana,gallery,41.9024612,12.4746943,,,2026-12-22T21:01:43+00:00
+Rome,node/13440418491,Istituto Svizzero,gallery,41.9063729,12.4876342,,,2026-12-22T21:01:43+00:00
+Rome,node/13460785710,Museo Nazionale Etrusco di Villa Giulia,museum,41.9182343,12.4780955,,,2026-12-22T21:01:43+00:00
+Rome,node/13479680016,Museo Nazionale Romano - Terme di Diocleziano,museum,41.9036482,12.4987226,yes,,2026-12-22T21:01:43+00:00
+Rome,node/13479683559,Musiba - Museo di Scienze Naturali dei bambini,museum,41.9113732,12.5220722,,,2026-12-22T21:01:43+00:00
+Rome,node/14203140727,Kurt Cobain's photo spot,attraction,41.919755,12.4927247,,,2026-12-22T21:01:43+00:00
+Rome,node/14315988139,Casa Pertini Voltolina,museum,41.9011239,12.4836851,,,2026-12-22T21:01:43+00:00
+Rome,node/14315988141,Istituto centrale per la grafica,museum,41.9011184,12.4829824,,,2026-12-22T21:01:43+00:00
+Rome,node/14321499415,Galleria Il Sole,gallery,41.9117511,12.5045147,no,,2026-12-22T21:01:43+00:00
+Rome,node/14337982441,Mostra di Mattoncini LEGO®,museum,41.8950921,12.4800551,yes,,2026-12-22T21:01:43+00:00
+Rome,node/14405774016,Terrazza del Gianicolo,viewpoint,41.8910486,12.4614215,,,2026-12-22T21:01:43+00:00
+Rome,way/4247138,Piazza Navona,attraction,41.8989256,12.4730991,,,2026-12-22T21:01:43+00:00
+Rome,way/8035487,Castel Sant’Angelo,attraction,41.9030762,12.4663312,yes,,2026-12-22T21:01:43+00:00
+Rome,way/22885991,Parco di Traiano,park,41.8934978,12.4991389,,,2026-12-22T21:01:43+00:00
+Rome,way/23036936,Villa Mercede,park,41.8990392,12.5137667,,,2026-12-22T21:01:43+00:00
+Rome,way/23055100,Piazza del Campidoglio,attraction,41.8932288,12.4829654,,,2026-12-22T21:01:43+00:00
+Rome,way/23353065,Giardino Famiglia di Consiglio,park,41.8802481,12.4752092,,,2026-12-22T21:01:43+00:00
+Rome,way/23442671,Villa Medici,attraction,41.9082741,12.4826743,,,2026-12-22T21:01:43+00:00
+Rome,way/23502330,Giardino Carlo Aymonino,park,41.8978748,12.5026453,,,2026-12-22T21:01:43+00:00
+Rome,way/23557031,Giardino Generale Raffaele Cadorna,park,41.8761385,12.4825616,,,2026-12-22T21:01:43+00:00
+Rome,way/23569939,Giardino Mary ed Hasib Begum,park,41.8920234,12.5039969,,,2026-12-22T21:01:43+00:00
+Rome,way/23583688,Villa Ada,park,41.9320057,12.501808,,,2026-12-22T21:01:43+00:00
+Rome,way/23585050,Villa Albani,park,41.9151628,12.5000578,,,2026-12-22T21:01:43+00:00
+Rome,way/23590989,Arco di Costantino,attraction,41.8897623,12.4906668,,,2026-12-22T21:01:43+00:00
+Rome,way/23840659,Sant'Ignazio di Loyola a Campo Marzio,attraction,41.8988027,12.4797833,,,2026-12-22T21:01:43+00:00
+Rome,way/23913953,Arco di Tito,attraction,41.8906722,12.4885842,,,2026-12-22T21:01:43+00:00
+Rome,way/23914784,Villa Leopardi,park,41.9262987,12.521854,,,2026-12-22T21:01:43+00:00
+Rome,way/23921314,Villa Blanc,park,41.9232377,12.5221551,,,2026-12-22T21:01:43+00:00
+Rome,way/23944513,Parco Virgiliano,park,41.9255513,12.5108698,,,2026-12-22T21:01:43+00:00
+Rome,way/23952685,Villa Torlonia,park,41.9137917,12.512091,,,2026-12-22T21:01:43+00:00
+Rome,way/23952980,Giardino Giuseppe De Meo,park,41.9129543,12.5159195,,,2026-12-22T21:01:43+00:00
+Rome,way/23955329,Largo di Torre Argentina,attraction,41.8953968,12.4768864,yes,,2026-12-22T21:01:43+00:00
+Rome,way/24038917,Piazza dei Siculi,park,41.8989715,12.5110904,,,2026-12-22T21:01:43+00:00
+Rome,way/24045435,Giardino Giuseppe Mazzullo,park,41.9233693,12.5070407,,,2026-12-22T21:01:43+00:00
+Rome,way/24045469,Centro Medicina Nucleare Italiano Villa Bianca,park,41.925292,12.5123243,,,2026-12-22T21:01:43+00:00
+Rome,way/24164087,Villa Giorgina,park,41.9160867,12.4959676,,,2026-12-22T21:01:43+00:00
+Rome,way/24189153,Giardino Ettore Troilo,park,41.9096766,12.4707906,,,2026-12-22T21:01:43+00:00
+Rome,way/24189189,Giardino Luigi Bigiarelli,park,41.9091248,12.471266,,,2026-12-22T21:01:43+00:00
+Rome,way/24576042,Giardini di Viale Carlo Felice,park,41.8868709,12.5120382,,,2026-12-22T21:01:43+00:00
+Rome,way/25400176,Basilica di Santa Maria sopra Minerva,attraction,41.8979917,12.4783662,,,2026-12-22T21:01:43+00:00
+Rome,way/25625603,Basilica di Sant'Andrea della Valle,attraction,41.8960034,12.4743329,,,2026-12-22T21:01:43+00:00
+Rome,way/27030110,Chiesa di San Giovanni a Porta Latina,attraction,41.8772316,12.5019677,,,2026-12-22T21:01:43+00:00
+Rome,way/27350575,Foro Boario,park,41.8888528,12.4808938,,,2026-12-22T21:01:43+00:00
+Rome,way/27591680,Giardini di Via Sannio,park,41.8849931,12.507922,,,2026-12-22T21:01:43+00:00
+Rome,way/29181216,Chiesa Nuova,attraction,41.8984771,12.4691976,,,2026-12-22T21:01:43+00:00
+Rome,way/30311878,Parco Dario Rubinaccio,theme_park,41.9215868,12.5226353,,,2026-12-22T21:01:43+00:00
+Rome,way/35306502,Mausoleo di Costanza,attraction,41.9226092,12.5173727,,,2026-12-22T21:01:43+00:00
+Rome,way/35884332,Villa Sciarra,park,41.8837228,12.4638373,,,2026-12-22T21:01:43+00:00
+Rome,way/38438950,Giardino Zerai Deres,park,41.9020306,12.4975141,,,2026-12-22T21:01:43+00:00
+Rome,way/38916516,Giardino delle Belle Arti,park,41.9196994,12.4729542,,,2026-12-22T21:01:43+00:00
+Rome,way/39041416,Villa Osio,park,41.8729116,12.4940756,,,2026-12-22T21:01:43+00:00
+Rome,way/39199373,Piazza Ragusa,park,41.8813952,12.5228395,,,2026-12-22T21:01:43+00:00
+Rome,way/44132631,Battistero Lateranense,attraction,41.8861484,12.5042916,,,2026-12-22T21:01:43+00:00
+Rome,way/44448525,Basilica di Santa Prassede,attraction,41.8962403,12.4986933,,,2026-12-22T21:01:43+00:00
+Rome,way/51368975,Basilica di Santa Maria in Trastevere,attraction,41.8894264,12.4694941,,,2026-12-22T21:01:43+00:00
+Rome,way/51930840,Palazzo delle Esposizioni,museum,41.8995666,12.4900931,yes,,2026-12-22T21:01:43+00:00
+Rome,way/52134171,Basilica di Santa Balbina,attraction,41.8805378,12.4896712,,,2026-12-22T21:01:43+00:00
+Rome,way/52332687,Fontana dei Quattro Fiumi,attraction,41.8989536,12.4730849,,,2026-12-22T21:01:43+00:00
+Rome,way/52333460,Chiesa di Sant'Agnese in Agone,attraction,41.898736,12.4725813,,,2026-12-22T21:01:43+00:00
+Rome,way/52924046,Arco di Giano,attraction,41.889353,12.4827682,,,2026-12-22T21:01:43+00:00
+Rome,way/53791987,Basilica di San Saba,attraction,41.8786035,12.4855267,,,2026-12-22T21:01:43+00:00
+Rome,way/54044477,Chiesa di Trinità dei Monti,attraction,41.9062785,12.4837117,,,2026-12-22T21:01:43+00:00
+Rome,way/59276415,Giardino Fernando Masone,park,41.8818356,12.5141072,,,2026-12-22T21:01:43+00:00
+Rome,way/60616315,Chiesa di Santa Maria in Via,attraction,41.9016728,12.4815959,,,2026-12-22T21:01:43+00:00
+Rome,way/67115328,Chiesa di San Pietro in Montorio,attraction,41.8885642,12.4664134,,,2026-12-22T21:01:43+00:00
+Rome,way/86217821,Teatro di Marcello,attraction,41.8919515,12.4796761,,,2026-12-22T21:01:43+00:00
+Rome,way/86249135,Villa Farnesina,attraction,41.8936384,12.4673276,,,2026-12-22T21:01:43+00:00
+Rome,way/86250354,Basilica di Santa Cecilia in Trastevere,attraction,41.8875608,12.4758567,,,2026-12-22T21:01:43+00:00
+Rome,way/95928168,Piazza Albania,park,41.8798453,12.4829012,,,2026-12-22T21:01:43+00:00
+Rome,way/97834049,Giardino Willy Duarte Monteiro,park,41.8957878,12.5072059,,,2026-12-22T21:01:43+00:00
+Rome,way/99684205,Parco di Villa Fiorelli,park,41.8847835,12.5231101,,,2026-12-22T21:01:43+00:00
+Rome,way/100096386,Parco Yitzhak Rabin,park,41.9247035,12.4991918,,,2026-12-22T21:01:43+00:00
+Rome,way/103363773,Obelisco Flaminio,attraction,41.9107077,12.4763431,,,2026-12-22T21:01:43+00:00
+Rome,way/103879901,Macri - Museo Ambiente e Crimine,museum,41.9173074,12.4864697,,,2026-12-22T21:01:43+00:00
+Rome,way/107045002,Parco Lineare delle Mura,park,41.8804951,12.4999092,,,2026-12-22T21:01:43+00:00
+Rome,way/111669472,Templi dell'Area Sacra di Sant'Omobono,attraction,41.8906432,12.4812847,,,2026-12-22T21:01:43+00:00
+Rome,way/111670573,Case medievali e romane a Piazza di Monte Savello,attraction,41.8911411,12.4793583,,,2026-12-22T21:01:43+00:00
+Rome,way/111671157,Foro Olitorio,attraction,41.8912463,12.4799849,,,2026-12-22T21:01:43+00:00
+Rome,way/112796242,Basilica di Santa Pudenziana al Viminale,attraction,41.8984577,12.4954286,,,2026-12-22T21:01:43+00:00
+Rome,way/112973881,Casino Ludovisi,attraction,41.9072489,12.4873062,,,2026-12-22T21:01:43+00:00
+Rome,way/113038199,Parco Adriano,park,41.90394,12.4663619,,,2026-12-22T21:01:43+00:00
+Rome,way/113704775,Arco Coppedé,attraction,41.9186111,12.5014163,,,2026-12-22T21:01:43+00:00
+Rome,way/114669888,Chiesa di Sant'Onofrio al Gianicolo,attraction,41.8972541,12.4612259,,,2026-12-22T21:01:43+00:00
+Rome,way/115701291,Giardino Sigmund Freud,park,41.924495,12.4962183,,,2026-12-22T21:01:43+00:00
+Rome,way/115701292,Giardino Edoardo Weiss,park,41.923715,12.49725,,,2026-12-22T21:01:43+00:00
+Rome,way/120880022,Giardino Piero Piccioni,park,41.8841862,12.481897,,,2026-12-22T21:01:43+00:00
+Rome,way/120955577,Parco di San Gregorio al Celio,park,41.8843312,12.4912392,,,2026-12-22T21:01:43+00:00
+Rome,way/121298425,Parco del 628,park,41.8722832,12.5201315,,,2026-12-22T21:01:43+00:00
+Rome,way/122598070,Quartiere Coppedè,attraction,41.9184105,12.5030287,,,2026-12-22T21:01:43+00:00
+Rome,way/123530465,Area archeologica del Teatro di Marcello,attraction,41.8919883,12.4793383,,,2026-12-22T21:01:43+00:00
+Rome,way/123530471,Portico d'Ottavia,attraction,41.8925232,12.4785706,,,2026-12-22T21:01:43+00:00
+Rome,way/123817448,Belvedere Tarpeo,park,41.8914755,12.4818829,,,2026-12-22T21:01:43+00:00
+Rome,way/123817452,Esedra di Marco Aurelio,attraction,41.8926593,12.4822712,yes,,2026-12-22T21:01:43+00:00
+Rome,way/123817454,Palazzo Caffarelli,attraction,41.892595,12.4818901,,,2026-12-22T21:01:43+00:00
+Rome,way/123817455,Palazzo dei Conservatori,attraction,41.8929561,12.4826534,,,2026-12-22T21:01:43+00:00
+Rome,way/123817484,Palazzo Clementino,attraction,41.8929541,12.4823108,,,2026-12-22T21:01:43+00:00
+Rome,way/123817514,Terrazza panoramica,attraction,41.8923737,12.4819033,,,2026-12-22T21:01:43+00:00
+Rome,way/125226020,Insula dell'Ara Coeli,attraction,41.8941188,12.482253,,,2026-12-22T21:01:43+00:00
+Rome,way/125241566,Crypta Balbi,attraction,41.8944337,12.4790132,,,2026-12-22T21:01:43+00:00
+Rome,way/125241600,Museo Nazionale Romano - Crypta Balbi,museum,41.8946448,12.4784628,,,2026-12-22T21:01:43+00:00
+Rome,way/125566969,Tempio D,attraction,41.8949284,12.4767724,,,2026-12-22T21:01:43+00:00
+Rome,way/127942179,Oratorio del Gonfalone,attraction,41.8973919,12.4663403,,,2026-12-22T21:01:43+00:00
+Rome,way/128740194,Sant'Ivo alla Sapienza,attraction,41.8981871,12.4748502,,,2026-12-22T21:01:43+00:00
+Rome,way/130920782,Tempio di Adriano,attraction,41.8997377,12.4794281,,,2026-12-22T21:01:43+00:00
+Rome,way/131235448,Istituto Centrale per la Grafica,museum,41.90148,12.4833638,,,2026-12-22T21:01:43+00:00
+Rome,way/131451564,Basilica Iulia,attraction,41.8919543,12.4847813,,,2026-12-22T21:01:43+00:00
+Rome,way/131564482,Basilica di Santa Maria Maggiore,attraction,41.8976084,12.4984576,,,2026-12-22T21:01:43+00:00
+Rome,way/131876951,Parchetto Marcello Mastroianni,park,41.8838928,12.5131819,,,2026-12-22T21:01:43+00:00
+Rome,way/132581385,Casa di Augusto,museum,41.88857,12.4853322,,,2026-12-22T21:01:43+00:00
+Rome,way/134399943,Ponte Sant'Angelo,attraction,41.9018932,12.4664274,,,2026-12-22T21:01:43+00:00
+Rome,way/134400816,Scalinata della Trinità dei Monti,attraction,41.9060652,12.4828116,,,2026-12-22T21:01:43+00:00
+Rome,way/134473629,Parco di Porta Capena,park,41.8826881,12.4925452,,,2026-12-22T21:01:43+00:00
+Rome,way/140186882,Palazzo Venezia,attraction,41.8960555,12.4811812,,,2026-12-22T21:01:43+00:00
+Rome,way/140264232,Museo Internazionale del Presepio,museum,41.8937443,12.4877673,no,,2026-12-22T21:01:43+00:00
+Rome,way/146743812,Parco Joyce Lussu,park,41.8774635,12.4798318,,,2026-12-22T21:01:43+00:00
+Rome,way/157894077,Villa Le Pietre,park,41.9267888,12.5186191,,,2026-12-22T21:01:43+00:00
+Rome,way/157894079,Villa Nomentana,park,41.9254949,12.5190819,,,2026-12-22T21:01:43+00:00
+Rome,way/157957186,Giardini Pezzana,park,41.931014,12.4943142,,,2026-12-22T21:01:43+00:00
+Rome,way/157958888,Scuola di perfezionamento per le forze di Polizia,park,41.9296841,12.510149,,,2026-12-22T21:01:43+00:00
+Rome,way/190239965,Parco Egerio,park,41.8795669,12.4992316,,,2026-12-22T21:01:43+00:00
+Rome,way/190239979,Parco di Villa Balestra,park,41.921211,12.4738408,,,2026-12-22T21:01:43+00:00
+Rome,way/190239980,Parco di Villa Grazioli,park,41.9233722,12.498456,,,2026-12-22T21:01:43+00:00
+Rome,way/190242368,Parco Sante De Sanctis,park,41.8975046,12.5206312,,,2026-12-22T21:01:43+00:00
+Rome,way/190389788,La Casina delle Civette,museum,41.9143087,12.5129651,yes,,2026-12-22T21:01:43+00:00
+Rome,way/190668132,Giardino Antonio Pisino,park,41.8722826,12.4824329,,,2026-12-22T21:01:43+00:00
+Rome,way/190994645,Parco Testaccio,park,41.8758793,12.4751647,,,2026-12-22T21:01:43+00:00
+Rome,way/197512943,Largo Giorgio Roberti,park,41.8839756,12.470082,,,2026-12-22T21:01:43+00:00
+Rome,way/200347639,Scala Santa,attraction,41.8871739,12.506877,,,2026-12-22T21:01:43+00:00
+Rome,way/201291264,Ara Pacis Augustae,attraction,41.9061511,12.4755017,,,2026-12-22T21:01:43+00:00
+Rome,way/201293294,Museo dell'Ara Pacis,museum,41.9061042,12.475474,yes,,2026-12-22T21:01:43+00:00
+Rome,way/201374573,San Carlo alle Quattro Fontane,attraction,41.9017857,12.4907733,,,2026-12-22T21:01:43+00:00
+Rome,way/201374576,Chiostro del Borromini,attraction,41.9016958,12.4906932,,,2026-12-22T21:01:43+00:00
+Rome,way/201482365,Basilica di Santa Maria degli Angeli e dei Martiri,attraction,41.9034429,12.4973373,,,2026-12-22T21:01:43+00:00
+Rome,way/201506665,Giardini del Quirinale,park,41.9012387,12.4879526,,,2026-12-22T21:01:43+00:00
+Rome,way/201568922,Terme di Diocleziano,attraction,41.9036818,12.4979766,,,2026-12-22T21:01:43+00:00
+Rome,way/201592884,Giardini di Palazzo Barberini,park,41.9031183,12.4904069,,,2026-12-22T21:01:43+00:00
+Rome,way/201636939,Museo storico della fisica Enrico Fermi,museum,41.8978883,12.4938902,,,2026-12-22T21:01:43+00:00
+Rome,way/201882369,Basilica di San Pietro in Vincoli,attraction,41.8938552,12.4931626,,,2026-12-22T21:01:43+00:00
+Rome,way/202067930,Palazzetto Zuccari,attraction,41.9055944,12.4840226,,,2026-12-22T21:01:43+00:00
+Rome,way/202110420,Keats-Shelley Memorial House,museum,41.9057482,12.482583,yes,,2026-12-22T21:01:43+00:00
+Rome,way/202339987,Basilica di Sant'Andrea delle Fratte,attraction,41.9036404,12.4838527,,,2026-12-22T21:01:43+00:00
+Rome,way/202580555,Giardini Emiciclo di Nettuno,park,41.9106953,12.4751731,,,2026-12-22T21:01:43+00:00
+Rome,way/202581027,Giardini Emiciclo di Nettuno,park,41.9101769,12.4755123,,,2026-12-22T21:01:43+00:00
+Rome,way/202975632,Parco di San Alessio,park,41.8831524,12.4780324,,,2026-12-22T21:01:43+00:00
+Rome,way/203295310,Museo di Roma in Trastevere,museum,41.889855,12.468758,,,2026-12-22T21:01:43+00:00
+Rome,way/203875169,Fontana Dell'Acqua Paola,attraction,41.8888192,12.4642423,,,2026-12-22T21:01:43+00:00
+Rome,way/204422195,Fontana degli undici zampilli,attraction,41.8915667,12.4628156,,,2026-12-22T21:01:43+00:00
+Rome,way/204936887,Tempietto di S. Pietro in Montorio,attraction,41.8887378,12.4663934,,,2026-12-22T21:01:43+00:00
+Rome,way/205704488,Basilica di Sant'Agnese fuori le mura,attraction,41.9229281,12.5188799,,,2026-12-22T21:01:43+00:00
+Rome,way/217543434,Giardini del Celio,park,41.8865229,12.4952807,,,2026-12-22T21:01:43+00:00
+Rome,way/223176758,Parco Ottoboni,park,41.9059259,12.5416347,,,2026-12-22T21:01:43+00:00
+Rome,way/223179685,Parco di Via Statilia,park,41.8905103,12.5127683,,,2026-12-22T21:01:43+00:00
+Rome,way/234150474,Museo Storico dell'Arma dei Carabinieri,museum,41.9062628,12.4591299,no,,2026-12-22T21:01:43+00:00
+Rome,way/251331418,Tempio di Portuno,attraction,41.8892481,12.4809078,,,2026-12-22T21:01:43+00:00
+Rome,way/251342364,Tempio di Ercole Vincitore,attraction,41.8887407,12.4807681,,,2026-12-22T21:01:43+00:00
+Rome,way/261041458,Museo storico dei granatieri di Sardegna,museum,41.8889289,12.5157281,,,2026-12-22T21:01:43+00:00
+Rome,way/284851267,Palazzo Rospigliosi-Pallavicini,attraction,41.8982442,12.4875299,,,2026-12-22T21:01:43+00:00
+Rome,way/297155397,Serra Moresca,attraction,41.9131496,12.5139594,yes,,2026-12-22T21:01:43+00:00
+Rome,way/302521404,Villa Armonia,park,41.9146368,12.5169834,,,2026-12-22T21:01:43+00:00
+Rome,way/320323915,Giardino Angelo Galafati,park,41.8881814,12.5289776,no,,2026-12-22T21:01:43+00:00
+Rome,way/353624785,Giardino Vittime dell'Eccidio di Porzus,park,41.8761177,12.4897266,,,2026-12-22T21:01:43+00:00
+Rome,way/355273383,Parco di Piazzale Metronio,park,41.8823714,12.499678,,,2026-12-22T21:01:43+00:00
+Rome,way/360063314,Villa Elia,park,41.9260531,12.4780118,,,2026-12-22T21:01:43+00:00
+Rome,way/361962222,Casino nobile di Villa Leopardi,attraction,41.9260993,12.5225678,,,2026-12-22T21:01:43+00:00
+Rome,way/374820244,Giardino Mario Zicchieri,park,41.8879871,12.535098,,,2026-12-22T21:01:43+00:00
+Rome,way/375973943,Parco dei Padri Passionisti,park,41.8872137,12.493441,,,2026-12-22T21:01:43+00:00
+Rome,way/381850858,Sepolcro di Largo Talamo,attraction,41.8946983,12.5169139,,,2026-12-22T21:01:43+00:00
+Rome,way/382363018,Basilica Sotterranea di Porta Maggiore,attraction,41.8917818,12.5164579,,,2026-12-22T21:01:43+00:00
+Rome,way/422234012,Parco via delle Cave di Pietralata,park,41.9107875,12.5393834,,,2026-12-22T21:01:43+00:00
+Rome,way/432946457,Piramide di Caio Cestio,attraction,41.8764486,12.480854,,,2026-12-22T21:01:43+00:00
+Rome,way/437298430,Parco Ex-Snia,park,41.8952926,12.5397658,,,2026-12-22T21:01:43+00:00
+Rome,way/474053478,Monumento al Bersagliere,attraction,41.9095808,12.5017143,,,2026-12-22T21:01:43+00:00
+Rome,way/558274833,Sepolcro del Giovinetto Quinto Sulpicio Massimo,attraction,41.9105707,12.4984463,,,2026-12-22T21:01:43+00:00
+Rome,way/583506757,Passeggiata del Gianicolo,park,41.8902503,12.4616961,,,2026-12-22T21:01:43+00:00
+Rome,way/585501757,Piazza Mincio,attraction,41.918706,12.5023775,,,2026-12-22T21:01:43+00:00
+Rome,way/634760438,Fontana del porto di Ripetta,park,41.9046143,12.4751442,,,2026-12-22T21:01:43+00:00
+Rome,way/679351420,Museo dell’Arte Classica - Gipsoteca,museum,41.9024056,12.5157464,no,room,2026-12-22T21:01:43+00:00
+Rome,way/679352936,Museo delle Antichità Etrusche e Italiche,museum,41.9025216,12.5160765,no,room,2026-12-22T21:01:43+00:00
+Rome,way/679352941,Museum of Origins,museum,41.9022618,12.5161271,no,room,2026-12-22T21:01:43+00:00
+Rome,way/751046001,Giardino Domenico Pertica,park,41.877472,12.4749583,,,2026-12-22T21:01:43+00:00
+Rome,way/816539277,Parchetto Pasquale Adinolfi,park,41.9218915,12.5214019,,,2026-12-22T21:01:43+00:00
+Rome,way/829967233,Parco delle Energie,park,41.8939059,12.5370231,,,2026-12-22T21:01:43+00:00
+Rome,way/929942868,Giardino Antonio Manganelli,park,41.9190624,12.4677269,,,2026-12-22T21:01:43+00:00
+Rome,way/998191514,Basilica di Santa Croce in Gerusalemme,attraction,41.8882257,12.5158571,,,2026-12-22T21:01:43+00:00
+Rome,way/1119194320,Giardino Renato Nicolini,park,41.9182648,12.4802176,,,2026-12-22T21:01:43+00:00
+Rome,way/1168238298,Technotown,museum,41.9131998,12.5108398,,,2026-12-22T21:01:43+00:00
+Rome,way/1168238301,Casino Nobile,museum,41.9147955,12.5113213,yes,,2026-12-22T21:01:43+00:00
+Rome,way/1190425802,Giardino Lorenzo Achille Scotto,park,41.8879762,12.4616453,,,2026-12-22T21:01:43+00:00
+Rome,way/1203878913,Giardino Largo Messico,park,41.9226708,12.4975625,,,2026-12-22T21:01:43+00:00
+Rome,way/1270388394,Villa Mirafiori,park,41.9187138,12.5168101,,,2026-12-22T21:01:43+00:00
+Rome,way/1340247038,Giardino Antonio Maccanico,park,41.8863839,12.483016,,,2026-12-22T21:01:43+00:00
+Rome,way/1354411452,Parco Ettore Fieramosca,park,41.8953644,12.5307983,,,2026-12-22T21:01:43+00:00
+Rome,way/1390965274,Acquedotto Vergine,attraction,41.9026109,12.4837108,,,2026-12-22T21:01:43+00:00
+Rome,way/1427242593,Piazza Ragusa,park,41.8813696,12.5232546,,,2026-12-22T21:01:43+00:00
+Rome,way/1443068304,Parco della Rambla di Pietralata,park,41.9122911,12.5393811,,,2026-12-22T21:01:43+00:00
+Rome,way/1454709718,Giardinetto di via Vigna Filonardi,park,41.929767,12.4870701,,,2026-12-22T21:01:43+00:00
+Rome,way/1572261167,Giardino Vittime della Miniera di Marcinelle,park,41.9135191,12.4776238,,,2026-12-22T21:01:43+00:00
+Rome,way/1572261168,Giardino Vittime della Miniera di Arsia,park,41.9137262,12.478807,,,2026-12-22T21:01:43+00:00
+Rome,relation/22289,Palazzo Farnese,attraction,41.8946528,12.4706818,,,2026-12-22T21:01:43+00:00
+Rome,relation/36444,Basilica di San Giovanni in Laterano,attraction,41.8857617,12.5055858,,,2026-12-22T21:01:43+00:00
+Rome,relation/325554,Galleria Alberto Sordi,attraction,41.9010921,12.4809912,,,2026-12-22T21:01:43+00:00
+Rome,relation/326080,Basilica di San Clemente al Laterano,attraction,41.8893219,12.4976195,,,2026-12-22T21:01:43+00:00
+Rome,relation/326130,Oratorio dei Filippini,attraction,41.8986893,12.4689684,,,2026-12-22T21:01:43+00:00
+Rome,relation/413459,Palazzo Pamphilji,attraction,41.8981174,12.4726165,,,2026-12-22T21:01:43+00:00
+Rome,relation/422911,Basilica di San Lorenzo fuori le Mura,attraction,41.9025521,12.5209716,,,2026-12-22T21:01:43+00:00
+Rome,relation/1059297,Ospedale Santo Spirito in Sassia,attraction,41.9010568,12.4623577,,,2026-12-22T21:01:43+00:00
+Rome,relation/1283512,Palazzo Corsini alla Lungara,attraction,41.8931464,12.4666894,,,2026-12-22T21:01:43+00:00
+Rome,relation/1391821,MACRO - Museo d'Arte Contemporanea di Roma,museum,41.9131392,12.5029096,,,2026-12-22T21:01:43+00:00
+Rome,relation/1576101,Basilica di Santo Stefano Rotondo,attraction,41.8846658,12.4967194,,,2026-12-22T21:01:43+00:00
+Rome,relation/1624311,Palazzo Torlonia,attraction,41.9028191,12.4612299,,,2026-12-22T21:01:43+00:00
+Rome,relation/1691910,Palazzo Senatorio,attraction,41.8929342,12.4835941,,,2026-12-22T21:01:43+00:00
+Rome,relation/1707363,Palazzo Doria Pamphilj,attraction,41.8973388,12.4810768,,,2026-12-22T21:01:43+00:00
+Rome,relation/1709797,Palazzo della Cancelleria,attraction,41.8966336,12.4715402,,,2026-12-22T21:01:43+00:00
+Rome,relation/1754380,Foro di Traiano,attraction,41.8951582,12.4851532,,,2026-12-22T21:01:43+00:00
+Rome,relation/1765420,Antiquarium Forense,museum,41.8910776,12.4893205,,,2026-12-22T21:01:43+00:00
+Rome,relation/1825719,Villa Celimontana,park,41.8844857,12.4945908,,,2026-12-22T21:01:43+00:00
+Rome,relation/1834818,Colosseo,attraction,41.8902602,12.4923737,yes,,2026-12-22T21:01:43+00:00
+Rome,relation/1835448,Meta sudans,attraction,41.8900747,12.4906771,,,2026-12-22T21:01:43+00:00
+Rome,relation/1835449,Palatino,attraction,41.8882328,12.486979,,,2026-12-22T21:01:43+00:00
+Rome,relation/1841080,Forum Romanum,attraction,41.8916837,12.4870791,yes,,2026-12-22T21:01:43+00:00
+Rome,relation/1841081,Foro di Cesare,attraction,41.8936887,12.4852983,,,2026-12-22T21:01:43+00:00
+Rome,relation/1841084,Portico medievale,attraction,41.8916509,12.4875677,,,2026-12-22T21:01:43+00:00
+Rome,relation/1849827,Carcere Mamertino,museum,41.8931425,12.484585,,,2026-12-22T21:01:43+00:00
+Rome,relation/1849830,Altare della Patria,attraction,41.8947045,12.4831835,,,2026-12-22T21:01:43+00:00
+Rome,relation/1849831,Museo Centrale del Risorgimento,museum,41.893976,12.4836361,,,2026-12-22T21:01:43+00:00
+Rome,relation/1849855,Giardino del Campidoglio,park,41.8935648,12.4840191,,,2026-12-22T21:01:43+00:00
+Rome,relation/1857985,Museo Palatino,museum,41.8882885,12.4866099,yes,,2026-12-22T21:01:43+00:00
+Rome,relation/1894844,Ludus Magnus,attraction,41.8901133,12.494955,,,2026-12-22T21:01:43+00:00
+Rome,relation/1899638,Foro di Augusto,attraction,41.8942559,12.4866515,,,2026-12-22T21:01:43+00:00
+Rome,relation/1899639,Foro di Nerva,attraction,41.8933007,12.4865881,,,2026-12-22T21:01:43+00:00
+Rome,relation/1900747,Parco Archeologico del Celio,park,41.8877496,12.4918119,no,,2026-12-22T21:01:43+00:00
+Rome,relation/2051623,Basilica Ulpia,attraction,41.8955346,12.4845757,,,2026-12-22T21:01:43+00:00
+Rome,relation/2051624,Casa dei Cavalieri di Rodi,attraction,41.8947696,12.4865427,,,2026-12-22T21:01:43+00:00
+Rome,relation/2051641,Museo dei Fori Imperiali,museum,41.8959566,12.4860137,,,2026-12-22T21:01:43+00:00
+Rome,relation/2054907,Museo delle Cere,museum,41.8970657,12.4835829,,,2026-12-22T21:01:43+00:00
+Rome,relation/2054909,Palazzo Colonna,attraction,41.8978741,12.4840829,,,2026-12-22T21:01:43+00:00
+Rome,relation/2054913,Scuderie del Quirinale,museum,41.8986323,12.4859595,,,2026-12-22T21:01:43+00:00
+Rome,relation/2054914,Villa Colonna,park,41.8979899,12.4855553,,,2026-12-22T21:01:43+00:00
+Rome,relation/2106261,Villa Paganini,attraction,41.9165517,12.5100055,,,2026-12-22T21:01:43+00:00
+Rome,relation/2707110,Palazzo del Quirinale,attraction,41.9006627,12.4876143,,,2026-12-22T21:01:43+00:00
+Rome,relation/2714263,Museo Carlo Bilotti Aranciera di Villa Borghese,museum,41.9133768,12.4833954,,,2026-12-22T21:01:43+00:00
+Rome,relation/2752093,Palazzo Lateranense,attraction,41.886555,12.5057388,,,2026-12-22T21:01:43+00:00
+Rome,relation/2766771,Palazzetto Venezia,attraction,41.8954612,12.4810064,,,2026-12-22T21:01:43+00:00
+Rome,relation/2980622,Galleria Nazionale d'Arte Moderna e Contemporanea,museum,41.9172357,12.4823242,,,2026-12-22T21:01:43+00:00
+Rome,relation/2985896,Villa Borghese,park,41.9128929,12.4846584,,,2026-12-22T21:01:43+00:00
+Rome,relation/2990870,Parco della Caffarella,park,41.8627321,12.5178503,,,2026-12-22T21:01:43+00:00
+Rome,relation/3146649,Parco di San Sebastiano,park,41.8776961,12.4975882,,,2026-12-22T21:01:43+00:00
+Rome,relation/3374342,Pantheon,attraction,41.8986261,12.4768335,yes,,2026-12-22T21:01:43+00:00
+Rome,relation/5278875,Giardino di Villa Wolkonsky,park,41.8889746,12.5103457,,,2026-12-22T21:01:43+00:00
+Rome,relation/5867918,Museo della Via Ostiense,museum,41.8767081,12.4814418,,,2026-12-22T21:01:43+00:00
+Rome,relation/6890532,Via del Corso,attraction,41.9033818,12.4793979,,,2026-12-22T21:01:43+00:00
+Rome,relation/7255967,Giardini Nuccitelli - Persiani,park,41.8887632,12.5317771,,,2026-12-22T21:01:43+00:00
+Rome,relation/7937750,Giardino Alessandro Malaspina,park,41.8699589,12.4925767,,,2026-12-22T21:01:43+00:00
+Rome,relation/8302766,Parco del Torrione,park,41.8922,12.5291764,,,2026-12-22T21:01:43+00:00
+Rome,relation/8437973,Basilica di Santa Sabina all'Aventino,attraction,41.8845057,12.4797363,,,2026-12-22T21:01:43+00:00
+Rome,relation/9909127,Musei Capitolini,museum,41.892888,12.4827602,,,2026-12-22T21:01:43+00:00
+Rome,relation/10044166,Piazza San Pietro,attraction,41.9022286,12.4573576,,,2026-12-22T21:01:43+00:00
+Rome,relation/10646138,Parco del Colle Oppio,park,41.8918532,12.4959528,,,2026-12-22T21:01:43+00:00
+Rome,relation/11384819,Circo Massimo,park,41.8860022,12.4857042,,,2026-12-22T21:01:43+00:00
+Rome,relation/12273729,Giardino Vincenzo Parisi,park,41.9135993,12.5208255,,,2026-12-22T21:01:43+00:00
+Rome,relation/12458887,Parco della Resistenza dell'Otto Settembre,park,41.8786866,12.4812156,,,2026-12-22T21:01:43+00:00
+Rome,relation/13353039,Mercati di Traiano,attraction,41.8955588,12.4860417,,,2026-12-22T21:01:43+00:00
+Rome,relation/13353050,Tempio di Marte Ultore,attraction,41.8943117,12.4868616,,,2026-12-22T21:01:43+00:00
+Rome,relation/13394472,Giardino Clelia Aldrovandi Gatti,park,41.8880043,12.5148103,,,2026-12-22T21:01:43+00:00
+Rome,relation/13427102,Torre delle Milizie,attraction,41.895954,12.4866875,,,2026-12-22T21:01:43+00:00
+Rome,relation/13448560,Fontana di Trevi,attraction,41.9009648,12.4832817,,,2026-12-22T21:01:43+00:00
+Rome,relation/13474926,Piazza di Spagna,attraction,41.9056657,12.4822771,,,2026-12-22T21:01:43+00:00
+Rome,relation/13475193,Polo museale ATAC Porta San Paolo,museum,41.87504,12.4811682,no,,2026-12-22T21:01:43+00:00
+Rome,relation/13476232,Terme di Caracalla,attraction,41.878907,12.4923938,yes,,2026-12-22T21:01:43+00:00
+Rome,relation/13495339,Giardini Nicola Calipari,park,41.8945835,12.5043255,,,2026-12-22T21:01:43+00:00
+Rome,relation/13502366,Parco degli Scipioni,park,41.8761286,12.5011918,,,2026-12-22T21:01:43+00:00
+Rome,relation/13593496,Museo diffuso del Rione Testaccio,museum,41.8788861,12.476044,,,2026-12-22T21:01:43+00:00
+Rome,relation/14025352,Parco dei Daini,park,41.9154028,12.4916089,,,2026-12-22T21:01:43+00:00
+Rome,relation/14026944,Pincio,park,41.911183,12.479334,,,2026-12-22T21:01:43+00:00
+Rome,relation/14026945,Giardino di Villa Medici,park,41.9082652,12.4830304,,,2026-12-22T21:01:43+00:00
+Rome,relation/15317797,Giardino di Viale Tiziano,park,41.9224265,12.4718133,,,2026-12-22T21:01:43+00:00

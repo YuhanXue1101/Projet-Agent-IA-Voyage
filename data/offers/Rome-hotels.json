@@ -1,0 +1,262 @@
+[
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.093305Z"
+    },
+    "name": "Cosy penthouse loft with view",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 10825
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.094331Z"
+    },
+    "name": "Virtus Prestige - Rooms Apartments - Junior Suite with Private Pool",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 9075
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.094331Z"
+    },
+    "name": "Beautiful apartment with garden in the centre of Rome, free internet connection",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 9750
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.094331Z"
+    },
+    "name": "GP Hotel",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 8925
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.095850Z"
+    },
+    "name": "Roma Talenti Fucini",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 8200
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.095850Z"
+    },
+    "name": "Rome Luxury apartment in San Giovanni",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 10325
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.095850Z"
+    },
+    "name": "Ibis Styles Vintage Hotel Rome",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 8275
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.095850Z"
+    },
+    "name": "Boutique Vatican Suite",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 10675
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.095850Z"
+    },
+    "name": "Hotel Boomerang",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 9500
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.095850Z"
+    },
+    "name": "Roma Talenti BREME Remote Check-in",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 7675
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.095850Z"
+    },
+    "name": "Hotel Kent Rome",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 9400
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.095850Z"
+    },
+    "name": "RESIDENZA IL CASTELLO",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 9550
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.095850Z"
+    },
+    "name": "iH Hotels Roma Z3",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 10375
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.095850Z"
+    },
+    "name": "Hotel Artis",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 10400
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.095850Z"
+    },
+    "name": "Easybnb - Luxury Navona",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 17950
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.095850Z"
+    },
+    "name": "Imperial Rooms",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 15200
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.095850Z"
+    },
+    "name": "Ripetta 35",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 16800
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.095850Z"
+    },
+    "name": "Rome Ciampino Smart Hotel",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 9650
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.096872Z"
+    },
+    "name": "Best Suites Pantheon",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 18550
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "estimated",
+      "provider": "SerpApi / Google Hotels (taxes unconfirmed)",
+      "as_of": "2026-12-22T21:06:12.096872Z"
+    },
+    "name": "Best Western Ars Hotel",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "capacity": 2,
+    "nightly_cents": 8875
+  }
+]

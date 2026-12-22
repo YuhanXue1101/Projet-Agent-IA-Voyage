@@ -1,0 +1,72 @@
+[
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:47.950197Z"
+    },
+    "name": "TO 7640 / TO 7665",
+    "origin": "Paris",
+    "outbound": "2027-05-10T07:10:00+02:00",
+    "inbound": "2027-05-14T06:00:00+01:00",
+    "minutes_each_way": 160,
+    "roundtrip_cents": 17400
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:47.973114Z"
+    },
+    "name": "TO 7640 / TO 7641",
+    "origin": "Paris",
+    "outbound": "2027-05-10T07:10:00+02:00",
+    "inbound": "2027-05-14T09:45:00+01:00",
+    "minutes_each_way": 160,
+    "roundtrip_cents": 18800
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:47.973114Z"
+    },
+    "name": "TO 7640 / TO 7669",
+    "origin": "Paris",
+    "outbound": "2027-05-10T07:10:00+02:00",
+    "inbound": "2027-05-14T06:30:00+01:00",
+    "minutes_each_way": 160,
+    "roundtrip_cents": 18800
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:47.973114Z"
+    },
+    "name": "TO 7640 / TO 7649",
+    "origin": "Paris",
+    "outbound": "2027-05-10T07:10:00+02:00",
+    "inbound": "2027-05-14T18:45:00+01:00",
+    "minutes_each_way": 160,
+    "roundtrip_cents": 20300
+  },
+  {
+    "city": "Lisbon",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:47.973114Z"
+    },
+    "name": "TO 7640 / TO 7645",
+    "origin": "Paris",
+    "outbound": "2027-05-10T07:10:00+02:00",
+    "inbound": "2027-05-14T13:35:00+01:00",
+    "minutes_each_way": 160,
+    "roundtrip_cents": 23900
+  }
+]

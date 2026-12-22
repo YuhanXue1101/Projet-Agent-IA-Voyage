@@ -1,0 +1,44 @@
+[
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:27.532093Z"
+    },
+    "name": "U2 4957 / U2 4936",
+    "origin": "Paris",
+    "outbound": "2027-05-10T17:40:00+02:00",
+    "inbound": "2027-05-14T15:15:00+02:00",
+    "minutes_each_way": 135,
+    "roundtrip_cents": 10800
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:27.626454Z"
+    },
+    "name": "U2 4957 / U2 4958",
+    "origin": "Paris",
+    "outbound": "2027-05-10T17:40:00+02:00",
+    "inbound": "2027-05-14T20:20:00+02:00",
+    "minutes_each_way": 125,
+    "roundtrip_cents": 11750
+  },
+  {
+    "city": "Rome",
+    "source": {
+      "kind": "historical",
+      "provider": "SerpApi / Google Flights",
+      "as_of": "2026-12-22T21:03:27.626454Z"
+    },
+    "name": "U2 4957 / U2 4934",
+    "origin": "Paris",
+    "outbound": "2027-05-10T17:40:00+02:00",
+    "inbound": "2027-05-14T09:35:00+02:00",
+    "minutes_each_way": 130,
+    "roundtrip_cents": 13700
+  }
+]
