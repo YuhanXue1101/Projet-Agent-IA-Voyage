@@ -24,6 +24,20 @@ P2 used AI assistance to implement the adapters, source review, checks and draft
 annotations. The [source review](docs/DATA_SOURCES.md) documents the missing hotel
 tax fields and the resulting estimation policy.
 
+## Planning, approval and charts
+
+Every plan passes eleven checks in `travelagent/validation.py` before it is shown. The
+validator recomputes costs from the selected offers without importing the planner. A failed
+check stops the run with `invalid_plan` and leaves a `check.plan` event in the trace.
+Travel days stay free when the flight lands after 17:00 or the return leaves before 12:00.
+
+If the budget is too low, the app shows the cheapest feasible amount and waits for a click.
+Approval starts a new run whose trace begins with `approval.budget`. Refusal keeps the budget.
+
+Run `python -m streamlit run evaluation/charts.py` to preview charts with sample sizes on the
+development cases. The [demo walkthrough](docs/DEMO.md) covers the script, design choices,
+trade-offs and limitations.
+
 ## Team datasets
 
 Choose **Collected data > Compare May prices** in Streamlit to compare 4, 7, 14 or 31 nights for two adults departing on any day in May. The team table is in [comparisons.csv](data/may2027/comparisons.csv). Rebuild it offline with `python -m travelagent.calendar_prices` after refreshing the calendars.

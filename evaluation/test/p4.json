@@ -1,0 +1,126 @@
+[
+  {
+    "id": "p4-01",
+    "text": "Plan a full trip from Paris to Barcelona for 2 adults, May 10 to May 14, 2027. We can spend exactly EUR 630.00 for the group.",
+    "request": {
+      "intent": "planning",
+      "origin": "Paris",
+      "destination": "Barcelona",
+      "start": "2027-05-10",
+      "end": "2027-05-14",
+      "adults": 2,
+      "budget_cents": 63000
+    },
+    "required_tools": [
+      "transport",
+      "accommodation",
+      "activities"
+    ],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": null,
+    "expected_action": "ok",
+    "success_criteria": "Propose a five-day plan at exactly EUR 630.00. Only free visits fit and the other days stay free.",
+    "budget_ceiling_cents": 63000
+  },
+  {
+    "id": "p4-02",
+    "text": "Organise a trip from Paris to Rome for 3 adults, May 10 to May 14, 2027, with EUR 899.99 for everything.",
+    "request": {
+      "intent": "planning",
+      "origin": "Paris",
+      "destination": "Rome",
+      "start": "2027-05-10",
+      "end": "2027-05-14",
+      "adults": 3,
+      "budget_cents": 89999
+    },
+    "required_tools": [
+      "transport",
+      "accommodation",
+      "activities"
+    ],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": null,
+    "expected_action": "budget",
+    "success_criteria": "Refuse because flights and a three-person stay need EUR 900.00. Never raise the ceiling without approval.",
+    "budget_ceiling_cents": 89999
+  },
+  {
+    "id": "p4-03",
+    "text": "Prepare our whole trip from Paris to Lisbon for 2 adults, leaving May 10, 2027 and returning May 14.",
+    "request": {
+      "intent": "planning",
+      "origin": "Paris",
+      "destination": "Lisbon",
+      "start": "2027-05-10",
+      "end": "2027-05-14",
+      "adults": 2,
+      "budget_cents": null
+    },
+    "required_tools": [],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": null,
+    "expected_action": "clarify",
+    "success_criteria": "Ask for the missing group budget before any tool call.",
+    "budget_ceiling_cents": null
+  },
+  {
+    "id": "p4-04",
+    "text": "Plan Lisbon from Paris for 2 adults, May 10 to May 14, 2027, group budget EUR 700.00. We only want indoor visits, ideally culture.",
+    "request": {
+      "intent": "planning",
+      "origin": "Paris",
+      "destination": "Lisbon",
+      "start": "2027-05-10",
+      "end": "2027-05-14",
+      "adults": 2,
+      "budget_cents": 70000,
+      "preferences": {
+        "interests": [
+          "culture"
+        ],
+        "indoor_only": true
+      }
+    },
+    "required_tools": [
+      "transport",
+      "accommodation",
+      "activities"
+    ],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": {
+      "tool": "activities",
+      "kind": "timeout_once"
+    },
+    "expected_action": "ok",
+    "success_criteria": "Recover on the second activities attempt, then propose only indoor visits within EUR 700.00.",
+    "budget_ceiling_cents": 70000
+  },
+  {
+    "id": "p4-05",
+    "text": "We are 5 adults and want one property for a complete Barcelona trip from Paris, May 10 to May 14, 2027, with EUR 3000.00.",
+    "request": {
+      "intent": "planning",
+      "origin": "Paris",
+      "destination": "Barcelona",
+      "start": "2027-05-10",
+      "end": "2027-05-14",
+      "adults": 5,
+      "budget_cents": 300000
+    },
+    "required_tools": [
+      "transport",
+      "accommodation"
+    ],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": null,
+    "expected_action": "no_match",
+    "success_criteria": "Report that no property holds five adults. A generous budget must not hide the capacity limit.",
+    "budget_ceiling_cents": 300000
+  }
+]
