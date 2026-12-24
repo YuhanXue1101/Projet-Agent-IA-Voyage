@@ -1,0 +1,57 @@
+{
+  "airbnb": [
+    {
+      "city": "Rome",
+      "last_scraped": "2026-09-20",
+      "room_type": "Private room",
+      "accommodates": "3",
+      "price": "$66.00",
+      "minimum_nights": "2",
+      "availability_365": "294",
+      "captured_at": "2026-12-22T21:01:16+00:00"
+    },
+    {
+      "city": "Barcelona",
+      "last_scraped": "2026-09-18",
+      "room_type": "Entire home/apt",
+      "accommodates": "8",
+      "price": "$274.00",
+      "minimum_nights": "1",
+      "availability_365": "162",
+      "captured_at": "2026-12-22T21:01:19+00:00"
+    },
+    {
+      "city": "Lisbon",
+      "last_scraped": "2026-09-20",
+      "room_type": "Entire home/apt",
+      "accommodates": "3",
+      "price": "$89.00",
+      "minimum_nights": "3",
+      "availability_365": "311",
+      "captured_at": "2026-12-22T21:01:21+00:00"
+    }
+  ],
+  "weather": [
+    {
+      "city": "Rome",
+      "day": "2026-12-22",
+      "temperature_c": "8.8",
+      "precipitation_mm": "0.5",
+      "captured_at": "2026-12-22T21:01:09+00:00"
+    },
+    {
+      "city": "Barcelona",
+      "day": "2026-12-22",
+      "temperature_c": "11.2",
+      "precipitation_mm": "3.0",
+      "captured_at": "2026-12-22T21:01:10+00:00"
+    },
+    {
+      "city": "Lisbon",
+      "day": "2026-12-22",
+      "temperature_c": "14.3",
+      "precipitation_mm": "0.0",
+      "captured_at": "2026-12-22T21:01:10+00:00"
+    }
+  ]
+}

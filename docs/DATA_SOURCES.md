@@ -2,9 +2,24 @@
 
 All six sources were queried on December 22, 2026 for Rome, Barcelona and Lisbon. Prices are archived estimates for two adults in EUR. The app reads local files. It never submits a booking or calls a provider.
 
+## P2 review decisions, December 22, 2026
+
+The observations below come from the three local city snapshots and the original requests. Access terms and quotas come from the provider links below. The Python collectors use JSON through urllib, except for the compressed Inside Airbnb CSV downloads.
+
+| Source | Observed | Documented access and remaining uncertainty | Decision |
+|---|---|---|---|
+| [Google Flights](https://serpapi.com/google-flights-api) | Dated return offers and calendars for two adults | Shared SerpApi key and free quota. Confirm group pricing and publication rights. | Adopt for archived comparisons because dates and amounts are available. |
+| [Google Hotels](https://serpapi.com/google-hotels-api) | The first tax-inclusive filter rejected all 60 quotes. The displayed stay total allowed estimates. | Same key and quota. Maximum capacity, taxes and continuous availability remain uncertain. | Adopt for exact-date estimates with requested occupancy. |
+| [Inside Airbnb](https://insideairbnb.com/get-the-data/) | Listing prices include missing fields. | Free downloads, no key. Download quota unverified. CC BY 4.0. | Adopt for historical analysis. Defer availability checks until dated inventory exists. |
+| [Overpass](https://dev.overpass-api.de/overpass-doc/en/preface/commons.html) | Coordinates and categories available. Admission prices often missing. | Free public instances, no key. Capacity varies. ODbL. | Adopt for discovery and explicitly free visits. |
+| [Open-Meteo](https://open-meteo.com/en/docs) | Sixteen forecast days per city and five historical Mays | Free academic use without a key. Up to 16 forecast days. CC BY 4.0. | Adopt within forecast range. Use historical May records for context only. |
+| [Wikivoyage](https://en.wikivoyage.org/) | English extracts with revision IDs | Free public reads without a key. Quota unverified. CC BY-SA. | Adopt for retrieval with attribution. Opening hours need independent verification. |
+
+The [public samples](../data/samples/public.json) contain one selected row per city for each of Inside Airbnb and Open-Meteo. The source credits and licenses below apply. The notebook verifies them locally. For OSM and Wikivoyage use the attributed city files or run `python scripts/public_data.py places wiki`. For private SerpApi checks use the masked collectors described in the README in a checkout without existing offer files. Keep raw searches and credentials private.
+
 ## May 2027 calendar
 
-Open **Collected data ? Compare May prices** in Streamlit or use [the comparison table](../data/may2027/comparisons.csv). Each row represents one destination, departure and length of stay. Money columns are integer euro cents for the group. Blank amounts are unknown. The source CSV files record UTC collection timestamps.
+Open **Collected data > Compare May prices** in Streamlit or use [the comparison table](../data/may2027/comparisons.csv). Each row represents one destination, departure and length of stay. Money columns are integer euro cents for the group. Blank amounts are unknown. The source CSV files record UTC collection timestamps.
 
 | Destination | Return fares | May nightly rates | June nightly rates | Hotels with prices | Complete comparisons |
 |---|---:|---:|---:|---:|---:|

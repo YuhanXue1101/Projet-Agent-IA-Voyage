@@ -1,9 +1,33 @@
 # TravelAgent
 
+## Accommodation and evaluation
+
+Use `registry(accommodation=archived_stays)` with `archived_stays` from
+`travelagent.catalogue` and `registry` from `travelagent.tools` to replace only the
+accommodation provider. Pass the resulting dictionary to `run(request, tools=tools)`.
+The archived adapter accepts two adults for May 10–14, 2027. The default synthetic
+catalogue also supports shorter stays inside that window. The skill checks every
+night, adult capacity and the whole-property cost in cents. Planning applies the
+group budget after combining travel costs. Runner retries only provider-raised
+timeouts and connection failures. Local calls have no wall-clock deadline.
+
+Run `python -m evaluation.validate_annotations --partial` to check submitted
+files and list missing contributors. Run `python -m evaluation.validate_annotations`
+before freezing all four files. Each contributor supplies five English cases in
+`evaluation/test/pN.json` using the P2 schema. Only the text field goes to the model.
+The validator checks field types, budget consistency, clarification, tool and fault
+compatibility, duplicate IDs, normalized prompts and request/fault combinations
+against submitted files and structured development cases. Review paraphrases and
+the meaning of each success criterion manually before freezing the benchmark.
+
+P2 used AI assistance to implement the adapters, source review, checks and draft
+annotations. The [source review](docs/DATA_SOURCES.md) documents the missing hotel
+tax fields and the resulting estimation policy.
+
 ## Team datasets
 
-Choose **Collected data ? Compare May prices** in Streamlit to compare 4, 7, 14 or 31 nights for two adults departing on any day in May. The team table is in [comparisons.csv](data/may2027/comparisons.csv). Rebuild it offline with `python -m travelagent.calendar_prices` after refreshing the calendars.
-For a detailed itinerary, choose **Collected data ? Explore detailed offers and activities** and May 10-14, 2027. **Simulation** stays selected by default.
+Choose **Collected data > Compare May prices** in Streamlit to compare 4, 7, 14 or 31 nights for two adults departing on any day in May. The team table is in [comparisons.csv](data/may2027/comparisons.csv). Rebuild it offline with `python -m travelagent.calendar_prices` after refreshing the calendars.
+For a detailed itinerary, choose **Collected data > Explore detailed offers and activities** and May 10-14, 2027. **Simulation** stays selected by default.
 Both modes work offline. Read the [source review](docs/DATA_SOURCES.md)
 and [exploration notebook](notebooks/data_exploration.ipynb) before using the data.
 

@@ -83,11 +83,15 @@ def activities(q: Request):
     return Activities(weather=weather, options=options)
 
 
+def archived_stays(q: Request) -> list[Stay]:
+    """Return only quotes for the exact occupancy and stay originally requested."""
+    return offers(q, "hotels")
+
+
 def snapshot_registry():
-    tools = registry()
+    tools = registry(accommodation=archived_stays)
     for name, fetch in (
         ("transport", lambda q: offers(q, "flights")),
-        ("accommodation", lambda q: offers(q, "hotels")),
         ("activities", activities),
     ):
         tools[name] = replace(tools[name], fetch=fetch)

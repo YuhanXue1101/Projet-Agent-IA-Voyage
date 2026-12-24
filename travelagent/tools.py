@@ -33,10 +33,10 @@ class Tool:
     output: TypeAdapter
 
 
-def registry() -> dict[str, Tool]:
+def registry(*, accommodation: Callable[[Request], list[Stay]] = offline.stays) -> dict[str, Tool]:
     return {
         "transport": Tool(offline.flights, TypeAdapter(list[Flight])),
-        "accommodation": Tool(offline.stays, TypeAdapter(list[Stay])),
+        "accommodation": Tool(accommodation, TypeAdapter(list[Stay])),
         "activities": Tool(offline.activities, TypeAdapter(Activities)),
     }
 

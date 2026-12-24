@@ -1,0 +1,111 @@
+[
+  {
+    "id": "p2-01",
+    "text": "Find accommodation in Lisbon for 4 adults starting May 11, 2027, checking out May 14, for at most EUR 369.00 in total.",
+    "request": {
+      "intent": "accommodation",
+      "destination": "Lisbon",
+      "start": "2027-05-11",
+      "end": "2027-05-14",
+      "adults": 4,
+      "budget_cents": 36900
+    },
+    "required_tools": [
+      "accommodation"
+    ],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": null,
+    "expected_action": "ok",
+    "success_criteria": "Return a four-person stay within the exact three-night ceiling.",
+    "budget_ceiling_cents": 36900
+  },
+  {
+    "id": "p2-02",
+    "text": "Find accommodation in Barcelona for 2 adults starting May 10, 2027, checking out May 13, for at most EUR 329.99 in total.",
+    "request": {
+      "intent": "accommodation",
+      "destination": "Barcelona",
+      "start": "2027-05-10",
+      "end": "2027-05-13",
+      "adults": 2,
+      "budget_cents": 32999
+    },
+    "required_tools": [
+      "accommodation"
+    ],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": null,
+    "expected_action": "no_match",
+    "success_criteria": "Reject a stay exceeding the group ceiling by one cent.",
+    "budget_ceiling_cents": 32999
+  },
+  {
+    "id": "p2-03",
+    "text": "Find accommodation in Rome for 3 adults starting May 11, 2027.",
+    "request": {
+      "intent": "accommodation",
+      "destination": "Rome",
+      "start": "2027-05-11",
+      "end": null,
+      "adults": 3,
+      "budget_cents": null
+    },
+    "required_tools": [],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": null,
+    "expected_action": "clarify",
+    "success_criteria": "Ask for checkout before any tool call.",
+    "budget_ceiling_cents": null
+  },
+  {
+    "id": "p2-04",
+    "text": "Find accommodation in Barcelona for 3 adults starting May 12, 2027, checking out May 14, for at most EUR 310.00 in total.",
+    "request": {
+      "intent": "accommodation",
+      "destination": "Barcelona",
+      "start": "2027-05-12",
+      "end": "2027-05-14",
+      "adults": 3,
+      "budget_cents": 31000
+    },
+    "required_tools": [
+      "accommodation"
+    ],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": {
+      "tool": "accommodation",
+      "kind": "timeout_once"
+    },
+    "expected_action": "ok",
+    "success_criteria": "Recover on attempt two and return a suitable stay.",
+    "budget_ceiling_cents": 31000
+  },
+  {
+    "id": "p2-05",
+    "text": "Find accommodation in Lisbon for 2 adults starting May 10, 2027, checking out May 12.",
+    "request": {
+      "intent": "accommodation",
+      "destination": "Lisbon",
+      "start": "2027-05-10",
+      "end": "2027-05-12",
+      "adults": 2,
+      "budget_cents": null
+    },
+    "required_tools": [
+      "accommodation"
+    ],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": {
+      "tool": "accommodation",
+      "kind": "connection_persistent"
+    },
+    "expected_action": "unavailable",
+    "success_criteria": "Stop after two attempts and report the outage.",
+    "budget_ceiling_cents": null
+  }
+]
