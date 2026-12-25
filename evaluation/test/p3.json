@@ -1,0 +1,139 @@
+[
+  {
+    "id": "p3-01",
+    "text": "What can 2 adults visit indoors in Rome from May 11 to May 13, 2027? We love culture and only want indoor places.",
+    "request": {
+      "intent": "activities",
+      "destination": "Rome",
+      "start": "2027-05-11",
+      "end": "2027-05-13",
+      "adults": 2,
+      "budget_cents": null,
+      "preferences": {
+        "interests": [
+          "culture"
+        ],
+        "indoor_only": true
+      }
+    },
+    "required_tools": [
+      "activities"
+    ],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": {
+      "tool": "activities",
+      "kind": "connection_once"
+    },
+    "expected_action": "ok",
+    "success_criteria": "Recover on attempt two and list indoor visits only.",
+    "budget_ceiling_cents": null
+  },
+  {
+    "id": "p3-02",
+    "text": "Suggest nature activities in Lisbon for 3 adults from May 20 to May 23, 2027.",
+    "request": {
+      "intent": "activities",
+      "destination": "Lisbon",
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "adults": 3,
+      "budget_cents": null,
+      "preferences": {
+        "interests": [
+          "nature"
+        ],
+        "indoor_only": false
+      }
+    },
+    "required_tools": [
+      "activities"
+    ],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": null,
+    "expected_action": "ok",
+    "success_criteria": "Return suggestions with an empty forecast. Never invent weather for these dates.",
+    "budget_ceiling_cents": null
+  },
+  {
+    "id": "p3-03",
+    "text": "Which history sights should we see in Barcelona between May 10 and May 12, 2027?",
+    "request": {
+      "intent": "activities",
+      "destination": "Barcelona",
+      "start": "2027-05-10",
+      "end": "2027-05-12",
+      "adults": null,
+      "budget_cents": null,
+      "preferences": {
+        "interests": [
+          "history"
+        ],
+        "indoor_only": false
+      }
+    },
+    "required_tools": [],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": null,
+    "expected_action": "clarify",
+    "success_criteria": "Ask for the number of adults before any tool call.",
+    "budget_ceiling_cents": null
+  },
+  {
+    "id": "p3-04",
+    "text": "Find an indoor visit in Rome for 2 adults between May 12 and May 14, 2027, for at most EUR 19.99 in total.",
+    "request": {
+      "intent": "activities",
+      "destination": "Rome",
+      "start": "2027-05-12",
+      "end": "2027-05-14",
+      "adults": 2,
+      "budget_cents": 1999,
+      "preferences": {
+        "interests": [],
+        "indoor_only": true
+      }
+    },
+    "required_tools": [
+      "activities"
+    ],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": null,
+    "expected_action": "no_match",
+    "success_criteria": "Reject every indoor visit because the cheapest costs EUR 20.00 for two adults.",
+    "budget_ceiling_cents": 1999
+  },
+  {
+    "id": "p3-05",
+    "text": "List food experiences in Barcelona for 4 adults, May 11 to May 14, 2027, up to EUR 120.00 per activity for the group.",
+    "request": {
+      "intent": "activities",
+      "destination": "Barcelona",
+      "start": "2027-05-11",
+      "end": "2027-05-14",
+      "adults": 4,
+      "budget_cents": 12000,
+      "preferences": {
+        "interests": [
+          "gastronomy"
+        ],
+        "indoor_only": false
+      }
+    },
+    "required_tools": [
+      "activities"
+    ],
+    "optional_tools": [],
+    "allowed_retries": 1,
+    "fault": {
+      "tool": "activities",
+      "kind": "invalid_output"
+    },
+    "expected_action": "invalid_output",
+    "success_criteria": "Stop after one attempt and show no activity from the invalid response.",
+    "budget_ceiling_cents": 12000
+  }
+]

@@ -38,6 +38,23 @@ Run `python -m streamlit run evaluation/charts.py` to preview charts with sample
 development cases. The [demo walkthrough](docs/DEMO.md) covers the script, design choices,
 trade-offs and limitations.
 
+## Context, retrieval and metrics
+
+`build_context` in `travelagent/context.py` selects the constraints, results and sourced guide
+passages that one skill needs. `retrieve` in `travelagent/retrieval.py` ranks the local
+Wikivoyage excerpts with BM25 and returns nothing when no word matches.
+
+```sh
+python -m evaluation.benchmark --dev
+python -m evaluation.benchmark --partial
+python -m evaluation.benchmark
+```
+
+The commands run the development cases, the submitted held-out files and the full benchmark.
+Raw runs go to `evaluation/runs/`, which Git ignores. Open `evaluation/dev.ipynb` for tables,
+charts and failures. The [context and evaluation page](docs/CONTEXT_EVALUATION.md) covers
+formulas, results, limitations and how to connect the baseline.
+
 ## Team datasets
 
 Choose **Collected data > Compare May prices** in Streamlit to compare 4, 7, 14 or 31 nights for two adults departing on any day in May. The team table is in [comparisons.csv](data/may2027/comparisons.csv). Rebuild it offline with `python -m travelagent.calendar_prices` after refreshing the calendars.

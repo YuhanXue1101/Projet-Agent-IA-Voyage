@@ -1,0 +1,62 @@
+[
+  {
+    "city": "Rome",
+    "query": "ancient ruins and Roman Empire history",
+    "expected": "famed city of the Roman Empire"
+  },
+  {
+    "city": "Rome",
+    "query": "fashion shopping and jewellery",
+    "expected": "shopping heaven"
+  },
+  {
+    "city": "Rome",
+    "query": "churches, palaces and fountains",
+    "expected": "wonderful palaces"
+  },
+  {
+    "city": "Barcelona",
+    "query": "Gaudí architecture",
+    "expected": "Antoni Gaudí"
+  },
+  {
+    "city": "Barcelona",
+    "query": "beaches and parks",
+    "expected": "sandy beaches"
+  },
+  {
+    "city": "Barcelona",
+    "query": "nightlife",
+    "expected": "lively nightlife"
+  },
+  {
+    "city": "Lisbon",
+    "query": "Is the city hilly for walking?",
+    "expected": "seven hills, so getting around"
+  },
+  {
+    "city": "Lisbon",
+    "query": "day trip to Sintra",
+    "expected": "Sintra"
+  },
+  {
+    "city": "Rome",
+    "query": "best restaurants for pasta",
+    "expected": null
+  },
+  {
+    "city": "Barcelona",
+    "query": "metro ticket price",
+    "expected": null
+  },
+  {
+    "city": "Lisbon",
+    "query": "wheelchair access",
+    "expected": null
+  },
+  {
+    "city": "Lisbon",
+    "query": "steep streets",
+    "expected": "Many slopes"
+  }
+]
